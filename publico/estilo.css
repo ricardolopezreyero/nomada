@@ -255,6 +255,37 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;margin:0
 @media (max-width:1180px){ .menu a{padding:7px 7px;font-size:14px} .barra{gap:12px} }
 @media (max-width:1280px){ .menu a[href="#destinos"],.menu a[href="#todas"]{display:none} }
 @media (max-width:1100px){ .menu{display:none} .herramientas{margin-left:auto} }
+/* capas del mapa y buceo */
+.mapa-capas{max-width:1200px;margin:0 auto 12px;display:flex;flex-wrap:wrap;gap:8px}
+.chip-capa{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--linea);background:#fff;border-radius:999px;padding:6px 13px 6px 8px;font-weight:600;font-size:14px;cursor:pointer;color:var(--tenue)}
+.chip-capa.activo{color:var(--tinta);border-color:var(--mar)}
+.chip-capa:not(.activo) i{opacity:.35}
+.chip-capa .pin-casa{display:inline-block}
+.ico-mapa{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-style:normal;font-size:14px;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.35);line-height:1}
+.ico-mapa.buceo{background:#0b6fa4} .ico-mapa.snorkel{background:#22a6c9} .ico-mapa.pecio{background:#3b4a5a} .ico-mapa.tiburones{background:#1d3b6e} .ico-mapa.lago{background:#3a8f6a} .ico-mapa.lejos{background:#6a5acd}
+.ico-mapa.escuela{background:#fff;color:var(--mar);border-color:var(--mar)} .ico-mapa.actividad{background:var(--coral);color:#fff;font-size:13px}
+.ico-mapa.top{box-shadow:0 0 0 3px var(--sol),0 2px 8px rgba(0,0,0,.4)}
+.buceo{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:30px}
+.bu-seleccion{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px}
+.bu-sel{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--sombra)}
+.bu-sel .et{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--laguna)}
+.bu-sel h3{font-size:20px;margin:0}
+.bu-sel p{margin:0;font-size:14.5px;color:var(--tinta2)}
+.bu-sel .km{font-size:13.5px;font-weight:600;color:var(--mar)}
+.bu-sel button{align-self:flex-start;margin-top:4px}
+.bu-nota{background:#fff;border:1px solid var(--linea);border-radius:16px;padding:14px 18px;font-size:15px;color:var(--tinta2)}
+.bu-nota b{color:var(--tinta)}
+.buceo h3.sub{font-size:24px;margin:0 0 12px}
+.bu-sitios{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.bu-sitio{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:14px;cursor:pointer}
+.bu-sitio:hover{border-color:var(--laguna)}
+.bu-sitio .ico-mapa{grid-row:span 3}
+.bu-sitio b{font-size:15.5px}
+.bu-sitio small{color:var(--tenue)}
+.bu-sitio p{margin:0;color:var(--tinta2);grid-column:2}
+.tabla.esc td .ver-mapa{border:0;background:none;color:var(--laguna);font-weight:600;cursor:pointer;padding:0;font-size:13px}
+.elegida .buceo-linea{font-size:14.5px;color:var(--tinta2);background:#eaf6fb;border-radius:12px;padding:8px 12px;margin:2px 0 12px}
+.elegida .buceo-linea b{color:var(--mar)}
 /* lo que faltaba */
 .fal-resumen{max-width:1200px;margin:-14px auto 22px;color:var(--tinta2);font-size:16px}
 .fal-resumen b.bien{color:var(--laguna)} .fal-resumen b.ojo{color:#b7791f} .fal-resumen b.mal{color:var(--coral)}

@@ -51,6 +51,9 @@ for clave, ed in dec["destinos"].items():
     # lo que no había preguntado (dinero, papeles, riesgos, salud, colegio...), si existe
     pq_p = INV / "preguntas" / f"{clave}.json"
     pq = json.loads(pq_p.read_text()) if pq_p.exists() else {}
+    # buceo y qué hacer (sitios, escuelas, actividades con coordenadas), si existe
+    bu_p = INV / "buceo" / f"{clave}.json"
+    bu = json.loads(bu_p.read_text()) if bu_p.exists() else None
     vistas = {c.get("url") for c in d.get("casas", [])}
     nuevas = [dict(c, _nueva=True) for c in ex.get("casas", []) if c.get("url") and c.get("url") not in vistas]
     d["casas"] = d.get("casas", []) + nuevas
@@ -102,6 +105,7 @@ for clave, ed in dec["destinos"].items():
                       for s in ex.get("servicios", [])],
         "sueldos": [{"c": limpio(x.get("concepto"), 140), "usd": x.get("usd"), "unidad": x.get("unidad"), "fuente": x.get("fuente"), "nota": limpio(x.get("nota"), 200)} for x in ex.get("sueldos", [])],
         "preguntas": pq.get("preguntas", []), "colegios_fondo": pq.get("colegios", []), "pendiente_preguntas": [limpio(x, 260) for x in (pq.get("lo_que_no_pude_comprobar") or [])][:10],
+        "buceo": ({k: bu.get(k) for k in ("sitios", "escuelas", "actividades", "seleccion", "temporada", "cuota_parque", "comparacion_caribe")} | {"pendiente": [limpio(x, 260) for x in (bu.get("lo_que_no_pude_comprobar") or [])][:8]}) if bu else None,
         "pendiente_servicios": [limpio(x, 260) for x in (ex.get("lo_que_no_pude_comprobar") or [])][:8],
     })
 

@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="estilo.css?v=5">
+<link rel="stylesheet" href="estilo.css?v=6">
 </head>
 <body>
 <!-- RLR -->
@@ -37,6 +37,7 @@
     <a href="#casas">Casas</a>
     <a href="#ranking">Ranking</a>
     <a href="#mapa">Mapa</a>
+    <a href="#buceo">Buceo</a>
     <a href="#destinos">Destinos</a>
     <a href="#faltaba">Lo que faltaba</a>
     <a href="#cotizacion">Cotización</a>
@@ -101,11 +102,25 @@
         <button class="chip" data-ver-todo>Ver todo</button>
       </div>
     </div>
-    <div class="mapa-caja"><div id="mapa-leaflet" aria-label="Mapa de destinos y casas"></div></div>
-    <p class="nota-mapa">Los números son el lugar en el ranking. Toca un destino para acercarte a sus casas. Las casas que no publican su ubicación exacta van en el centro de su zona.</p>
+    <div class="mapa-capas" role="group" aria-label="Qué mostrar en el mapa">
+      <button class="chip-capa activo" data-mostrar="casas"><i class="pin-casa"></i>Casas</button>
+      <button class="chip-capa activo" data-mostrar="buceo"><i class="ico-mapa buceo">🤿</i>Buceo y snorkel</button>
+      <button class="chip-capa activo" data-mostrar="escuelas"><i class="ico-mapa escuela">🎓</i>Escuelas de buceo</button>
+      <button class="chip-capa activo" data-mostrar="actividades"><i class="ico-mapa actividad">✦</i>Qué hacer</button>
+    </div>
+    <div class="mapa-caja"><div id="mapa-leaflet" aria-label="Mapa de destinos, casas y buceo"></div></div>
+    <p class="nota-mapa">Los números son el lugar en el ranking. Toca un destino para acercarte a sus casas y a sus sitios de buceo; la casa amarilla es la elegida. Lo que no publica su ubicación exacta va en el centro de su zona.</p>
   </section>
 
-  <section id="destinos" class="seccion fondo">
+  <section id="buceo" class="seccion fondo">
+    <div class="encabezado fila">
+      <div><p class="ceja">Lo que inclina la balanza</p><h2>Buceo y qué hacer</h2></div>
+      <div class="perfiles" role="group" aria-label="Destino" data-bu-destinos></div>
+    </div>
+    <div class="buceo" data-buceo></div>
+  </section>
+
+  <section id="destinos" class="seccion">
     <div class="encabezado">
       <p class="ceja">Uno por uno</p>
       <h2>Destinos</h2>
@@ -113,7 +128,7 @@
     <div class="destinos" data-destinos></div>
   </section>
 
-  <section id="faltaba" class="seccion">
+  <section id="faltaba" class="seccion fondo">
     <div class="encabezado fila">
       <div><p class="ceja" data-fal-ceja>El primer lugar, a fondo</p><h2>Lo que no habías preguntado</h2></div>
       <div class="perfiles" role="group" aria-label="Filtrar" data-fal-filtros></div>
@@ -123,7 +138,7 @@
     <div class="fal-colegios" data-fal-colegios></div>
   </section>
 
-  <section id="cotizacion" class="seccion fondo">
+  <section id="cotizacion" class="seccion">
     <div class="encabezado">
       <p class="ceja" data-cot-sub>Al mes</p>
       <h2>Cotización</h2>
@@ -148,7 +163,7 @@
     </div>
   </section>
 
-  <section id="servicios" class="seccion">
+  <section id="servicios" class="seccion fondo">
     <div class="encabezado fila">
       <div><p class="ceja">Para que la casa se lleve sola</p><h2>Servicios de la casa</h2></div>
       <div class="perfiles" role="group" aria-label="Destino" data-srv-destinos></div>
@@ -159,7 +174,7 @@
     </div>
   </section>
 
-  <section id="todas" class="seccion fondo">
+  <section id="todas" class="seccion">
     <div class="encabezado fila">
       <div><p class="ceja">Liga directa al anuncio</p><h2>Todas las casas</h2></div>
       <div class="filtros">
@@ -174,7 +189,7 @@
     <div class="rejilla" data-rejilla></div>
   </section>
 
-  <section id="firmar" class="seccion">
+  <section id="firmar" class="seccion fondo">
     <div class="encabezado">
       <p class="ceja">Lista para el dueño</p>
       <h2>Antes de firmar</h2>
@@ -196,7 +211,7 @@
 </div>
 
 <script src="lib/leaflet.js"></script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 <script src="https://login.capitaltorreon.com/login.js" data-prefs="nomada_ajustes" defer></script>
 <!-- Ricardo López Reyero · RLR · EYE -->
 </body>

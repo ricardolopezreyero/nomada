@@ -9,7 +9,7 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const CLAVE = "nomada_ajustes";
-  let D, aj, mapa, capas = {}, capaActiva, grupoCasas, marcadores = {};
+  let D, aj, mapa, capas = {}, capaActiva, grupoCasas, marcadores = {}, grupos = {}, marcBuceo = {};
 
   // ---------- ajustes guardados ----------
   function leerAjustes() { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch (e) { return {}; } }
@@ -155,6 +155,7 @@
             <div><h4>Ojo</h4><ul>${el.contras.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>
           </div>
           <div class="total-mes"><span>Vivir aquí ${paraTxt(e)}, todo incluido${c.faltan.length ? ` (sin ${c.faltan.map((x) => nombreRenglon()[x].toLowerCase().replace(/ \(.*\)/, "")).join(" ni ")}, que no publican)` : ""}<br><small>Primer año: ${esc(dinero(c.anio))}</small></span><b>${esc(dinero(c.mes))}<small> /mes</small></b></div>
+          ${lineaBuceo(el.destino)}
           <div class="plan-b"><b>Plan B:</b> ${el.plan_b.url ? `<a href="${esc(el.plan_b.url)}" target="_blank" rel="noopener">${esc(el.plan_b.nombre)}</a>` : esc(el.plan_b.nombre)}. ${esc(el.plan_b.txt)}</div>
           ${(() => { const alt = (el.alternativas || []).filter((x) => x.para.includes(e.id)); return alt.length ? `<details class="alternativas"><summary>Si no está libre: ${alt.length} casas más en la zona</summary><ul>${alt.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.n)}</a><b>${esc(x.precio)}</b><span>${esc(x.txt)}</span></li>`).join("")}</ul></details>` : ""; })()}
           <div class="acciones">
@@ -217,11 +218,56 @@
     capas.satelite = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", { maxZoom: 19, attribution: "Imágenes &copy; Esri, Maxar, Earthstar Geographics" });
     capaActiva = capas[aj.capa] ? aj.capa : "mapa"; capas[capaActiva].addTo(mapa);
     $$("[data-capa]").forEach((b) => b.classList.toggle("activo", b.dataset.capa === capaActiva));
-    grupoCasas = L.layerGroup().addTo(mapa);
-    pintarCasasMapa(); verTodo();
+    grupoCasas = L.layerGroup(); grupos = { casas: grupoCasas, buceo: L.layerGroup(), escuelas: L.layerGroup(), actividades: L.layerGroup() };
+    aplicarCapasMapa();
+    pintarCasasMapa(); pintarBuceoMapa(); verTodo();
     mapa.on("zoomend", opacidadCasas);
   }
-  function opacidadCasas() { const z = mapa.getZoom(); grupoCasas.eachLayer((l) => l.setOpacity(z >= 8 ? 1 : 0)); }
+  function aplicarCapasMapa() {
+    for (const [k, g] of Object.entries(grupos)) { const on = aj.capasMapa[k] !== false; on ? g.addTo(mapa) : g.remove(); }
+    $$("[data-mostrar]").forEach((b) => b.classList.toggle("activo", aj.capasMapa[b.dataset.mostrar] !== false));
+  }
+  function opacidadCasas() { const z = mapa.getZoom(); for (const g of Object.values(grupos)) g.eachLayer((l) => l.setOpacity(z >= 8 ? 1 : 0)); }
+
+  // ---------- buceo: datos, distancias y pines ----------
+  const ICONO = { buceo: "🤿", snorkel: "🐠", pecio: "⚓", tiburones: "🦈", lago: "🌋", lejos: "🐋", escuela: "🎓", actividad: "✦" };
+  const TIPO_TXT = { buceo: "Buceo", snorkel: "Snorkel", pecio: "Pecio", tiburones: "Tiburones", lago: "Lago volcánico", lejos: "Excursión", escuela: "Escuela de buceo", actividad: "Qué hacer" };
+  function km(a, b) { const R = 6371, r = Math.PI / 180, dLa = (b[0] - a[0]) * r, dLo = (b[1] - a[1]) * r; const h = Math.sin(dLa / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLo / 2) ** 2; return 2 * R * Math.asin(Math.sqrt(h)); }
+  const kmTxt = (x) => (x < 1 ? "a menos de 1 km" : `a ${x < 10 ? x.toFixed(1) : Math.round(x)} km`);
+  function casaElegida(destId) {
+    const el = eleccionVigente().find((x) => x.destino === destId); if (!el) return null;
+    const d = D.destinos.find((x) => x.id === destId); const c = d.casas.find((x) => x.url === el.casa_url);
+    return c && c.lat != null ? { n: el.nombre, lat: c.lat, lng: c.lng, aprox: c.aprox } : null;
+  }
+  function itemsBuceo(d) {
+    const b = d.buceo; if (!b) return [];
+    const sel = new Set(Object.values(b.seleccion || {}).map((x) => x?.id));
+    return [...(b.sitios || []).map((x) => ({ ...x, clase: x.tipo || "buceo", grupo: "buceo" })), ...(b.escuelas || []).map((x) => ({ ...x, clase: "escuela", grupo: "escuelas" })), ...(b.actividades || []).map((x) => ({ ...x, clase: "actividad", grupo: "actividades" }))]
+      .filter((x) => typeof x.lat === "number" && typeof x.lng === "number").map((x) => ({ ...x, top: sel.has(x.id), destino: d.id }));
+  }
+  function distanciaCasa(it) { const c = casaElegida(it.destino); return c ? km([c.lat, c.lng], [it.lat, it.lng]) : null; }
+  function popupBuceo(it) {
+    const dist = distanciaCasa(it), casa = casaElegida(it.destino);
+    const det = it.grupo === "buceo" ? [it.profundidad_m ? `${it.profundidad_m} m` : "", it.nivel].filter(Boolean).join(" · ") : it.grupo === "escuelas" ? [it.credencial, it.open_water_usd ? `Open Water ${usd(it.open_water_usd)}` : ""].filter(Boolean).join(" · ") : it.precio_txt || "";
+    return `<div class="pop"><small>${esc(TIPO_TXT[it.clase] || "")}${it.top ? " · ★ selección" : ""}</small><br><b>${esc(it.n)}</b>${det ? `<br><span class="p">${esc(det)}</span>` : ""}<br><small>${esc(it.que_ves || it.que_es || it.nota || it.ninos || "")}</small>${dist != null ? `<br><small>${kmTxt(dist)} de ${esc(casa.n)} (en línea recta)</small>` : ""}${it.coords_aprox ? "<br><small>Ubicación aproximada</small>" : ""}${it.url || it.fuente ? `<br><a href="${esc(it.url || it.fuente)}" target="_blank" rel="noopener">Ver más</a>` : ""}</div>`;
+  }
+  function pintarBuceoMapa() {
+    if (!mapa) return;
+    ["buceo", "escuelas", "actividades"].forEach((k) => grupos[k].clearLayers()); marcBuceo = {};
+    for (const d of D.destinos) for (const it of itemsBuceo(d)) {
+      const m = L.marker([it.lat, it.lng], { icon: L.divIcon({ className: "", html: `<i class="ico-mapa ${it.clase} ${it.top ? "top" : ""}">${ICONO[it.clase] || "•"}</i>`, iconSize: [26, 26], iconAnchor: [13, 13] }), zIndexOffset: it.top ? 400 : 100, title: it.n });
+      m.bindPopup(() => popupBuceo(it), { maxWidth: 270 });
+      m.addTo(grupos[it.grupo]); marcBuceo[it.destino + ":" + it.id] = m;
+    }
+    opacidadCasas();
+  }
+  function verEnMapa(clave) {
+    const m = marcBuceo[clave]; if (!m) return;
+    const grupo = Object.entries(grupos).find(([, g]) => g.hasLayer(m))?.[0];
+    if (grupo && aj.capasMapa[grupo] === false) { aj.capasMapa[grupo] = true; guardar(); aplicarCapasMapa(); }
+    document.getElementById("mapa").scrollIntoView();
+    setTimeout(() => { mapa.invalidateSize(); mapa.setView(m.getLatLng(), 13); setTimeout(() => m.openPopup(), 250); }, 350);
+  }
   function pintarCasasMapa() {
     if (!mapa) return;
     grupoCasas.clearLayers();
@@ -250,7 +296,7 @@
   function verTodo() { mapa.fitBounds(L.latLngBounds(D.destinos.map((d) => [d.lat, d.lng])).pad(0.12)); }
   function irDestino(id, desplazar = true) {
     const d = D.destinos.find((x) => x.id === id);
-    const pts = d.casas.filter((c) => c.lat != null).map((c) => [c.lat, c.lng]);
+    const pts = [...d.casas.filter((c) => c.lat != null).map((c) => [c.lat, c.lng]), ...itemsBuceo(d).filter((x) => x.clase !== "lejos").map((x) => [x.lat, x.lng])];
     if (desplazar) document.getElementById("mapa").scrollIntoView();
     setTimeout(() => { mapa.invalidateSize(); pts.length > 1 ? mapa.fitBounds(L.latLngBounds(pts).pad(0.25), { maxZoom: 13 }) : mapa.setView([d.lat, d.lng], 11); }, desplazar ? 350 : 0);
   }
@@ -353,6 +399,40 @@
     </tbody></table>`;
   }
 
+  // ---------- buceo y qué hacer ----------
+  const SEL = [["mejor_sitio", "El mejor sitio"], ["sitio_mas_famoso", "El más famoso"], ["escuela_prestigio", "La escuela de más prestigio"], ["escuela_para_vivir", "Para vivir aquí"], ["escuela_nina", "Para la niña"], ["snorkel_nina", "Snorkel para la niña"], ["actividad_estrella", "Lo que no te puedes perder"]];
+  function pintarBuceo() {
+    const caja = $("#buceo"); if (!caja) return;
+    const ds = orden().map((x) => x.d).filter((d) => d.buceo);
+    caja.hidden = !ds.length; if (!ds.length) return;
+    const d = ds.find((x) => x.id === aj.buDestino) || ds[0], b = d.buceo;
+    const todos = itemsBuceo(d), porId = Object.fromEntries(todos.map((x) => [x.id, x]));
+    const casa = casaElegida(d.id);
+    const distTxt = (it) => { const k = it ? distanciaCasa(it) : null; if (k == null) return ""; const min = it.minutos_desde_san_blas; return `${kmTxt(k)} de la casa${min ? ` · unos ${min >= 90 ? (min / 60).toFixed(1).replace(".0", "") + " h" : min + " min"} en coche` : ""}`; };
+    $("[data-bu-destinos]").innerHTML = ds.map((x) => `<button class="chip ${x.id === d.id ? "activo" : ""}" data-bu-destino="${x.id}">${esc(x.nombre)}</button>`).join("");
+    const sel = SEL.filter(([k]) => b.seleccion?.[k]?.id).map(([k, et]) => {
+      const s = b.seleccion[k], it = porId[s.id] || (b.sitios || []).concat(b.escuelas || [], b.actividades || []).find((x) => x.id === s.id);
+      if (!it) return "";
+      return `<div class="bu-sel"><span class="et">${esc(et)}</span><h3>${esc(it.n)}</h3><p>${esc(s.por_que)}</p>${distTxt(porId[s.id]) ? `<span class="km">${distTxt(porId[s.id])}</span>` : ""}${porId[s.id] ? `<button class="boton borde" data-ver-bu="${d.id}:${esc(s.id)}">Ver en el mapa</button>` : ""}</div>`;
+    }).join("");
+    const esc2 = (b.escuelas || []);
+    const sitios = [...(b.sitios || [])].sort((x, y) => (porId[y.id]?.top ? 1 : 0) - (porId[x.id]?.top ? 1 : 0) || (distanciaCasa(porId[x.id] || {}) ?? 999) - (distanciaCasa(porId[y.id] || {}) ?? 999));
+    $("[data-buceo]").innerHTML = `
+      <div class="bu-seleccion">${sel}</div>
+      ${b.temporada || b.cuota_parque || b.comparacion_caribe ? `<div class="bu-nota">${b.temporada ? `<b>Temporada:</b> ${esc(b.temporada)} ` : ""}${b.cuota_parque ? `<br><b>Parque marino:</b> ${esc(b.cuota_parque)} ` : ""}${b.comparacion_caribe ? `<br><b>Comparado con el Caribe:</b> ${esc(b.comparacion_caribe)}` : ""}${casa ? `<br><small>Distancias en línea recta desde ${esc(casa.n)}${casa.aprox ? " (ubicación aproximada de la casa)" : ""}.</small>` : ""}</div>` : ""}
+      ${esc2.length ? `<div><h3 class="sub">Escuelas de buceo</h3><div class="tabla-scroll"><table class="tabla esc"><thead><tr><th>Escuela</th><th>Credencial</th><th>Open Water</th><th>Inmersiones</th><th>Niños</th><th>Distancia</th></tr></thead><tbody>${esc2.map((s) => { const it = porId[s.id]; return `<tr><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.n)}</a>` : esc(s.n)}${it?.top ? " ★" : ""}<small>${esc([s.zona, s.anios, s.calificacion].filter(Boolean).join(" · "))}</small>${s.residentes ? `<small>Residentes: ${esc(s.residentes)}</small>` : ""}</td><td><small style="color:var(--tinta2)">${esc(s.credencial || "—")}</small></td><td><b>${s.open_water_usd ? dinero(s.open_water_usd) : "—"}</b></td><td>${s.paquete_10_usd ? `10 por ${dinero(s.paquete_10_usd)}` : s.inmersion_usd ? `${dinero(s.inmersion_usd)} c/u` : "—"}</td><td><small style="color:var(--tinta2)">${esc(s.ninos || "—")}</small></td><td>${it ? `<button class="ver-mapa" data-ver-bu="${d.id}:${esc(s.id)}">${distTxt(it) || "ver"}</button>` : "—"}</td></tr>`; }).join("")}</tbody></table></div></div>` : ""}
+      ${sitios.length ? `<div><h3 class="sub">Sitios de buceo y snorkel · ${sitios.length}</h3><div class="bu-sitios">${sitios.map((s) => { const it = porId[s.id]; return `<div class="bu-sitio" ${it ? `data-ver-bu="${d.id}:${esc(s.id)}"` : ""}><i class="ico-mapa ${esc(s.tipo || "buceo")} ${it?.top ? "top" : ""}">${ICONO[s.tipo] || "🤿"}</i><b>${esc(s.n)}</b><small>${esc([TIPO_TXT[s.tipo], s.profundidad_m ? s.profundidad_m + " m" : "", s.nivel, s.desde_orilla ? "desde la orilla" : "", it ? distTxt(it) : ""].filter(Boolean).join(" · "))}</small><p>${esc(s.que_ves || s.por_que_top || "")}</p></div>`; }).join("")}</div></div>` : ""}
+      ${(b.actividades || []).length ? `<div><h3 class="sub">Qué más hacer · ${b.actividades.length}</h3><div class="bu-sitios">${b.actividades.map((s) => { const it = porId[s.id]; return `<div class="bu-sitio" ${it ? `data-ver-bu="${d.id}:${esc(s.id)}"` : ""}><i class="ico-mapa actividad ${it?.top ? "top" : ""}">✦</i><b>${esc(s.n)}</b><small>${esc([s.para_nina ? "con la niña" : "solo adultos", s.temporada, s.precio_txt, it ? distTxt(it) : ""].filter(Boolean).join(" · "))}</small><p>${esc(s.que_es || "")}</p></div>`; }).join("")}</div></div>` : ""}
+      ${b.pendiente?.length ? `<div><h3 class="sub">No pude comprobar</h3><ul class="pendiente">${b.pendiente.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}`;
+  }
+  function lineaBuceo(destId) {
+    const d = D.destinos.find((x) => x.id === destId); const b = d?.buceo; if (!b) return "";
+    const items = Object.fromEntries(itemsBuceo(d).map((x) => [x.id, x]));
+    const s = items[b.seleccion?.mejor_sitio?.id], e = items[b.seleccion?.escuela_prestigio?.id];
+    const partes = [s && distanciaCasa(s) != null ? `<b>${esc(s.n)}</b> ${kmTxt(distanciaCasa(s))}` : "", e && distanciaCasa(e) != null ? `<b>${esc(e.n)}</b> ${kmTxt(distanciaCasa(e))}` : ""].filter(Boolean);
+    return partes.length ? `<div class="buceo-linea">🤿 ${partes.join(" · ")} <a href="#buceo" data-ir-buceo="${destId}">ver buceo</a></div>` : "";
+  }
+
   // ---------- lo que no habías preguntado ----------
   const TONOS = { mal: "Puede tumbar el plan", ojo: "Cuesta o complica", bien: "A favor" };
   const TEMAS = { impuestos: "Impuestos", residencia: "Residencia", dinero: "Dinero", mascota: "Mascota", coche: "Coche", mudanza: "Mudanza", vuelos: "Vuelos", tramites: "Trámites", seguro: "Seguro médico", temblores: "Temblores", tsunami: "Tsunami", lluvias: "Lluvias", "luz-internet": "Luz e internet", agua: "Agua", salud: "Salud", mar: "El mar", colegio: "Colegio", vida: "Vida diaria", seguridad: "Seguridad", clima: "Clima" };
@@ -422,7 +502,7 @@
   function pintarEscenario() {
     $$("[data-escenario]").forEach((b) => b.classList.toggle("activo", b.dataset.escenario === aj.escenario));
     $$("[data-escenario-txt]").forEach((x) => (x.textContent = E().largo));
-    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarFaltaba(); pintarCasas();
+    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarFaltaba(); pintarBuceo(); pintarBuceoMapa(); pintarCasas();
   }
   function cambioServicios() { guardar(); pintarPortada(); pintarElegidas(); pintarRanking(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarCasas(); }
   function cambiarEscenario(id) {
@@ -438,6 +518,10 @@
     document.addEventListener("click", (ev) => {
       const t = ev.target;
       const esb = t.closest("[data-escenario]"); if (esb) { cambiarEscenario(esb.dataset.escenario); return; }
+      const vb = t.closest("[data-ver-bu]"); if (vb) { verEnMapa(vb.dataset.verBu); return; }
+      const bd = t.closest("[data-bu-destino]"); if (bd) { aj.buDestino = bd.dataset.buDestino; guardar(); pintarBuceo(); return; }
+      const ib = t.closest("[data-ir-buceo]"); if (ib) { ev.preventDefault(); aj.buDestino = ib.dataset.irBuceo; guardar(); pintarBuceo(); document.getElementById("buceo").scrollIntoView(); return; }
+      const cm = t.closest("[data-mostrar]"); if (cm) { const k = cm.dataset.mostrar; aj.capasMapa[k] = aj.capasMapa[k] === false; guardar(); aplicarCapasMapa(); opacidadCasas(); return; }
       const fd = t.closest("[data-fal-destino]"); if (fd) { aj.falDestino = fd.dataset.falDestino; guardar(); pintarFaltaba(); return; }
       if (t.closest("[data-fal-todas]")) { aj.falTodas = !aj.falTodas; guardar(); pintarFaltaba(); if (!aj.falTodas) document.getElementById("faltaba").scrollIntoView(); return; }
       const ff = t.closest("[data-fal-filtro]"); if (ff) { aj.falFiltro = ff.dataset.falFiltro; guardar(); pintarFaltaba(); return; }
@@ -489,7 +573,7 @@
     aj = {
       escenario: D.escenarios.some((x) => x.id === porLiga) ? porLiga : D.escenarios.some((x) => x.id === g.escenario) ? g.escenario : "familia",
       perfil: g.perfil === undefined ? base.id : g.perfil, pesos: { ...base.pesos, ...(g.pesos || {}) }, escala: Number.isInteger(g.escala) ? g.escala : 1,
-      capa: g.capa || "mapa", cotDestino: D.cotizacion.destinos[g.cotDestino] ? g.cotDestino : "roatan", mxn: !!(g.mxn ?? g.cot?.mxn), rentas: g.rentas || {}, servicios: g.servicios || {}, srvDestino: g.srvDestino || "elsalvador", falDestino: g.falDestino || "", falFiltro: g.falFiltro || "",
+      capa: g.capa || "mapa", cotDestino: D.cotizacion.destinos[g.cotDestino] ? g.cotDestino : "roatan", mxn: !!(g.mxn ?? g.cot?.mxn), rentas: g.rentas || {}, servicios: g.servicios || {}, srvDestino: g.srvDestino || "elsalvador", falDestino: g.falDestino || "", falFiltro: g.falFiltro || "", buDestino: g.buDestino || "", capasMapa: { casas: true, buceo: true, escuelas: true, actividades: true, ...(g.capasMapa || {}) },
       filtros: { destino: "", precio: "", larga: false, luz: false, cabe: false, ...(g.filtros || {}) },
     };
     aplicarEscala();
