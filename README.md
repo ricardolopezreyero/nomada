@@ -8,7 +8,7 @@
 
 > El mar enfrente, un colegio bonito cerca y una videollamada que no se cae.
 
-Recorrimos siete lugares del Caribe y del Pacífico que tienen la misma hora que Torreón o una hora más. En cada uno revisamos lo que de verdad importa para vivir ahí y trabajar a distancia: si la luz aguanta, si el Starlink es legal, cómo está la seguridad, qué hospital queda cerca, qué colegio hay para una niña de 5 años y cuánto cuesta todo al mes. Luego buscamos casas una por una, **84 en total, cada una con liga directa al anuncio**.
+Recorrimos siete lugares del Caribe y del Pacífico que tienen la misma hora que Torreón o una hora más. En cada uno revisamos lo que de verdad importa para vivir ahí y trabajar a distancia: si la luz aguanta, si el Starlink es legal, cómo está la seguridad, qué hospital queda cerca, qué colegio hay para una niña de 5 años y cuánto cuesta todo al mes. Luego buscamos casas una por una, **117 en total, cada una con liga directa al anuncio**.
 
 De los siete quedaron dos.
 
@@ -23,14 +23,14 @@ De los siete quedaron dos.
 <h3>Roatán, Honduras · <i>el paraíso</i></h3>
 El Caribe turquesa, el segundo arrecife más grande del mundo a unos metros de la orilla y la misma hora que Torreón. Hay vuelo directo desde Dallas.<br><br>
 <b>La casa:</b> <a href="https://beachrentalsroatan.com/">Casa Seaclusion, Sandy Bay</a>. Está frente al mar y ya tiene planta de luz y Starlink.<br>
-<b>Plan B:</b> <a href="https://www.roatanpropertymanagement.com/blue-sky-apt-3/">Blue Sky</a>, con vista al mar desde dos terrazas (USD 1,800 al mes), y <a href="https://www.roatanpropertymanagement.com/gibson-point/">Gibson Point</a>, frente al mar con alberca y muelle (USD 1,250).
+<b>Plan B:</b> <a href="https://www.roatanpropertymanagement.com/blue-sky-apt-3/">Blue Sky</a>, con vista al mar desde dos terrazas (USD 1,800 al mes), y <a href="https://www.roatanpropertymanagement.com/gibson-point/">Gibson Point</a>, frente al mar con alberca y muelle (USD 1,250).<br><b>Si no están libres:</b> <a href="https://www.roatanpropertymanagement.com/big-dolphin-2/">Big Dolphin</a>, 3 recámaras con alberca y muelle por USD 1,000, y <a href="https://www.roatanpropertymanagement.com/sundancer-7b1/">Sundancer 7B1</a>, junto al colegio, por USD 800.
 </td>
 <td width="50%" valign="top">
 <a href="https://nomada.capitaltorreon.com/#casas"><img src="publico/fotos/elsalvador-2.jpg" alt="Atardecer en El Tunco"></a>
 <h3>El Tunco · San Blas, El Salvador · <i>para quedarse</i></h3>
 Es el más seguro de la lista y el mejor para la familia. Hay un colegio acreditado a 23 minutos, hospitales serios en San Salvador y vuelos directos a Houston y Dallas.<br><br>
 <b>La casa:</b> <a href="https://remax-elite.com.sv/en/property/furnished-home-for-rent-at-residencial-lomas-de-san-blas-la-libertad-surf-city/">Lomas de San Blas</a>, con vista al mar, alberca y paneles solares, por USD 2,850 al mes.<br>
-<b>Solo o en pareja:</b> <a href="https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963">Rancho El Tunco</a>, con alberca grande a 300 m de la playa (USD 2,000).
+<b>Solo o en pareja:</b> <a href="https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963">Rancho El Tunco</a>, con alberca grande a 300 m de la playa (USD 2,000).<br><b>Si no están libres:</b> el <a href="https://www.bienesraicesenelsalvador.com/propiedad/rancho-playa-residencial-san-blas-con-club-de-playa-fte-al-mar-sc1-ceap-1307">rancho de Residencial San Blas</a>, con 5 recámaras, paneles solares y club de playa, por USD 2,500 con alberca incluida, y la <a href="https://realtorelsalvador.com/property/house-for-rent-in-el-salvador-2/">casa de El Mirador</a>, con vista panorámica por USD 1,500.
 </td>
 </tr>
 </table>
@@ -43,10 +43,10 @@ Arriba de la página hay un selector **Solo · Pareja · Familia**. Al cambiarlo
 
 | | 🧍 [Solo](https://nomada.capitaltorreon.com/?para=solo) | 👫 [Pareja](https://nomada.capitaltorreon.com/?para=pareja) | 👨‍👩‍👧 [Familia con niña de 5](https://nomada.capitaltorreon.com/?para=familia) |
 |---|---|---|---|
-| **Roatán**, al mes | USD 2,569 | USD 3,075 | USD 4,247 |
-| **El Salvador**, al mes | USD 3,268 | USD 3,599 | USD 4,958 |
+| **Roatán**, al mes | USD 2,799 | USD 3,305 | USD 4,847 |
+| **El Salvador**, al mes | USD 3,413 | USD 3,745 | USD 5,009 |
 
-Cada total incluye casa, luz, súper, coche, Starlink, ayuda en casa y dos viajes al año a Torreón. El colegio solo se suma en el caso de la familia. En la página cada cifra viene desglosada y se puede ver en pesos.
+Cada total incluye casa, luz, súper, coche, Starlink, limpieza (o empleada de planta en el caso de la familia) y dos viajes al año a Torreón. El colegio solo se suma con la niña; en El Salvador no está incluido porque el Colegio Maya no publica su colegiatura. En la página cada cifra viene desglosada y se puede ver en pesos.
 
 ---
 
@@ -76,6 +76,7 @@ San Juan del Sur y Popoyo (Nicaragua) quedaron fuera porque la aduana decomisa e
 - 🗺️ **[Mapa con satélite](https://nomada.capitaltorreon.com/#mapa)**: cada destino y cada casa, para ver la vista antes de pedir informes.
 - 🌴 **[Destino por destino](https://nomada.capitaltorreon.com/#destinos)**: luz, seguridad, salud, residencia, colegios, buceo y agencias de renta.
 - 🧮 **[Cotización](https://nomada.capitaltorreon.com/#cotizacion)**: el mes, la llegada, el primer año y del segundo año en adelante, en dólares o en pesos.
+- 🧑‍🍳 **[Servicios de la casa](https://nomada.capitaltorreon.com/#servicios)**: chef, limpieza, chofer, súper y alberca en Roatán y El Tunco · San Blas: 44 opciones con su precio y liga. Lo que marques se suma a la cotización.
 - 🔎 **[Todas las casas](https://nomada.capitaltorreon.com/#todas)**: filtra por precio, renta larga, respaldo de luz o «me caben».
 - ✍️ **[Antes de firmar](https://nomada.capitaltorreon.com/#firmar)**: lo que hay que preguntar y comprobar antes de mandar un depósito.
 
@@ -90,6 +91,7 @@ Lo que acomodes en la página se guarda solo. Si inicias sesión, también te lo
 
 ```
 datos/investigacion/*.json     lo que se encontró por destino (casas, colegios, luz, seguridad, salud, visa)
+datos/investigacion/segunda_vuelta/*.json   más casas y servicios de la casa en los dos finalistas
 datos/decision.json            calificaciones con su porqué, las dos casas, escenarios y cotización (se edita a mano)
 herramientas/armar.py          junta todo en publico/datos.json
 publico/                       la página (index.html, app.js, estilo.css, Leaflet)

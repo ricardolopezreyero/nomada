@@ -466,7 +466,77 @@
      },
      "cotiza_con": 1250
     }
-   }
+   },
+   "alternativas": [
+    {
+     "para": [
+      "familia"
+     ],
+     "n": "Big Dolphin · Gibson Point",
+     "url": "https://www.roatanpropertymanagement.com/big-dolphin-2/",
+     "precio": "USD 1,000 al mes, renta larga",
+     "txt": "3 recámaras en una comunidad de 6 casas con alberca, playa, muelle y cuidador. Palapa en la azotea con vista al mar."
+    },
+    {
+     "para": [
+      "familia"
+     ],
+     "n": "LunaMar · West End",
+     "url": "https://www.roatanpropertymanagement.com/lunamar/",
+     "precio": "USD 1,200 al mes, renta larga",
+     "txt": "3 recámaras con terraza al mar y brisa en el tercer piso."
+    },
+    {
+     "para": [
+      "familia"
+     ],
+     "n": "Skippy's · Sandy Bay",
+     "url": "https://www.roatanpropertymanagement.com/skippys/",
+     "precio": "USD 1,200 al mes, mínimo 6 meses",
+     "txt": "2 recámaras y loft entre jardín tropical, a pasos de la playa y cerca del colegio."
+    },
+    {
+     "para": [
+      "familia",
+      "pareja",
+      "solo"
+     ],
+     "n": "Turtle House · West End",
+     "url": "https://www.airbnb.com/rooms/1583336981172662652",
+     "precio": "USD 6,113 al mes en Airbnb",
+     "txt": "Tiene planta de luz garantizada y agua comunal 24/7. Sirve para llegar y ver casas con calma."
+    },
+    {
+     "para": [
+      "solo",
+      "pareja"
+     ],
+     "n": "Sundancer 7B1 · Sandy Bay",
+     "url": "https://www.roatanpropertymanagement.com/sundancer-7b1/",
+     "precio": "USD 800 al mes, mínimo 3 meses",
+     "txt": "2 recámaras más un loft de oficina, con alberca, playa y muelle de la comunidad. Está junto al colegio."
+    },
+    {
+     "para": [
+      "solo",
+      "pareja"
+     ],
+     "n": "Condos frente al mar · West End (Apt 3)",
+     "url": "https://www.airbnb.com/rooms/22957837",
+     "precio": "USD 3,313 al mes en Airbnb (negociable a largo plazo)",
+     "txt": "Vista completa al mar y alberca. El complejo tiene paneles solares y planta de gas, así que no se queda sin luz."
+    },
+    {
+     "para": [
+      "solo",
+      "pareja"
+     ],
+     "n": "Blue Sky Apt 1 · West End",
+     "url": "https://www.roatanpropertymanagement.com/blue-sky-apt-1/",
+     "precio": "USD 1,200 al mes, mínimo 6 meses",
+     "txt": "2 recámaras y 2 baños, nuevo y amueblado, en el mismo edificio que Blue Sky Apt 3."
+    }
+   ]
   },
   {
    "destino": "elsalvador",
@@ -536,7 +606,67 @@
      },
      "cotiza_con": 2000
     }
-   }
+   },
+   "alternativas": [
+    {
+     "para": [
+      "familia"
+     ],
+     "n": "Rancho en Residencial San Blas",
+     "url": "https://www.bienesraicesenelsalvador.com/propiedad/rancho-playa-residencial-san-blas-con-club-de-playa-fte-al-mar-sc1-ceap-1307",
+     "precio": "USD 2,500 al mes con contrato de un año",
+     "txt": "5 recámaras con paneles solares y alberca. La renta incluye el mantenimiento de la alberca, el jardín, la seguridad y el club de playa frente al mar. No dice que venga amueblado."
+    },
+    {
+     "para": [
+      "familia"
+     ],
+     "n": "Casa amueblada · Condominio San Blas",
+     "url": "https://www.encuentra24.com/el-salvador-es/bienes-raices-alquiler-casas/se-alquila-casa-amueblada-en-san-blas-la-libertad/33344592",
+     "precio": "USD 2,000 + 250 de mantenimiento",
+     "txt": "3 recámaras con alberca privada y cuarto de servicio, en condominio con club de playa, gimnasio y seguridad 24/7."
+    },
+    {
+     "para": [
+      "familia"
+     ],
+     "n": "Casa K4 · Condominio San Blas",
+     "url": "https://www.encuentra24.com/el-salvador-es/bienes-raices-alquiler-casas-de-playa/casa-de-playa-condominio-san-blas-amoblada-en-alquiler-una-planta/32360125",
+     "precio": "USD 1,800 + 180 de mantenimiento",
+     "txt": "Una sola planta con 3 recámaras, alberca y jardín grande. Piden fiador local."
+    },
+    {
+     "para": [
+      "familia",
+      "pareja",
+      "solo"
+     ],
+     "n": "Casa con vista panorámica · El Mirador, Surf City",
+     "url": "https://realtorelsalvador.com/property/house-for-rent-in-el-salvador-2/",
+     "precio": "USD 1,500 al mes",
+     "txt": "3 recámaras amuebladas con terraza al mar y a la montaña, en residencial cerrado. No tiene alberca y el anuncio es de 2023."
+    },
+    {
+     "para": [
+      "solo",
+      "pareja"
+     ],
+     "n": "Villa Encanto · Vistas de San Blas",
+     "url": "https://www.airbnb.mx/rooms/775303403014391314",
+     "precio": "USD 2,711 al mes en Airbnb",
+     "txt": "Vista al mar, alberca privada y jacuzzi, a 5 minutos caminando de la playa. Sirve para probar la zona 3 meses antes de firmar."
+    },
+    {
+     "para": [
+      "solo",
+      "pareja"
+     ],
+     "n": "Casa de Noomi · Xanadú",
+     "url": "https://www.airbnb.mx/rooms/6021052",
+     "precio": "USD 3,227 al mes en Airbnb",
+     "txt": "Superanfitrión con 453 evaluaciones. Vista al mar, alberca y la playa privada del club."
+    }
+   ]
   }
  ],
  "cotizacion": {
@@ -600,7 +730,69 @@
      "solo": "Gibson Point",
      "pareja": "Gibson Point",
      "familia": "Blue Sky, Apt 3"
-    }
+    },
+    "paquetes": [
+     {
+      "id": "limpieza",
+      "n": "Limpieza 3 días a la semana",
+      "corto": "limpieza 3 días",
+      "usd": 230,
+      "nota": "Empleada independiente pagada por día. Con agencia, a USD 75 la visita, saldría unos USD 975.",
+      "defecto": [
+       "solo",
+       "pareja"
+      ]
+     },
+     {
+      "id": "planta",
+      "n": "Empleada de planta",
+      "corto": "empleada de planta",
+      "usd": 600,
+      "nota": "Limpieza, ropa y cocina sencilla. Mínimo 2026: L 13,050 (USD 483) más el 13.º y el 14.º mes.",
+      "defecto": [
+       "familia"
+      ]
+     },
+     {
+      "id": "cocinera",
+      "n": "Cocinera de planta",
+      "corto": "cocinera",
+      "usd": 575,
+      "nota": "Sueldo mínimo de restaurantes (USD 492) con los meses 13 y 14 repartidos."
+     },
+     {
+      "id": "chef",
+      "n": "Chef a domicilio, 5 cenas a la semana",
+      "corto": "chef 5 cenas",
+      "usd": {
+       "solo": 1844,
+       "pareja": 1844,
+       "familia": 2387
+      },
+      "nota": "Detour Roatan: USD 84.99 la cena para 1–2 personas y USD 109.99 para 3–5. El súper va aparte."
+     },
+     {
+      "id": "chofer",
+      "n": "Chofer o taxi con reserva, unos 20 viajes al mes",
+      "corto": "chofer",
+      "usd": 600,
+      "nota": "Roatan Online cobra USD 25–30 por viaje. Se suma al coche que ya trae la cotización."
+     },
+     {
+      "id": "super",
+      "n": "Súper a domicilio, una entrega por semana",
+      "corto": "súper a domicilio",
+      "usd": 120,
+      "nota": "Roatan Fruit Dealer cobra desde USD 30 por entrega. Roatan Provisions no cobra envío en compras de más de USD 150."
+     },
+     {
+      "id": "alberca",
+      "n": "Mantenimiento de alberca",
+      "corto": "alberca",
+      "usd": 120,
+      "nota": "Estimado: no encontré precio publicado en la isla. En condominio suele venir incluido."
+     }
+    ]
    },
    "elsalvador": {
     "luz": [
@@ -629,7 +821,69 @@
      "solo": "Rancho Playa El Tunco",
      "pareja": "Rancho Playa El Tunco",
      "familia": "Lomas de San Blas"
-    }
+    },
+    "paquetes": [
+     {
+      "id": "limpieza",
+      "n": "Limpieza 3 días a la semana",
+      "corto": "limpieza 3 días",
+      "usd": 350,
+      "nota": "Unos USD 25–27 por día, 13 días al mes. Con agencia (RH Adonai, USD 50 el día) saldría unos USD 650.",
+      "defecto": [
+       "solo",
+       "pareja"
+      ]
+     },
+     {
+      "id": "planta",
+      "n": "Empleada de planta",
+      "corto": "empleada de planta",
+      "usd": 460,
+      "nota": "Pago de USD 408.80 (el mínimo de comercio y servicios) más aguinaldo e ISSS voluntario.",
+      "defecto": [
+       "familia"
+      ]
+     },
+     {
+      "id": "cocinera",
+      "n": "Cocinera de planta",
+      "corto": "cocinera",
+      "usd": 475,
+      "nota": "Entre USD 450 y 500 al mes."
+     },
+     {
+      "id": "chef",
+      "n": "Chef a domicilio, 5 cenas a la semana",
+      "corto": "chef 5 cenas",
+      "usd": {
+       "solo": 608,
+       "pareja": 1215,
+       "familia": 1823
+      },
+      "nota": "Chef privado (Melvin Pineda, en InEventos): USD 28 por persona y cena, servido."
+     },
+     {
+      "id": "chofer",
+      "n": "Motorista de tiempo completo",
+      "corto": "motorista",
+      "usd": 500,
+      "nota": "Entre USD 450 y 600 al mes. Si solo es para ir al aeropuerto, Tunco Life cobra USD 45–55 por viaje."
+     },
+     {
+      "id": "super",
+      "n": "Súper y mandados",
+      "corto": "súper y mandados",
+      "usd": 150,
+      "nota": "Compras en el Súper Selectos de El Encuentro. Tunco Beach Market entrega por USD 2, gratis desde USD 40."
+     },
+     {
+      "id": "alberca",
+      "n": "Mantenimiento de alberca",
+      "corto": "alberca",
+      "usd": 250,
+      "nota": "Unos USD 25 por visita, 2 o 3 a la semana, más químicos (cotización pública de 2025). En el rancho de Residencial San Blas viene incluido."
+     }
+    ]
    },
    "bocas": {
     "luz": [

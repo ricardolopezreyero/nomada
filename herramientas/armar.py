@@ -45,6 +45,12 @@ salida = {"fecha": dec["fecha"], "mxn": dec["tipo_cambio_mxn"], "criterios": dec
 total_casas = 0
 for clave, ed in dec["destinos"].items():
     d = json.loads((INV / f"{clave}.json").read_text())
+    # segunda vuelta (más casas y servicios de la casa), si existe
+    ex_p = INV / "segunda_vuelta" / f"{clave}.json"
+    ex = json.loads(ex_p.read_text()) if ex_p.exists() else {}
+    vistas = {c.get("url") for c in d.get("casas", [])}
+    nuevas = [dict(c, _nueva=True) for c in ex.get("casas", []) if c.get("url") and c.get("url") not in vistas]
+    d["casas"] = d.get("casas", []) + nuevas
     fotos = []
     cr = creditos.get(clave, [])
     for i in ed["fotos"]:
@@ -62,7 +68,7 @@ for clave, ed in dec["destinos"].items():
             "luz": limpio(c.get("respaldo_electrico"), 90), "internet": limpio(c.get("internet"), 120),
             "colegio": limpio(c.get("distancia_colegio"), 140), "url": c.get("url"), "fotos": (c.get("fotos") or [])[:6],
             "disp": limpio(c.get("disponible_o_fecha"), 140), "si": limpio(c.get("por_que_si"), 260), "no": limpio(c.get("por_que_no"), 260),
-            "verif": c.get("verificado", True),
+            "verif": c.get("verificado", True), "nueva": bool(c.get("_nueva")),
         })
     total_casas += len(casas)
     colegios = [{"n": s.get("nombre"), "zona": limpio(s.get("zona"), 80), "edades": limpio(s.get("edades"), 80), "idioma": limpio(s.get("idioma"), 80),
@@ -87,6 +93,12 @@ for clave, ed in dec["destinos"].items():
         "agencias": [{"n": limpio(a.get("nombre"), 90), "url": a.get("url")} for a in d.get("agencias_de_renta_larga", [])][:6],
         "casas": casas,
         "pendiente": [limpio(x, 260) for x in (d.get("lo_que_no_pude_comprobar") or [])][:8],
+        "servicios": [{"tipo": s.get("tipo"), "n": limpio(s.get("nombre"), 90), "zona": limpio(s.get("zona"), 90), "que": limpio(s.get("que_hace"), 220),
+                       "precio": limpio(s.get("precio_txt"), 180), "usd": s.get("precio_usd"), "unidad": s.get("unidad"), "url": s.get("url"),
+                       "contacto": limpio(s.get("contacto_publico"), 140), "verif": bool(s.get("verificado")), "fuente": s.get("fuente"), "nota": limpio(s.get("nota"), 220)}
+                      for s in ex.get("servicios", [])],
+        "sueldos": [{"c": limpio(x.get("concepto"), 140), "usd": x.get("usd"), "unidad": x.get("unidad"), "fuente": x.get("fuente"), "nota": limpio(x.get("nota"), 200)} for x in ex.get("sueldos", [])],
+        "pendiente_servicios": [limpio(x, 260) for x in (ex.get("lo_que_no_pude_comprobar") or [])][:8],
     })
 
 salida["total_casas"] = total_casas

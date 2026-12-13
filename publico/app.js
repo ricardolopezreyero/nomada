@@ -54,6 +54,14 @@
     const nombre = q.casas[e.id].toLowerCase();
     return d.casas.find((c) => c.n.toLowerCase().includes(nombre)) || null;
   }
+  // servicios de la casa: paquetes que se suman a la cotización (solo destinos con segunda vuelta)
+  const precioPaq = (pq, e = E()) => (typeof pq.usd === "object" ? pq.usd[e.id] : pq.usd);
+  function seleccion(id, e = E()) {
+    const q = D.cotizacion.destinos[id];
+    if (!q?.paquetes) return [];
+    const g = aj.servicios?.[id + ":" + e.id];
+    return Array.isArray(g) ? g : q.paquetes.filter((p) => (p.defecto || []).includes(e.id)).map((p) => p.id);
+  }
   // rentaManual: número para forzar la renta (cotizar una casa en particular)
   function cotizar(id, e = E(), rentaManual) {
     const q = D.cotizacion.destinos[id]; if (!q) return null;
@@ -69,7 +77,9 @@
       { id: "transporte", v: n(q.transporte), est: est(q.transporte) },
       { id: "colegio", v: e.ninos ? (n(q.colegio_anual) == null ? null : n(q.colegio_anual) / 12) : 0, est: est(q.colegio_anual), cero: !e.ninos },
       { id: "starlink", v: n(q.starlink), est: false },
-      { id: "ayuda", v: escala(q.ayuda, "ayuda"), est: est(q.ayuda) || e.id !== "familia", nota: F.ayuda_txt[e.id] },
+      q.paquetes
+        ? (() => { const sel = q.paquetes.filter((x) => seleccion(id, e).includes(x.id)); return { id: "ayuda", v: sel.reduce((s, x) => s + precioPaq(x, e), 0), est: true, nota: sel.length ? sel.map((x) => x.corto || x.n).join(", ") : "ninguno elegido", srv: true }; })()
+        : { id: "ayuda", v: escala(q.ayuda, "ayuda"), est: est(q.ayuda) || e.id !== "familia", nota: F.ayuda_txt[e.id] },
       { id: "viajes", v: n(q.vuelo_pp) * p * 2 / 12, est: true },
     ];
     const mes = filas.reduce((s, x) => s + (x.v || 0), 0);
@@ -145,6 +155,7 @@
           </div>
           <div class="total-mes"><span>Vivir aquí ${paraTxt(e)}, todo incluido${c.faltan.length ? ` (sin ${c.faltan.map((x) => nombreRenglon()[x].toLowerCase().replace(/ \(.*\)/, "")).join(" ni ")}, que no publican)` : ""}<br><small>Primer año: ${esc(dinero(c.anio))}</small></span><b>${esc(dinero(c.mes))}<small> /mes</small></b></div>
           <div class="plan-b"><b>Plan B:</b> ${el.plan_b.url ? `<a href="${esc(el.plan_b.url)}" target="_blank" rel="noopener">${esc(el.plan_b.nombre)}</a>` : esc(el.plan_b.nombre)}. ${esc(el.plan_b.txt)}</div>
+          ${(() => { const alt = (el.alternativas || []).filter((x) => x.para.includes(e.id)); return alt.length ? `<details class="alternativas"><summary>Si no está libre: ${alt.length} casas más en la zona</summary><ul>${alt.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.n)}</a><b>${esc(x.precio)}</b><span>${esc(x.txt)}</span></li>`).join("")}</ul></details>` : ""; })()}
           <div class="acciones">
             <a class="boton oscuro" href="${esc(el.casa_url)}" target="_blank" rel="noopener">Ver el anuncio</a>
             <button class="boton borde" data-ir-destino="${esc(d.id)}">Ver en el mapa</button>
@@ -287,7 +298,7 @@
     const nombre = nombreRenglon();
     const etiquetaRenta = `Renta · ${c.casa ? `<a href="${esc(c.casa.url)}" target="_blank" rel="noopener">${esc(c.casa.n)}</a> (${c.casa.rec} rec.)` : "casa"}`;
     $("[data-cot-tabla]").innerHTML = `<table class="tabla"><tbody>
-      ${c.filas.map((x) => `<tr><td>${x.id === "renta" ? etiquetaRenta : esc(nombre[x.id])}${x.id === "ayuda" && x.v != null ? `<span class="est">${esc(x.nota)}</span>` : ""}${x.id === "viajes" ? `<span class="est">${e.personas} ${e.personas === 1 ? "boleto" : "boletos"} redondos × 2</span>` : ""}${x.est && x.v != null && !x.cero ? '<span class="est">estimación</span>' : ""}${x.cero ? '<span class="est">no aplica</span>' : ""}</td><td>${x.v == null ? '<span class="falta">sin dato publicado</span>' : dinero(x.v)}</td></tr>`).join("")}
+      ${c.filas.map((x) => `<tr><td>${x.id === "renta" ? etiquetaRenta : x.srv ? '<a href="#servicios" data-ir-servicios="' + esc(aj.cotDestino) + '">Servicios de la casa</a>' : esc(nombre[x.id])}${x.id === "ayuda" && x.v != null ? `<span class="est">${esc(x.nota)}</span>` : ""}${x.id === "viajes" ? `<span class="est">${e.personas} ${e.personas === 1 ? "boleto" : "boletos"} redondos × 2</span>` : ""}${x.est && x.v != null && !x.cero ? '<span class="est">estimación</span>' : ""}${x.cero ? '<span class="est">no aplica</span>' : ""}</td><td>${x.v == null ? '<span class="falta">sin dato publicado</span>' : dinero(x.v)}</td></tr>`).join("")}
       <tr class="total"><td>Al mes</td><td>${dinero(c.mes)}</td></tr>
       <tr class="sub"><td>Al llegar: depósito (${n(c.q.deposito_meses)} ${n(c.q.deposito_meses) === 1 ? "mes" : "meses"}${est(c.q.deposito_meses) ? ", supuesto" : ""}) ${dinero(c.dep)}, batería ${dinero(c.bat)}, trámite ${c.tram == null ? "por cotizar" : dinero(c.tram)} y vuelo de ida ${dinero(c.ida)}</td><td>${dinero(c.unica)}</td></tr>
       <tr class="sub"><td>Primer año completo</td><td>${dinero(c.anio)}</td></tr>
@@ -297,6 +308,34 @@
     ${c.faltan.length ? `<p class="aviso">Falta dato publicado de: ${c.faltan.map((x) => esc(nombre[x].toLowerCase())).join(", ")}. El total no lo incluye.</p>` : ""}
     <p class="aviso">${esc(D.cotizacion.fuera)} ${esc(D.cotizacion.unica_vez.bateria[2])}.</p>`;
     pintarComparacion(); pintarEscenarios();
+  }
+
+  // ---------- servicios de la casa ----------
+  const TIPOS = [["chef", "Chef", "cocina en casa"], ["limpieza", "Limpieza", "casa y ropa"], ["transporte", "Transporte", "chofer, aeropuerto y coche"], ["super", "Súper", "quién compra y entrega"], ["alberca", "Alberca", "limpieza y químicos"], ["conserje", "Conserjería", "todo junto, un solo contacto"]];
+  function pintarServicios() {
+    const ds = D.destinos.filter((d) => d.servicios?.length && D.cotizacion.destinos[d.id]?.paquetes);
+    const caja = $("#servicios"); if (!caja) return;
+    caja.hidden = !ds.length; if (!ds.length) return;
+    if (!ds.some((d) => d.id === aj.srvDestino)) aj.srvDestino = ds[0].id;
+    const d = ds.find((x) => x.id === aj.srvDestino), q = D.cotizacion.destinos[d.id], e = E();
+    $("[data-srv-destinos]").innerHTML = ds.map((x) => `<button class="chip ${x.id === d.id ? "activo" : ""}" data-srv-destino="${x.id}">${esc(x.nombre)}</button>`).join("");
+    const sel = seleccion(d.id), suma = q.paquetes.filter((x) => sel.includes(x.id)).reduce((s, x) => s + precioPaq(x), 0);
+    $("[data-srv-paquete]").innerHTML = `<h3>Arma tu paquete</h3><p class="mini">${esc(d.nombre)}, ${paraTxt(e)}. Lo que marques se suma a la cotización de este destino.</p>
+      ${q.paquetes.map((x) => `<label><input type="checkbox" data-srv-paq="${x.id}" ${sel.includes(x.id) ? "checked" : ""}><span>${esc(x.n)}<small>${esc(x.nota || "")}</small></span><b>${dinero(precioPaq(x))}</b></label>`).join("")}
+      <div class="suma"><span>Servicios al mes</span><b>${dinero(suma)}</b></div>
+      <div class="acciones"><button class="boton oscuro" data-ir-cotiza="${d.id}">Ver en la cotización</button><button class="boton borde" data-srv-reset>Como estaba</button></div>`;
+    const grupos = TIPOS.map(([k, n, sub]) => ({ k, n, sub, l: d.servicios.filter((s) => s.tipo === k) })).filter((g) => g.l.length);
+    $("[data-srv-grupos]").innerHTML = grupos.map((g) => `<div class="srv-grupo"><h3>${esc(g.n)} <small>${esc(g.sub)} · ${g.l.length} ${g.l.length === 1 ? "opción" : "opciones"}</small></h3><div class="srv-lista">${g.l.map((s) => `
+      <div class="srv"><h4>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.n)}</a>` : esc(s.n)}</h4>
+        ${s.zona ? `<div class="zona">${esc(s.zona)}</div>` : ""}
+        <div>${esc(s.que)}</div>
+        ${s.precio ? `<div class="precio-s">${esc(s.precio)}</div>` : '<div class="precio-s" style="color:var(--tenue)">Precio por pedir</div>'}
+        ${s.contacto ? `<div class="zona">${esc(s.contacto)}</div>` : ""}
+        ${s.nota ? `<div class="zona">${esc(s.nota)}</div>` : ""}
+        <div class="marca-v ${s.verif ? "" : "no"}">${s.verif ? "Comprobado en su página" : "Sin comprobar"}${s.fuente && s.fuente !== s.url ? ` · <a href="${esc(s.fuente)}" target="_blank" rel="noopener">fuente</a>` : ""}</div>
+      </div>`).join("")}</div></div>`).join("")
+      + (d.sueldos?.length ? `<div class="srv-grupo"><h3>Sueldos de referencia</h3><ul class="sueldos">${d.sueldos.map((x) => `<li><b>${esc(x.c)}:</b> ${x.usd != null ? usd(x.usd) + (x.unidad ? " al " + esc(x.unidad) : "") : ""}${x.nota ? ` · ${esc(x.nota)}` : ""}${x.fuente ? ` · <a href="${esc(x.fuente)}" target="_blank" rel="noopener">fuente</a>` : ""}</li>`).join("")}</ul></div>` : "")
+      + (d.pendiente_servicios?.length ? `<div class="srv-grupo"><h3>No pude comprobar</h3><ul class="pendiente">${d.pendiente_servicios.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : "");
   }
   function pintarComparacion() {
     const nombre = nombreRenglon();
@@ -331,7 +370,7 @@
         <div class="precio-c">${c.mes ? usd(c.mes) + " <small>de renta al mes</small>" : c.noche ? usd(c.noche) + " <small>la noche</small>" : "Precio por consultar"}</div>
         ${r ? `<div class="vivir">Vivir aquí ${paraTxt()}: <b>${esc(dinero(r.mes))}</b>/mes${r.faltan.length ? "*" : ""}</div>` : ""}
         <div class="datos-c">${[c.rec ? c.rec + " rec." : "", c.banos ? c.banos + " baños" : "", c.plazo].filter(Boolean).map(esc).join(" · ")}</div>
-        <div class="marcas">${cabe(c) ? "<span>Te cabe</span>" : `<span class="no">Le faltan recámaras ${paraTxt()}</span>`}${c.larga ? "<span>Renta larga</span>" : '<span class="no">Plazo sin confirmar</span>'}${c.alberca ? "<span>Alberca</span>" : ""}${tieneLuz(c) ? `<span>Luz: ${esc(c.luz.split(/[(,;]/)[0])}</span>` : ""}${/starlink/i.test(c.internet) ? "<span>Starlink</span>" : ""}${c.verif === false ? '<span class="no">Sin verificar</span>' : ""}</div>
+        <div class="marcas">${c.nueva ? '<span class="nueva">Nueva</span>' : ""}${cabe(c) ? "<span>Te cabe</span>" : `<span class="no">Le faltan recámaras ${paraTxt()}</span>`}${c.larga ? "<span>Renta larga</span>" : '<span class="no">Plazo sin confirmar</span>'}${c.alberca ? "<span>Alberca</span>" : ""}${tieneLuz(c) ? `<span>Luz: ${esc(c.luz.split(/[(,;]/)[0])}</span>` : ""}${/starlink/i.test(c.internet) ? "<span>Starlink</span>" : ""}${c.verif === false ? '<span class="no">Sin verificar</span>' : ""}</div>
         ${c.si ? `<div class="datos-c">${esc(c.si)}</div>` : ""}
         <a class="ver" href="${esc(c.url)}" target="_blank" rel="noopener">Ver anuncio →</a>
       </div></article>`;
@@ -346,8 +385,9 @@
   function pintarEscenario() {
     $$("[data-escenario]").forEach((b) => b.classList.toggle("activo", b.dataset.escenario === aj.escenario));
     $$("[data-escenario-txt]").forEach((x) => (x.textContent = E().largo));
-    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarCasas();
+    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarCasas();
   }
+  function cambioServicios() { guardar(); pintarPortada(); pintarElegidas(); pintarRanking(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarCasas(); }
   function cambiarEscenario(id) {
     if (!D.escenarios.some((x) => x.id === id) || id === aj.escenario) return;
     aj.escenario = id; guardar();
@@ -361,6 +401,9 @@
     document.addEventListener("click", (ev) => {
       const t = ev.target;
       const esb = t.closest("[data-escenario]"); if (esb) { cambiarEscenario(esb.dataset.escenario); return; }
+      const sd = t.closest("[data-srv-destino]"); if (sd) { aj.srvDestino = sd.dataset.srvDestino; guardar(); pintarServicios(); return; }
+      if (t.closest("[data-srv-reset]")) { if (aj.servicios) delete aj.servicios[aj.srvDestino + ":" + aj.escenario]; cambioServicios(); return; }
+      const irs = t.closest("[data-ir-servicios]"); if (irs) { ev.preventDefault(); aj.srvDestino = irs.dataset.irServicios; guardar(); pintarServicios(); document.getElementById("servicios").scrollIntoView(); return; }
       const perfil = t.closest("[data-perfil]");
       if (perfil) { const p = D.perfiles.find((x) => x.id === perfil.dataset.perfil); aj.perfil = p.id; aj.pesos = { ...p.pesos }; guardar(); pintarPerfiles(); pintarPesos(); pintarPortada(); pintarElegidas(); pintarRanking(); pintarDestinos(); pintarCotiza(); pintarCasas(); return; }
       const fila = t.closest(".fila-rank"); if (fila && !t.closest("a")) { fila.classList.toggle("abierta"); return; }
@@ -387,6 +430,7 @@
       const t = ev.target;
       if (t.matches("[data-peso]")) { pintarPortada(); pintarElegidas(); pintarDestinos(); pintarCotiza(); pintarCasas(); }
       if (t.matches("[data-cot-destino]")) { aj.cotDestino = t.value; guardar(); pintarCotiza(); }
+      if (t.matches("[data-srv-paq]")) { const k = aj.srvDestino + ":" + aj.escenario; aj.servicios = aj.servicios || {}; const s = new Set(seleccion(aj.srvDestino)); t.checked ? s.add(t.dataset.srvPaq) : s.delete(t.dataset.srvPaq); aj.servicios[k] = [...s]; cambioServicios(); }
       if (t.matches("[data-cot-personas]")) cambiarEscenario(t.value);
       if (t.matches("[data-cot-mxn]")) { aj.mxn = t.checked; guardar(); pintarEscenario(); }
       if (t.matches("[data-f-destino]")) { aj.filtros.destino = t.value; guardar(); pintarCasas(); }
@@ -405,7 +449,7 @@
     aj = {
       escenario: D.escenarios.some((x) => x.id === porLiga) ? porLiga : D.escenarios.some((x) => x.id === g.escenario) ? g.escenario : "familia",
       perfil: g.perfil === undefined ? base.id : g.perfil, pesos: { ...base.pesos, ...(g.pesos || {}) }, escala: Number.isInteger(g.escala) ? g.escala : 1,
-      capa: g.capa || "mapa", cotDestino: D.cotizacion.destinos[g.cotDestino] ? g.cotDestino : "roatan", mxn: !!(g.mxn ?? g.cot?.mxn), rentas: g.rentas || {},
+      capa: g.capa || "mapa", cotDestino: D.cotizacion.destinos[g.cotDestino] ? g.cotDestino : "roatan", mxn: !!(g.mxn ?? g.cot?.mxn), rentas: g.rentas || {}, servicios: g.servicios || {}, srvDestino: g.srvDestino || "elsalvador",
       filtros: { destino: "", precio: "", larga: false, luz: false, cabe: false, ...(g.filtros || {}) },
     };
     aplicarEscala();
@@ -418,6 +462,7 @@
     $("[data-f-destino]").value = aj.filtros.destino; $("[data-f-precio]").value = aj.filtros.precio; $("[data-f-larga]").checked = aj.filtros.larga; $("[data-f-luz]").checked = aj.filtros.luz; $("[data-f-cabe]").checked = aj.filtros.cabe;
     $("[data-firmar]").innerHTML = D.antes_de_firmar.map((x) => `<li>${esc(x)}</li>`).join("");
     pintarPerfiles(); iniciarMapa(); pintarEscenario(); eventos();
+    if (location.hash.length > 1) { const destino = document.getElementById(location.hash.slice(1)); if (destino) requestAnimationFrame(() => destino.scrollIntoView()); }
   }
   iniciar().catch((e) => { console.error(e); document.querySelector("main").insertAdjacentHTML("afterbegin", '<p style="padding:20px">No se pudo cargar la investigación. Recarga la página.</p>'); });
   // RLR
