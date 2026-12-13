@@ -63,6 +63,34 @@
   "visa": "Los tres necesitan visa de turista de EE. UU. (B1/B2), la niña también: al dormir en Dallas se pasa migración y México no entra sin visa.",
   "caminos": [
     {
+      "id": "am",
+      "et": "El camino por Ciudad de México · la recomendada",
+      "tarjeta": "Inbursa Aeroméxico Horizon",
+      "programa": "Aeroméxico Rewards",
+      "pasos": [
+        "Sacar la Horizon de Inbursa: es la tarjeta de Aeroméxico desde junio de 2026 (sustituyó a la de Santander).",
+        "Toda compra suma 2 puntos Aeroméxico por dólar (3 en Aeroméxico), 30,000 de bienvenida y hasta 30,000 al año por gasto.",
+        "Canjear Torreón → Ciudad de México → San Pedro Sula con Aeroméxico; el vuelo corto a Roatán se paga aparte."
+      ],
+      "datos": [
+        "Anualidad: MXN 8,100 + IVA (folleto oficial)",
+        "Salón Premier ilimitado con 2 invitados y Priority Pass",
+        "Aeroméxico cobra en puntos según la fecha; las cuentas usan MXN 0.22 por punto."
+      ],
+      "meses": {
+        "turista": [
+          11,
+          22
+        ],
+        "primera": [
+          15,
+          29
+        ]
+      },
+      "calculo": "MXN 100,000 al mes ≈ USD 5,025 × 2 = 10,050 puntos, más 2,500 al mes del bono anual ≈ 12,550. Roatán para 3 en Premier ≈ 212,000 − 30,000 de bienvenida = 182,000 → 15 meses. En turista ≈ 167,000 − 30,000 = 137,000 → 11 meses.",
+      "url": "https://www.inbursa.com/sites/gfi/document/tdc-horizon-folleto.pdf"
+    },
+    {
       "id": "aa",
       "et": "El camino vía Dallas",
       "tarjeta": "INVEX AAdvantage World Elite",
@@ -89,25 +117,6 @@
       },
       "calculo": "MXN 100,000 al mes ≈ USD 5,020 ≈ 5,020 millas al mes. Redondo de 3 en primera al piso: 120,000 millas − 25,000 de bono = 95,000 → 19 meses. En turista: 60,000 − 25,000 = 35,000 → 7 meses.",
       "url": "https://www.invextarjetas.com.mx/"
-    },
-    {
-      "id": "am",
-      "et": "El camino por Ciudad de México",
-      "tarjeta": "American Express (Gold o Platinum) o una tarjeta Aeroméxico",
-      "programa": "Aeroméxico Rewards",
-      "pasos": [
-        "Los puntos de American Express México pasan a Aeroméxico Rewards: cada punto vale 1.15 puntos Aeroméxico.",
-        "Se canjea Torreón → Ciudad de México → San Pedro Sula con Aeroméxico.",
-        "El vuelo corto San Pedro Sula → Roatán (USD 93) se paga aparte: ningún programa de puntos lo cubre."
-      ],
-      "datos": [
-        "Amex México da 1 punto por dólar; Gold: USD 600 + IVA al año (según Amex y Kardmatch; por confirmar)",
-        "No revisé cuántos puntos Aeroméxico cuesta esta ruta: Aeroméxico cobra según la fecha.",
-        "Si se va por Ciudad de México, esta es la tarjeta que corresponde; la de United o la de American no sirven en Aeroméxico."
-      ],
-      "meses": null,
-      "calculo": "",
-      "url": "https://www.americanexpress.com/es-mx/beneficios/the-gold-card/"
     },
     {
       "id": "united",
@@ -252,5 +261,127 @@
       "USD 1,290 aprox. sumando los cinco vuelos sueltos"
     ]
   ],
-  "comparacion_nota": "Horarios y precios de Google Flights, 12-dic-2026, para enero de 2027. Si un vuelo de Aeroméxico se retrasa, CM Airlines no espera porque es otro boleto: conviene el vuelo de la tarde (15:25) para tener margen."
+  "comparacion_nota": "Horarios y precios de Google Flights, 12-dic-2026, para enero de 2027. Si un vuelo de Aeroméxico se retrasa, CM Airlines no espera porque es otro boleto: conviene el vuelo de la tarde (15:25) para tener margen.",
+  "competencia": {
+    "titulo": "Una sola tarjeta para todo el gasto: las tres a competir",
+    "ganadora": "Inbursa Aeroméxico Horizon",
+    "veredicto": "Para volar Aeroméxico, la Horizon da más puntos por cada peso, cuesta menos, se acepta en todos lados por ser Mastercard y trae lo importante: Salón Premier ilimitado con 2 invitados, Priority Pass, 2 ascensos a Premier al año y un 2x1. La Banorte United queda fuera: sus millas son de United y no sirven para volar Aeroméxico.",
+    "columnas": [
+      "",
+      "Inbursa Aeroméxico Horizon",
+      "Amex Platinum Aeroméxico",
+      "Banorte United Universe"
+    ],
+    "filas": [
+      [
+        "Puntos por dólar",
+        "2 (3 en Aeroméxico)",
+        "1.6 (4.8 en Aeroméxico)",
+        "3 millas (4 en United)"
+      ],
+      [
+        "Programa",
+        "Aeroméxico Rewards",
+        "Aeroméxico Rewards",
+        "MileagePlus de United: no sirve para Aeroméxico"
+      ],
+      [
+        "Al año con MXN 100,000 al mes",
+        "150,600 puntos",
+        "96,500 puntos",
+        "198,900 millas de United"
+      ],
+      [
+        "Al año con MXN 200,000 al mes",
+        "271,200 puntos",
+        "193,000 puntos",
+        "379,800 millas de United"
+      ],
+      [
+        "Al año con MXN 300,000 al mes",
+        "391,800 puntos",
+        "289,400 puntos",
+        "560,700 millas de United"
+      ],
+      [
+        "Bono de bienvenida",
+        "30,000 al gastar MXN 50,000 en 3 meses",
+        "32,000 al gastar USD 7,500 en 3 meses",
+        "35,000 al gastar USD 2,500 en 3 meses"
+      ],
+      [
+        "Bono anual por gasto",
+        "15,000 al llegar a MXN 500,000 y 15,000 más a MXN 750,000",
+        "Hasta 5 boletos 2x1 al año (nacional, EE. UU./Canadá, Sudamérica)",
+        "4,500 millas por trimestre"
+      ],
+      [
+        "Salas",
+        "Salón Premier ilimitado + 2 invitados; Priority Pass ilimitado",
+        "Salón Premier ilimitado + 2 acompañantes; salas Centurion y Priority Pass",
+        "Sin salas de United"
+      ],
+      [
+        "Nivel en la aerolínea",
+        "No vi que dé nivel",
+        "Platino de Aeroméxico al gastar USD 20,000 en 6 meses (según Amex; no lo vi en los términos)",
+        "No da nivel"
+      ],
+      [
+        "Otros",
+        "2 ascensos a Premier al año; 2x1 al gastar MXN 300,000; SkyPriority",
+        "SkyPriority para ti y 2 acompañantes; ascensos el primer año",
+        "2 maletas gratis; Premier Access"
+      ],
+      [
+        "Anualidad",
+        "MXN 8,100 + IVA (adicionales MXN 6,000)",
+        "USD 1,300 + IVA",
+        "MXN 5,800 + IVA"
+      ],
+      [
+        "Dónde se acepta",
+        "Mastercard: en casi todos lados",
+        "Amex: en menos comercios",
+        "Visa: en casi todos lados"
+      ]
+    ],
+    "viajes": [
+      [
+        "Roatán para 3, redondo, por Ciudad de México y San Pedro Sula",
+        "unos 167,000 puntos en turista · unos 212,000 en Premier",
+        "11 meses en turista · 15 en Premier",
+        "22 · 29"
+      ],
+      [
+        "Cancún para 3, redondo, por Ciudad de México",
+        "unos 44,000 en turista · unos 83,000 en Premier",
+        "2 meses · 5 en Premier",
+        "3 · 9"
+      ],
+      [
+        "Torreón–Ciudad de México de trabajo",
+        "MXN 2,477 turista · 4,101 Premier, redondo",
+        "Conviene pagarlo en efectivo con la tarjeta: canjear puntos en esta ruta rinde poco",
+        "—"
+      ]
+    ],
+    "viajes_nota": "Puntos estimados con el precio en efectivo de Google Flights y un valor de MXN 0.22 por punto (los blogs lo ponen entre 0.16 y 0.26); Aeroméxico cobra según la fecha y su sitio no cargó para comprobarlo. El vuelo corto San Pedro Sula–Roatán (USD 93) se paga aparte. Meses con la Horizon, contando el bono de bienvenida y el anual.",
+    "puebla": "Puebla: ni Aeroméxico ni Viva vuelan directo desde Torreón. Lo práctico es Torreón–Ciudad de México con Aeroméxico (4–5 vuelos al día) y autobús del aeropuerto a Puebla, unas 2 a 2.5 horas.",
+    "empresa": "Si el gasto es de la empresa, revisa con tu contador cómo facturarlo y deducirlo antes de pasarlo por una tarjeta personal. La Amex Aeroméxico tiene versión corporativa solo para persona moral; la Horizon da tarjetas adicionales y sus puntos caen en la cuenta del titular.",
+    "fuentes": [
+      [
+        "Folleto Horizon (Inbursa, sep-2026)",
+        "https://www.inbursa.com/sites/gfi/document/tdc-horizon-folleto.pdf"
+      ],
+      [
+        "Términos Amex Platinum Aeroméxico (2026)",
+        "https://www.americanexpress.com/content/dam/amex/es-mx/tarjetas-de-credito/aeromexico/TC_Platinum_Aeromexico.pdf"
+      ],
+      [
+        "Folleto Banorte United Universe (oct-2026)",
+        "https://www.banorte.com/dam/jcr:75d0e183-4c95-418a-9781-26420f8f8627/Folleto%20United_Universe%20oct26.pdf"
+      ]
+    ]
+  }
 }
