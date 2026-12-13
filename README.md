@@ -5,6 +5,8 @@
 <!-- RLR · Ricardo López Reyero -->
 Dónde vivir 2 a 3 años trabajando por videollamada, con Starlink, colegio cerca y buena vista. La investigación se hizo el 12 de diciembre de 2026 y cubre 7 destinos y 84 casas, con mapa, fotos, ranking ajustable y cotización.
 
+Arriba hay un selector, **Solo · Pareja · Familia**, que recalcula toda la página: la portada, las dos casas, el ranking (sin niños el colegio no cuenta), el mapa, los destinos, la cotización y el costo de vivir en cada una de las 84 casas. Liga directa a cada escenario: `?para=solo`, `?para=pareja` o `?para=familia`. Las casas y los supuestos de cada escenario están en `escenarios`, `factores` y `cotizacion.destinos[*].casas` de `datos/decision.json`.
+
 | Lugar | Destino | Calificación (perfil equilibrado) |
 |---|---|---|
 | 1 | El Tunco · San Blas, El Salvador | 7.3 |

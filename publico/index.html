@@ -34,14 +34,17 @@
     <span>Nómada</span>
   </a>
   <nav class="menu" aria-label="Secciones">
-    <a href="#casas">Las dos casas</a>
+    <a href="#casas">Casas</a>
     <a href="#ranking">Ranking</a>
     <a href="#mapa">Mapa</a>
     <a href="#destinos">Destinos</a>
     <a href="#cotizacion">Cotización</a>
-    <a href="#todas">Todas las casas</a>
+    <a href="#todas">Lista</a>
   </nav>
   <div class="herramientas">
+    <div class="escenario" role="group" aria-label="¿Quién va?">
+      <button data-escenario="solo">Solo</button><button data-escenario="pareja">Pareja</button><button data-escenario="familia">Familia</button>
+    </div>
     <button class="tam" data-tam="-1" aria-label="Letra más chica">A−</button>
     <button class="tam" data-tam="1" aria-label="Letra más grande">A+</button>
     <div class="cuenta" data-login-ct></div>
@@ -54,8 +57,9 @@
     <div class="portada-velo"></div>
     <div class="portada-texto">
       <p class="sobre">Investigación al <span data-fecha></span> · <span data-total-casas></span> casas en 7 destinos</p>
-      <h1>Roatán para el paraíso.<br><em>El Salvador para quedarse.</em></h1>
-      <p class="baja">Dónde vivir 2 a 3 años trabajando por videollamada, con Starlink, colegio cerca y una vista que valga la pena.</p>
+      <h1 data-titulo>Roatán para el paraíso.<br><em>El Salvador para quedarse.</em></h1>
+      <p class="baja" data-baja>Dónde vivir 2 a 3 años trabajando por videollamada, con Starlink, colegio cerca y una vista que valga la pena.</p>
+      <div class="escenario grande" role="group" aria-label="¿Quién va?"><button data-escenario="solo">Solo yo</button><button data-escenario="pareja">Dos adultos</button><button data-escenario="familia">Dos adultos y una niña</button></div>
       <div class="portada-botones">
         <a class="boton claro" href="#casas">Ver las dos casas</a>
         <a class="boton vidrio" href="#mapa">Abrir el mapa</a>
@@ -78,6 +82,7 @@
       <h2>Ranking</h2>
     </div>
     <div class="perfiles" role="group" aria-label="Qué pesa más" data-perfiles></div>
+    <p class="ranking-nota" data-ranking-nota></p>
     <ol class="ranking" data-ranking></ol>
     <details class="pesos">
       <summary>Ajustar lo que me importa</summary>
@@ -108,20 +113,25 @@
 
   <section id="cotizacion" class="seccion">
     <div class="encabezado">
-      <p class="ceja">Al mes, para tres personas</p>
+      <p class="ceja" data-cot-sub>Al mes</p>
       <h2>Cotización</h2>
     </div>
     <div class="cotiza">
       <div class="cotiza-controles">
         <label>Destino <select data-cot-destino></select></label>
-        <label>Personas <select data-cot-personas><option value="1">Solo yo</option><option value="2">Dos adultos</option><option value="3" selected>Dos adultos y una niña</option></select></label>
+        <label>¿Quién va? <select data-cot-personas><option value="solo">Solo yo</option><option value="pareja">Dos adultos</option><option value="familia">Dos adultos y una niña de 5</option></select></label>
         <label>Renta (USD al mes) <input type="number" min="0" step="50" data-cot-renta></label>
-        <label class="mxn"><input type="checkbox" data-cot-mxn> Ver en pesos</label>
+        <label class="mxn"><input type="checkbox" data-cot-mxn> Ver en pesos (toda la página)</label>
+        <p class="mini">Solo o en pareja la cotización usa una casa de 2 recámaras (dormir y oficina); con la niña, de 3. El súper, la luz y la ayuda en casa se ajustan a cuántos son, y el colegio solo cuenta con la niña.</p>
       </div>
       <div class="cotiza-tabla" data-cot-tabla></div>
     </div>
     <div class="cotiza-comparar">
-      <h3>Comparación entre destinos</h3>
+      <h3>Los tres escenarios</h3>
+      <div class="tabla-scroll" data-cot-escenarios></div>
+    </div>
+    <div class="cotiza-comparar">
+      <h3>Comparación entre destinos · <span data-escenario-txt></span></h3>
       <div data-cot-comparar></div>
     </div>
   </section>
@@ -134,6 +144,7 @@
         <select data-f-precio aria-label="Precio"><option value="">Cualquier precio</option><option value="1500">Hasta USD 1,500</option><option value="3000">Hasta USD 3,000</option><option value="6000">Hasta USD 6,000</option></select>
         <label class="chk"><input type="checkbox" data-f-larga> Renta larga confirmada</label>
         <label class="chk"><input type="checkbox" data-f-luz> Con respaldo de luz</label>
+        <label class="chk"><input type="checkbox" data-f-cabe> Me caben</label>
       </div>
     </div>
     <p class="conteo" data-conteo></p>

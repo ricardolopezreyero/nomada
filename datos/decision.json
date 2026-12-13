@@ -1,175 +1,825 @@
 {
-  "_autor": "RLR · Ricardo López Reyero",
-  "fecha": "2026-12-12",
-  "tipo_cambio_mxn": 19.85,
-  "criterios": [
-    {"id": "trabajo", "n": "Trabajo", "d": "Starlink legal, luz, horario e internet sin cortes del gobierno", "peso": 20},
-    {"id": "paraiso", "n": "Paraíso", "d": "Vista, mar, buceo y belleza para vivir", "peso": 20},
-    {"id": "colegio", "n": "Colegio", "d": "Colegio bonito y serio cerca", "peso": 15},
-    {"id": "salud", "n": "Salud", "d": "Hospital serio cerca y vuelo directo a Texas o México", "peso": 15},
-    {"id": "seguridad", "n": "Seguridad", "d": "Alerta de EE. UU., delito y estabilidad", "peso": 15},
-    {"id": "costo", "n": "Costo", "d": "Lo que cuesta vivir bien", "peso": 10},
-    {"id": "residencia", "n": "Residencia", "d": "Poder quedarse 2 a 3 años de forma legal", "peso": 5}
-  ],
-  "perfiles": [
-    {"id": "equilibrado", "n": "Equilibrado", "pesos": {"trabajo": 20, "paraiso": 20, "colegio": 15, "salud": 15, "seguridad": 15, "costo": 10, "residencia": 5}},
-    {"id": "paraiso", "n": "Manda el paraíso", "pesos": {"trabajo": 20, "paraiso": 35, "colegio": 10, "salud": 10, "seguridad": 10, "costo": 10, "residencia": 5}},
-    {"id": "familia", "n": "Manda la familia", "pesos": {"trabajo": 15, "paraiso": 10, "colegio": 25, "salud": 25, "seguridad": 20, "costo": 0, "residencia": 5}}
+ "_autor": "RLR · Ricardo López Reyero",
+ "fecha": "2026-12-12",
+ "tipo_cambio_mxn": 19.85,
+ "criterios": [
+  {
+   "id": "trabajo",
+   "n": "Trabajo",
+   "d": "Starlink legal, luz, horario e internet sin cortes del gobierno",
+   "peso": 20
+  },
+  {
+   "id": "paraiso",
+   "n": "Paraíso",
+   "d": "Vista, mar, buceo y belleza para vivir",
+   "peso": 20
+  },
+  {
+   "id": "colegio",
+   "n": "Colegio",
+   "d": "Colegio bonito y serio cerca",
+   "peso": 15
+  },
+  {
+   "id": "salud",
+   "n": "Salud",
+   "d": "Hospital serio cerca y vuelo directo a Texas o México",
+   "peso": 15
+  },
+  {
+   "id": "seguridad",
+   "n": "Seguridad",
+   "d": "Alerta de EE. UU., delito y estabilidad",
+   "peso": 15
+  },
+  {
+   "id": "costo",
+   "n": "Costo",
+   "d": "Lo que cuesta vivir bien",
+   "peso": 10
+  },
+  {
+   "id": "residencia",
+   "n": "Residencia",
+   "d": "Poder quedarse 2 a 3 años de forma legal",
+   "peso": 5
+  }
+ ],
+ "perfiles": [
+  {
+   "id": "equilibrado",
+   "n": "Equilibrado",
+   "pesos": {
+    "trabajo": 20,
+    "paraiso": 20,
+    "colegio": 15,
+    "salud": 15,
+    "seguridad": 15,
+    "costo": 10,
+    "residencia": 5
+   }
+  },
+  {
+   "id": "paraiso",
+   "n": "Manda el paraíso",
+   "pesos": {
+    "trabajo": 20,
+    "paraiso": 35,
+    "colegio": 10,
+    "salud": 10,
+    "seguridad": 10,
+    "costo": 10,
+    "residencia": 5
+   }
+  },
+  {
+   "id": "familia",
+   "n": "Manda la familia",
+   "pesos": {
+    "trabajo": 15,
+    "paraiso": 10,
+    "colegio": 25,
+    "salud": 25,
+    "seguridad": 20,
+    "costo": 0,
+    "residencia": 5
+   }
+  }
+ ],
+ "destinos": {
+  "roatan": {
+   "nombre": "Roatán",
+   "pais": "Honduras",
+   "zona_txt": "Misma hora que Torreón",
+   "dif": 0,
+   "frase": "El Caribe turquesa y el mejor buceo de la lista, con la misma hora que Torreón.",
+   "fotos": [
+    4,
+    1,
+    2,
+    6,
+    5,
+    3
+   ],
+   "notas": {
+    "trabajo": [
+     7,
+     "Misma hora que Torreón y Starlink legal (unos USD 44). En toda la isla se puede ir la luz, así que necesitas casa con planta."
+    ],
+    "paraiso": [
+     10,
+     "Mar turquesa y el arrecife mesoamericano a minutos en lancha: el mejor buceo de la lista."
+    ],
+    "colegio": [
+     5,
+     "BIIS, en Sandy Bay: en inglés, con grupos de 18, pero sin acreditación internacional, y el kínder es de 8 a 12."
+    ],
+    "salud": [
+     6,
+     "Hospital privado CEMESA, abierto las 24 h. Para algo grave hay vuelo directo a Dallas o Houston (unas 3 h)."
+    ],
+    "seguridad": [
+     5,
+     "EE. UU. pone a Honduras en nivel 3. Islas de la Bahía tuvo 24.9 homicidios por 100 mil en 2025."
+    ],
+    "costo": [
+     7,
+     "Renta larga de USD 900 a 1,800 al mes. La luz es cara: unos USD 0.33 por kWh."
+    ],
+    "residencia": [
+     6,
+     "No hay visa de nómada. La vía es la residencia de rentista (USD 2,500 al mes), que incluye a la familia. Confírmalo con un abogado."
+    ]
+   }
+  },
+  "elsalvador": {
+   "nombre": "El Tunco · San Blas",
+   "pais": "El Salvador",
+   "zona_txt": "Misma hora que Torreón",
+   "dif": 0,
+   "frase": "El más seguro y el mejor para la familia: colegio acreditado a 23 minutos y hospitales serios cerca.",
+   "fotos": [
+    2,
+    1,
+    5,
+    4,
+    3
+   ],
+   "notas": {
+    "trabajo": [
+     8,
+     "Misma hora que Torreón y Starlink legal. Hay cortes programados de 4 a 9 h, siempre con aviso."
+    ],
+    "paraiso": [
+     6,
+     "Atardeceres y surf de primer nivel, pero el mar es bravo para niños y el buceo es modesto. No es Caribe."
+    ],
+    "colegio": [
+     9,
+     "Colegio Maya (acreditado por NEASC, de PreK a 12.º) a 23 min sin tráfico. También está la Escuela Americana."
+    ],
+    "salud": [
+     8,
+     "Hospitales privados de San Salvador a unos 35 min y vuelos directos todos los días a Houston y Dallas."
+    ],
+    "seguridad": [
+     8,
+     "EE. UU. lo tiene en nivel 1 (junio de 2026). El riesgo es institucional: rige el régimen de excepción."
+    ],
+    "costo": [
+     6,
+     "Las casas buenas cuestan de USD 2,000 a 2,850. Las colegiaturas no se publican."
+    ],
+    "residencia": [
+     4,
+     "No hay visa de nómada. La F8 de rentista no permite trabajar en el país, y a los 200 días te vuelves residente fiscal."
+    ]
+   }
+  },
+  "bocas": {
+   "nombre": "Bocas del Toro",
+   "pais": "Panamá",
+   "zona_txt": "Una hora adelante",
+   "dif": 1,
+   "frase": "Casas sobre el agua y arrecife en la puerta; lo frágil es la salud y la política.",
+   "fotos": [
+    1,
+    2,
+    4,
+    3,
+    5
+   ],
+   "notas": {
+    "trabajo": [
+     5,
+     "Una hora adelante. En junio de 2025 el gobierno cortó el internet de toda la provincia unos 10 días."
+    ],
+    "paraiso": [
+     9,
+     "Casas sobre el agua, snorkel desde el muelle y Cayos Zapatilla."
+    ],
+    "colegio": [
+     5,
+     "Tangerine International (de PreK a 12.º), USD 380–395 al mes. Es la única confirmada abierta."
+    ],
+    "salud": [
+     3,
+     "Hospital público básico. Para algo serio: 1 h de vuelo a Ciudad de Panamá."
+    ],
+    "seguridad": [
+     7,
+     "EE. UU. lo pone en nivel 2. Es tranquilo, pero las protestas en tierra firme cortan carreteras y abasto."
+    ],
+    "costo": [
+     7,
+     "De USD 1,600 a 1,900 al mes por 6 meses en casas con agua y muelle."
+    ],
+    "residencia": [
+     3,
+     "La visa de trabajo remoto dura 18 meses como máximo y no queda claro que cubra a los dependientes."
+    ]
+   }
+  },
+  "minca": {
+   "nombre": "Minca · Santa Marta",
+   "pais": "Colombia",
+   "zona_txt": "Una hora adelante",
+   "dif": 1,
+   "frase": "El mejor colegio de la lista (IB) a media hora, pero hoy la seguridad no da para firmar años.",
+   "fotos": [
+    3,
+    6,
+    5,
+    4,
+    1,
+    2
+   ],
+   "notas": {
+    "trabajo": [
+     5,
+     "Una hora adelante. La empresa de luz cortó 12 h el 3 de diciembre. Starlink es legal."
+    ],
+    "paraiso": [
+     7,
+     "Selva fresca, cascadas y el mar al fondo. Buceo bueno y barato en Taganga y Tayrona."
+    ],
+    "colegio": [
+     10,
+     "Colegio Bilingüe Santa Marta: IB completo, unos USD 13,900 al año, a 35–45 min."
+    ],
+    "salud": [
+     5,
+     "Clínicas en Santa Marta, pero no confirmé terapia intensiva pediátrica: lo grave va a Barranquilla, a 2 h."
+    ],
+    "seguridad": [
+     3,
+     "EE. UU. pone a Colombia en nivel 3. Un grupo armado cobra extorsión al turismo y hubo paro armado en junio de 2026."
+    ],
+    "costo": [
+     7,
+     "Casas con vista de USD 1,000 a 2,800 al mes. El colegio es caro."
+    ],
+    "residencia": [
+     9,
+     "Visa de nómada digital hasta por 2 años, con familia, pidiendo unos USD 1,500 al mes."
+    ]
+   }
+  },
+  "atitlan": {
+   "nombre": "Lago de Atitlán",
+   "pais": "Guatemala",
+   "zona_txt": "Misma hora que Torreón",
+   "dif": 0,
+   "frase": "Volcanes sobre el lago, barato y en español; los especialistas quedan a horas.",
+   "fotos": [
+    1,
+    6,
+    4,
+    2,
+    3,
+    5
+   ],
+   "notas": {
+    "trabajo": [
+     7,
+     "Misma hora que Torreón, cortes cortos y Starlink legal (unos USD 48)."
+    ],
+    "paraiso": [
+     8,
+     "Volcanes sobre el lago. No hay mar, el lago tuvo alerta por cianobacterias en 2026 y el buceo de altura es limitado."
+    ],
+    "colegio": [
+     5,
+     "LIFE School (desde 1989), inmersión en inglés, unos USD 2,750 al año en primaria."
+    ],
+    "salud": [
+     3,
+     "Hospitalito básico. Los especialistas están en la capital, a 2–3.5 h."
+    ],
+    "seguridad": [
+     5,
+     "EE. UU. lo pone en nivel 3. El lago es tranquilo; el riesgo está en los senderos y los bloqueos."
+    ],
+    "costo": [
+     10,
+     "La más barata: casa con vista y alberca por unos USD 1,900 al mes."
+    ],
+    "residencia": [
+     8,
+     "Residencia para trabajo remoto de 1 a 5 años: piden USD 3,000 al mes con dependientes."
+    ]
+   }
+  },
+  "palomino": {
+   "nombre": "Palomino",
+   "pais": "Colombia",
+   "zona_txt": "Una hora adelante",
+   "dif": 1,
+   "frase": "Río, palmeras y la Sierra Nevada: precioso para una temporada, no para años.",
+   "fotos": [
+    2,
+    1,
+    3,
+    5
+   ],
+   "notas": {
+    "trabajo": [
+     3,
+     "La luz se va a diario y la única carretera se cerró varias veces en 2026."
+    ],
+    "paraiso": [
+     8,
+     "Donde el río se junta con el mar, con la Sierra Nevada al fondo."
+    ],
+    "colegio": [
+     3,
+     "Holss, un micro-colegio de naturaleza. No hay nada formal cerca."
+    ],
+    "salud": [
+     2,
+     "El hospital serio está a 1.5–2 h, si la carretera está abierta."
+    ],
+    "seguridad": [
+     3,
+     "Nivel 3 de EE. UU. y extorsión al turismo, igual que en Minca."
+    ],
+    "costo": [
+     7,
+     "Casas de USD 1,400 a 1,700 al mes, varias con paneles solares."
+    ],
+    "residencia": [
+     9,
+     "La misma visa de nómada digital de Colombia."
+    ]
+   }
+  },
+  "nicaragua": {
+   "nombre": "San Juan del Sur · Popoyo",
+   "pais": "Nicaragua",
+   "zona_txt": "Misma hora que Torreón",
+   "dif": 0,
+   "descartado": "La aduana decomisa el Starlink y los mexicanos necesitan visa consultada desde febrero de 2026.",
+   "frase": "Descartado: el Starlink no es legal y opinar en redes puede costar la deportación.",
+   "fotos": [
+    1,
+    5,
+    3,
+    4
+   ],
+   "notas": {
+    "trabajo": [
+     0,
+     "Starlink no está autorizado: la aduana lo decomisa. El 1 de agosto de 2026 hubo un apagón casi nacional."
+    ],
+    "paraiso": [
+     7,
+     "Bahía preciosa y playas de surf al norte (Marsella, Maderas)."
+    ],
+    "colegio": [
+     6,
+     "SJDS Day School, colegio bilingüe en una granja con vista."
+    ],
+    "salud": [
+     3,
+     "Lo serio está en Managua, a 2 h."
+    ],
+    "seguridad": [
+     2,
+     "EE. UU. lo pone en nivel 3, y opinar en redes puede llevar a detención o deportación."
+    ],
+    "costo": [
+     9,
+     "Es la playa más barata."
+    ],
+    "residencia": [
+     2,
+     "Visa consultada para mexicanos desde el 16 de febrero de 2026."
+    ]
+   }
+  }
+ },
+ "eleccion": [
+  {
+   "destino": "roatan",
+   "titulo": "El paraíso",
+   "casa_url": "https://beachrentalsroatan.com/",
+   "nombre": "Casa Seaclusion · Sandy Bay",
+   "renglon": "Playa enfrente, planta de luz y Starlink ya puestos, jardín cercado y el colegio a minutos.",
+   "precio_txt": "Tarifa larga por pedir (por noche: USD 150 el piso alto y USD 120 el bajo)",
+   "pros": [
+    "Planta de luz y Starlink: lo único que falla en Roatán ya está resuelto",
+    "Vista al mar desde la sala y la terraza, con lote de playa propio cruzando la calle",
+    "4 recámaras: oficina con puerta para tus llamadas",
+    "Jardín cercado de unos 3/4 de acre, en la zona de BIIS"
+   ],
+   "contras": [
+    "No publica precio mensual",
+    "No tiene alberca"
+   ],
+   "plan_b": {
+    "nombre": "Blue Sky, Apt 3 · West End",
+    "url": "https://www.roatanpropertymanagement.com/blue-sky-apt-3/",
+    "txt": "USD 1,800 al mes, mínimo 6 meses, libre desde diciembre de 2026. Tiene 3 recámaras, terrazas con vista al mar y queda a unos 8 min de BIIS. No dice si tiene planta: llévate una batería."
+   },
+   "cotiza_con": 1800,
+   "variantes": {
+    "solo": {
+     "nombre": "Casa Seaclusion, piso alto · Sandy Bay",
+     "renglon": "2 recámaras y 2 baños con terraza al mar, Starlink y planta de luz, con el lote de playa cruzando la calle.",
+     "precio_txt": "USD 150 la noche; la tarifa por mes hay que pedirla",
+     "pros": [
+      "Planta de luz y Starlink ya puestos",
+      "Terraza al frente con vista al mar",
+      "Una recámara para dormir y otra para la oficina",
+      "Playa propia cruzando la calle"
+     ],
+     "contras": [
+      "No publica precio mensual",
+      "No tiene alberca"
+     ],
+     "plan_b": {
+      "nombre": "Gibson Point Villas Beach Front · Gibson Bight",
+      "url": "https://www.roatanpropertymanagement.com/gibson-point/",
+      "txt": "USD 1,250 al mes más USD 50 de agua, mínimo 3 meses. Frente al mar, con alberca y muelle. Está ocupado en diciembre de 2026: hay que apartarlo para después."
+     },
+     "cotiza_con": 1250
+    },
+    "pareja": {
+     "nombre": "Casa Seaclusion, piso alto · Sandy Bay",
+     "renglon": "2 recámaras y 2 baños con terraza al mar, Starlink y planta de luz, con el lote de playa cruzando la calle.",
+     "precio_txt": "USD 150 la noche; la tarifa por mes hay que pedirla",
+     "pros": [
+      "Planta de luz y Starlink ya puestos",
+      "Terraza al frente con vista al mar",
+      "Una recámara para dormir y otra para la oficina",
+      "Playa propia cruzando la calle"
+     ],
+     "contras": [
+      "No publica precio mensual",
+      "No tiene alberca"
+     ],
+     "plan_b": {
+      "nombre": "Gibson Point Villas Beach Front · Gibson Bight",
+      "url": "https://www.roatanpropertymanagement.com/gibson-point/",
+      "txt": "USD 1,250 al mes más USD 50 de agua, mínimo 3 meses. Frente al mar, con alberca y muelle. Está ocupado en diciembre de 2026: hay que apartarlo para después."
+     },
+     "cotiza_con": 1250
+    }
+   }
+  },
+  {
+   "destino": "elsalvador",
+   "titulo": "Para quedarse tres años",
+   "casa_url": "https://remax-elite.com.sv/en/property/furnished-home-for-rent-at-residencial-lomas-de-san-blas-la-libertad-surf-city/",
+   "nombre": "Casa en Residencial Lomas de San Blas",
+   "renglon": "5 recámaras, alberca, paneles solares y salida directa a la playa, a 23 min del Colegio Maya.",
+   "precio_txt": "USD 2,850 al mes (el anuncio también dice 3,100, negociable)",
+   "pros": [
+    "Residencial con seguridad, club y la alberca incluida en el mantenimiento",
+    "Paneles solares y cisterna",
+    "Terraza con vista al mar",
+    "El agua va incluida en la renta"
+   ],
+   "contras": [
+    "El plazo no viene en el anuncio",
+    "En el mar de San Blas se surfea: la niña nada en la alberca"
+   ],
+   "plan_b": {
+    "nombre": "Rancho Playa El Tunco",
+    "url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963",
+    "txt": "USD 2,000 al mes con contrato de un año. Terreno de 1,400 m² con alberca grande. El anuncio es de 2022: hay que confirmar que siga libre."
+   },
+   "cotiza_con": 2850,
+   "variantes": {
+    "solo": {
+     "nombre": "Rancho Playa El Tunco",
+     "casa_url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963",
+     "renglon": "Terreno de 1,400 m² con alberca grande, A/C y WiFi, a 300 m de la playa de El Tunco.",
+     "precio_txt": "USD 2,000 al mes con contrato de un año (USD 2,500 a 6 meses)",
+     "pros": [
+      "Alberca grande y mucho terreno",
+      "Contrato de un año con precio publicado",
+      "A pie de la playa y de los restaurantes",
+      "Misma hora que Torreón"
+     ],
+     "contras": [
+      "El anuncio es de 2022: hay que confirmar precio y que siga libre",
+      "El Tunco es la parte más fiestera de la costa"
+     ],
+     "plan_b": {
+      "nombre": "Penthouse Sunrise · Playa San Blas",
+      "url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-4-apartamentos-penthouse-sunrise-playa-san-blas-sc1-ceap-nse-2259",
+      "txt": "USD 2,500 al mes, 2 recámaras a 50 m de la playa, en la zona más tranquila de San Blas."
+     },
+     "cotiza_con": 2000
+    },
+    "pareja": {
+     "nombre": "Rancho Playa El Tunco",
+     "casa_url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963",
+     "renglon": "Terreno de 1,400 m² con alberca grande, A/C y WiFi, a 300 m de la playa de El Tunco.",
+     "precio_txt": "USD 2,000 al mes con contrato de un año (USD 2,500 a 6 meses)",
+     "pros": [
+      "Alberca grande y mucho terreno",
+      "Contrato de un año con precio publicado",
+      "A pie de la playa y de los restaurantes",
+      "Misma hora que Torreón"
+     ],
+     "contras": [
+      "El anuncio es de 2022: hay que confirmar precio y que siga libre",
+      "El Tunco es la parte más fiestera de la costa"
+     ],
+     "plan_b": {
+      "nombre": "Penthouse Sunrise · Playa San Blas",
+      "url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-4-apartamentos-penthouse-sunrise-playa-san-blas-sc1-ceap-nse-2259",
+      "txt": "USD 2,500 al mes, 2 recámaras a 50 m de la playa, en la zona más tranquila de San Blas."
+     },
+     "cotiza_con": 2000
+    }
+   }
+  }
+ ],
+ "cotizacion": {
+  "_nota": "USD al mes. tramite = USD por persona. null = no hay dato publicado. est = estimación mía. Las casas se buscan por nombre en la investigación.",
+  "renglones": [
+   {
+    "id": "renta",
+    "n": "Renta"
+   },
+   {
+    "id": "luz",
+    "n": "Luz, agua y gas"
+   },
+   {
+    "id": "super",
+    "n": "Súper y comida"
+   },
+   {
+    "id": "transporte",
+    "n": "Coche o lanchas"
+   },
+   {
+    "id": "colegio",
+    "n": "Colegio (al año ÷ 12)"
+   },
+   {
+    "id": "starlink",
+    "n": "Starlink"
+   },
+   {
+    "id": "ayuda",
+    "n": "Ayuda en casa"
+   },
+   {
+    "id": "viajes",
+    "n": "2 viajes a Torreón al año"
+   }
   ],
   "destinos": {
-    "roatan": {
-      "nombre": "Roatán", "pais": "Honduras", "zona_txt": "Misma hora que Torreón", "dif": 0,
-      "frase": "El Caribe turquesa y el mejor buceo de la lista, con la misma hora que Torreón.",
-      "fotos": [4, 1, 2, 6, 5, 3],
-      "notas": {
-        "trabajo": [7, "Misma hora que Torreón y Starlink legal (unos USD 44). En toda la isla se puede ir la luz, así que necesitas casa con planta."],
-        "paraiso": [10, "Mar turquesa y el arrecife mesoamericano a minutos en lancha: el mejor buceo de la lista."],
-        "colegio": [5, "BIIS, en Sandy Bay: en inglés, con grupos de 18, pero sin acreditación internacional, y el kínder es de 8 a 12."],
-        "salud": [6, "Hospital privado CEMESA, abierto las 24 h. Para algo grave hay vuelo directo a Dallas o Houston (unas 3 h)."],
-        "seguridad": [5, "EE. UU. pone a Honduras en nivel 3. Islas de la Bahía tuvo 24.9 homicidios por 100 mil en 2025."],
-        "costo": [7, "Renta larga de USD 900 a 1,800 al mes. La luz es cara: unos USD 0.33 por kWh."],
-        "residencia": [6, "No hay visa de nómada. La vía es la residencia de rentista (USD 2,500 al mes), que incluye a la familia. Confírmalo con un abogado."]
-      }
-    },
-    "elsalvador": {
-      "nombre": "El Tunco · San Blas", "pais": "El Salvador", "zona_txt": "Misma hora que Torreón", "dif": 0,
-      "frase": "El más seguro y el mejor para la familia: colegio acreditado a 23 minutos y hospitales serios cerca.",
-      "fotos": [2, 1, 5, 4, 3],
-      "notas": {
-        "trabajo": [8, "Misma hora que Torreón y Starlink legal. Hay cortes programados de 4 a 9 h, siempre con aviso."],
-        "paraiso": [6, "Atardeceres y surf de primer nivel, pero el mar es bravo para niños y el buceo es modesto. No es Caribe."],
-        "colegio": [9, "Colegio Maya (acreditado por NEASC, de PreK a 12.º) a 23 min sin tráfico. También está la Escuela Americana."],
-        "salud": [8, "Hospitales privados de San Salvador a unos 35 min y vuelos directos todos los días a Houston y Dallas."],
-        "seguridad": [8, "EE. UU. lo tiene en nivel 1 (junio de 2026). El riesgo es institucional: rige el régimen de excepción."],
-        "costo": [6, "Las casas buenas cuestan de USD 2,000 a 2,850. Las colegiaturas no se publican."],
-        "residencia": [4, "No hay visa de nómada. La F8 de rentista no permite trabajar en el país, y a los 200 días te vuelves residente fiscal."]
-      }
-    },
-    "bocas": {
-      "nombre": "Bocas del Toro", "pais": "Panamá", "zona_txt": "Una hora adelante", "dif": 1,
-      "frase": "Casas sobre el agua y arrecife en la puerta; lo frágil es la salud y la política.",
-      "fotos": [1, 2, 4, 3, 5],
-      "notas": {
-        "trabajo": [5, "Una hora adelante. En junio de 2025 el gobierno cortó el internet de toda la provincia unos 10 días."],
-        "paraiso": [9, "Casas sobre el agua, snorkel desde el muelle y Cayos Zapatilla."],
-        "colegio": [5, "Tangerine International (de PreK a 12.º), USD 380–395 al mes. Es la única confirmada abierta."],
-        "salud": [3, "Hospital público básico. Para algo serio: 1 h de vuelo a Ciudad de Panamá."],
-        "seguridad": [7, "EE. UU. lo pone en nivel 2. Es tranquilo, pero las protestas en tierra firme cortan carreteras y abasto."],
-        "costo": [7, "De USD 1,600 a 1,900 al mes por 6 meses en casas con agua y muelle."],
-        "residencia": [3, "La visa de trabajo remoto dura 18 meses como máximo y no queda claro que cubra a los dependientes."]
-      }
-    },
-    "minca": {
-      "nombre": "Minca · Santa Marta", "pais": "Colombia", "zona_txt": "Una hora adelante", "dif": 1,
-      "frase": "El mejor colegio de la lista (IB) a media hora, pero hoy la seguridad no da para firmar años.",
-      "fotos": [3, 6, 5, 4, 1, 2],
-      "notas": {
-        "trabajo": [5, "Una hora adelante. La empresa de luz cortó 12 h el 3 de diciembre. Starlink es legal."],
-        "paraiso": [7, "Selva fresca, cascadas y el mar al fondo. Buceo bueno y barato en Taganga y Tayrona."],
-        "colegio": [10, "Colegio Bilingüe Santa Marta: IB completo, unos USD 13,900 al año, a 35–45 min."],
-        "salud": [5, "Clínicas en Santa Marta, pero no confirmé terapia intensiva pediátrica: lo grave va a Barranquilla, a 2 h."],
-        "seguridad": [3, "EE. UU. pone a Colombia en nivel 3. Un grupo armado cobra extorsión al turismo y hubo paro armado en junio de 2026."],
-        "costo": [7, "Casas con vista de USD 1,000 a 2,800 al mes. El colegio es caro."],
-        "residencia": [9, "Visa de nómada digital hasta por 2 años, con familia, pidiendo unos USD 1,500 al mes."]
-      }
-    },
-    "atitlan": {
-      "nombre": "Lago de Atitlán", "pais": "Guatemala", "zona_txt": "Misma hora que Torreón", "dif": 0,
-      "frase": "Volcanes sobre el lago, barato y en español; los especialistas quedan a horas.",
-      "fotos": [1, 6, 4, 2, 3, 5],
-      "notas": {
-        "trabajo": [7, "Misma hora que Torreón, cortes cortos y Starlink legal (unos USD 48)."],
-        "paraiso": [8, "Volcanes sobre el lago. No hay mar, el lago tuvo alerta por cianobacterias en 2026 y el buceo de altura es limitado."],
-        "colegio": [5, "LIFE School (desde 1989), inmersión en inglés, unos USD 2,750 al año en primaria."],
-        "salud": [3, "Hospitalito básico. Los especialistas están en la capital, a 2–3.5 h."],
-        "seguridad": [5, "EE. UU. lo pone en nivel 3. El lago es tranquilo; el riesgo está en los senderos y los bloqueos."],
-        "costo": [10, "La más barata: casa con vista y alberca por unos USD 1,900 al mes."],
-        "residencia": [8, "Residencia para trabajo remoto de 1 a 5 años: piden USD 3,000 al mes con dependientes."]
-      }
-    },
-    "palomino": {
-      "nombre": "Palomino", "pais": "Colombia", "zona_txt": "Una hora adelante", "dif": 1,
-      "frase": "Río, palmeras y la Sierra Nevada: precioso para una temporada, no para años.",
-      "fotos": [2, 1, 3, 5],
-      "notas": {
-        "trabajo": [3, "La luz se va a diario y la única carretera se cerró varias veces en 2026."],
-        "paraiso": [8, "Donde el río se junta con el mar, con la Sierra Nevada al fondo."],
-        "colegio": [3, "Holss, un micro-colegio de naturaleza. No hay nada formal cerca."],
-        "salud": [2, "El hospital serio está a 1.5–2 h, si la carretera está abierta."],
-        "seguridad": [3, "Nivel 3 de EE. UU. y extorsión al turismo, igual que en Minca."],
-        "costo": [7, "Casas de USD 1,400 a 1,700 al mes, varias con paneles solares."],
-        "residencia": [9, "La misma visa de nómada digital de Colombia."]
-      }
-    },
-    "nicaragua": {
-      "nombre": "San Juan del Sur · Popoyo", "pais": "Nicaragua", "zona_txt": "Misma hora que Torreón", "dif": 0,
-      "descartado": "La aduana decomisa el Starlink y los mexicanos necesitan visa consultada desde febrero de 2026.",
-      "frase": "Descartado: el Starlink no es legal y opinar en redes puede costar la deportación.",
-      "fotos": [1, 5, 3, 4],
-      "notas": {
-        "trabajo": [0, "Starlink no está autorizado: la aduana lo decomisa. El 1 de agosto de 2026 hubo un apagón casi nacional."],
-        "paraiso": [7, "Bahía preciosa y playas de surf al norte (Marsella, Maderas)."],
-        "colegio": [6, "SJDS Day School, colegio bilingüe en una granja con vista."],
-        "salud": [3, "Lo serio está en Managua, a 2 h."],
-        "seguridad": [2, "EE. UU. lo pone en nivel 3, y opinar en redes puede llevar a detención o deportación."],
-        "costo": [9, "Es la playa más barata."],
-        "residencia": [2, "Visa consultada para mexicanos desde el 16 de febrero de 2026."]
-      }
-    }
-  },
-  "eleccion": [
-    {
-      "destino": "roatan", "titulo": "El paraíso", "casa_url": "https://beachrentalsroatan.com/",
-      "nombre": "Casa Seaclusion · Sandy Bay",
-      "renglon": "Playa enfrente, planta de luz y Starlink ya puestos, jardín cercado y el colegio a minutos.",
-      "precio_txt": "Tarifa larga por pedir (por noche: USD 150 el piso alto y USD 120 el bajo)",
-      "pros": ["Planta de luz y Starlink: lo único que falla en Roatán ya está resuelto", "Vista al mar desde la sala y la terraza, con lote de playa propio cruzando la calle", "4 recámaras: oficina con puerta para tus llamadas", "Jardín cercado de unos 3/4 de acre, en la zona de BIIS"],
-      "contras": ["No publica precio mensual", "No tiene alberca"],
-      "plan_b": {"nombre": "Blue Sky, Apt 3 · West End", "url": "https://www.roatanpropertymanagement.com/blue-sky-apt-3/", "txt": "USD 1,800 al mes, mínimo 6 meses, libre desde diciembre de 2026. Tiene 3 recámaras, terrazas con vista al mar y queda a unos 8 min de BIIS. No dice si tiene planta: llévate una batería."},
-      "cotiza_con": 1800
-    },
-    {
-      "destino": "elsalvador", "titulo": "Para quedarse tres años", "casa_url": "https://remax-elite.com.sv/en/property/furnished-home-for-rent-at-residencial-lomas-de-san-blas-la-libertad-surf-city/",
-      "nombre": "Casa en Residencial Lomas de San Blas",
-      "renglon": "5 recámaras, alberca, paneles solares y salida directa a la playa, a 23 min del Colegio Maya.",
-      "precio_txt": "USD 2,850 al mes (el anuncio también dice 3,100, negociable)",
-      "pros": ["Residencial con seguridad, club y la alberca incluida en el mantenimiento", "Paneles solares y cisterna", "Terraza con vista al mar", "El agua va incluida en la renta"],
-      "contras": ["El plazo no viene en el anuncio", "En el mar de San Blas se surfea: la niña nada en la alberca"],
-      "plan_b": {"nombre": "Rancho Playa El Tunco", "url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963", "txt": "USD 2,000 al mes con contrato de un año. Terreno de 1,400 m² con alberca grande. El anuncio es de 2022: hay que confirmar que siga libre."},
-      "cotiza_con": 2850
-    }
-  ],
-  "cotizacion": {
-    "_nota": "USD al mes para 3 personas. null = no hay dato publicado. Las estimaciones mías van marcadas con est.",
-    "renglones": [
-      {"id": "renta", "n": "Renta"},
-      {"id": "luz", "n": "Luz, agua y gas"},
-      {"id": "super", "n": "Súper y comida"},
-      {"id": "transporte", "n": "Coche o lanchas"},
-      {"id": "colegio", "n": "Colegio (al año ÷ 12)"},
-      {"id": "starlink", "n": "Starlink"},
-      {"id": "ayuda", "n": "Ayuda en casa"},
-      {"id": "viajes", "n": "2 viajes a Torreón al año"}
+   "roatan": {
+    "luz": [
+     360,
+     "est"
     ],
-    "destinos": {
-      "roatan": {"casa": "Blue Sky, Apt 3", "renta": 1800, "luz": [360, "est"], "super": [900, "est"], "transporte": [400, ""], "colegio_anual": 1715, "starlink": 44, "ayuda": null, "vuelo_pp": 1200, "deposito_meses": 3, "tramite": null, "tramite_txt": "Residencia de rentista: honorarios de abogado por cotizar"},
-      "elsalvador": {"casa": "Lomas de San Blas", "renta": 2850, "luz": [250, "est"], "super": [800, "est"], "transporte": [400, "est"], "colegio_anual": null, "starlink": 49, "ayuda": 409, "vuelo_pp": 400, "deposito_meses": [2, "est"], "tramite": 780, "tramite_txt": "F8 por 2 años: USD 260 por persona"},
-      "bocas": {"casa": "Casa Blanca, Isla Solarte", "renta": 1890, "luz": [250, ""], "super": [500, ""], "transporte": [150, "est"], "colegio_anual": [4560, "est"], "starlink": 45, "ayuda": null, "vuelo_pp": 850, "deposito_meses": [1, "est"], "tramite": null, "tramite_txt": "Visa de trabajo remoto (máx. 18 meses): costo por confirmar"},
-      "minca": {"casa": "Casa privada en la selva", "renta": 1042, "luz": [160, ""], "super": [600, ""], "transporte": [200, ""], "colegio_anual": 13859, "starlink": 72, "ayuda": 502, "vuelo_pp": 988, "deposito_meses": [1, "est"], "tramite": 970, "tramite_txt": "Visa V de nómada: USD 239 más la cédula (unos USD 84) por persona"},
-      "atitlan": {"casa": "Casa con alberca, Santa Catarina", "renta": 1900, "luz": [55, ""], "super": [555, ""], "transporte": [150, "est"], "colegio_anual": 2750, "starlink": 48, "ayuda": 385, "vuelo_pp": 510, "deposito_meses": [1, "est"], "tramite": 975, "tramite_txt": "Residencia para trabajo remoto por 2 años: USD 325 por persona"},
-      "palomino": {"casa": "Sojito (solar)", "renta": 1711, "luz": [100, "est"], "super": [450, ""], "transporte": [60, ""], "colegio_anual": null, "starlink": 72, "ayuda": 502, "vuelo_pp": 988, "deposito_meses": [1, "est"], "tramite": 970, "tramite_txt": "Visa V de nómada (igual que Minca)"}
-    },
-    "unica_vez": {"bateria": [800, "est", "Batería portátil de 1 kWh: aguanta tu jornada con Starlink Mini y laptop"]},
-    "fuera": "No incluye seguro médico internacional con evacuación aérea: cotízalo aparte, porque en las islas no es opcional."
+    "super": [
+     900,
+     "est"
+    ],
+    "transporte": [
+     400,
+     ""
+    ],
+    "colegio_anual": 1715,
+    "starlink": 44,
+    "ayuda": null,
+    "vuelo_pp": 1200,
+    "deposito_meses": 3,
+    "tramite": null,
+    "tramite_txt": "Residencia de rentista: honorarios de abogado por cotizar",
+    "casas": {
+     "solo": "Gibson Point",
+     "pareja": "Gibson Point",
+     "familia": "Blue Sky, Apt 3"
+    }
+   },
+   "elsalvador": {
+    "luz": [
+     250,
+     "est"
+    ],
+    "super": [
+     800,
+     "est"
+    ],
+    "transporte": [
+     400,
+     "est"
+    ],
+    "colegio_anual": null,
+    "starlink": 49,
+    "ayuda": 409,
+    "vuelo_pp": 400,
+    "deposito_meses": [
+     2,
+     "est"
+    ],
+    "tramite": 260,
+    "tramite_txt": "F8 por 2 años: USD 260 por persona",
+    "casas": {
+     "solo": "Rancho Playa El Tunco",
+     "pareja": "Rancho Playa El Tunco",
+     "familia": "Lomas de San Blas"
+    }
+   },
+   "bocas": {
+    "luz": [
+     250,
+     ""
+    ],
+    "super": [
+     500,
+     ""
+    ],
+    "transporte": [
+     150,
+     "est"
+    ],
+    "colegio_anual": [
+     4560,
+     "est"
+    ],
+    "starlink": 45,
+    "ayuda": null,
+    "vuelo_pp": 850,
+    "deposito_meses": [
+     1,
+     "est"
+    ],
+    "tramite": null,
+    "tramite_txt": "Visa de trabajo remoto (máx. 18 meses): costo por confirmar",
+    "casas": {
+     "solo": "Casa Blanca Isla Solarte",
+     "pareja": "Casa Blanca Isla Solarte",
+     "familia": "Casa Blanca Isla Solarte"
+    }
+   },
+   "minca": {
+    "luz": [
+     160,
+     ""
+    ],
+    "super": [
+     600,
+     ""
+    ],
+    "transporte": [
+     200,
+     ""
+    ],
+    "colegio_anual": 13859,
+    "starlink": 72,
+    "ayuda": 502,
+    "vuelo_pp": 988,
+    "deposito_meses": [
+     1,
+     "est"
+    ],
+    "tramite": 323,
+    "tramite_txt": "Visa V de nómada: USD 239 más la cédula (unos USD 84) por persona",
+    "casas": {
+     "solo": "Casa privada en la selva",
+     "pareja": "Casa privada en la selva",
+     "familia": "Depa frente al mar en Playa Salguero"
+    }
+   },
+   "atitlan": {
+    "luz": [
+     55,
+     ""
+    ],
+    "super": [
+     555,
+     ""
+    ],
+    "transporte": [
+     150,
+     "est"
+    ],
+    "colegio_anual": 2750,
+    "starlink": 48,
+    "ayuda": 385,
+    "vuelo_pp": 510,
+    "deposito_meses": [
+     1,
+     "est"
+    ],
+    "tramite": 325,
+    "tramite_txt": "Residencia para trabajo remoto por 2 años: USD 325 por persona (piden USD 2,000 al mes de ingreso; 3,000 con dependientes)",
+    "casas": {
+     "solo": "Casa La Ceiba",
+     "pareja": "Casa La Ceiba",
+     "familia": "Casa en parque ecológico"
+    }
+   },
+   "palomino": {
+    "luz": [
+     100,
+     "est"
+    ],
+    "super": [
+     450,
+     ""
+    ],
+    "transporte": [
+     60,
+     ""
+    ],
+    "colegio_anual": null,
+    "starlink": 72,
+    "ayuda": 502,
+    "vuelo_pp": 988,
+    "deposito_meses": [
+     1,
+     "est"
+    ],
+    "tramite": 323,
+    "tramite_txt": "Visa V de nómada (igual que Minca), por persona",
+    "casas": {
+     "solo": "Casa Matilda",
+     "pareja": "Casa Matilda",
+     "familia": "Sojito"
+    }
+   }
   },
-  "antes_de_firmar": [
-    "Que te manden por escrito una prueba de velocidad hecha en la casa y la marca de su respaldo de luz (planta, solar o batería) y cuántas horas aguanta.",
-    "Qué pasa con la bomba de agua cuando se va la luz.",
-    "Cielo libre para el Starlink: que no lo tapen árboles ni cerros.",
-    "Contrato de 12 meses con opción a renovar, precio fijo en USD y depósito reembolsable.",
-    "Oficina con puerta y aire acondicionado, lejos del ruido de la calle.",
-    "Barandales y alberca con reja si va a vivir ahí una niña.",
-    "Visitar el colegio y pedir colegiatura, cupo y horario por escrito.",
-    "Probar 2 o 3 meses antes de firmar por años."
-  ]
+  "unica_vez": {
+   "bateria": [
+    800,
+    "est",
+    "Batería portátil de 1 kWh: aguanta tu jornada con Starlink Mini y laptop"
+   ]
+  },
+  "fuera": "No incluye seguro médico internacional con evacuación aérea: cotízalo aparte, porque en las islas no es opcional."
+ },
+ "antes_de_firmar": [
+  "Que te manden por escrito una prueba de velocidad hecha en la casa y la marca de su respaldo de luz (planta, solar o batería) y cuántas horas aguanta.",
+  "Qué pasa con la bomba de agua cuando se va la luz.",
+  "Cielo libre para el Starlink: que no lo tapen árboles ni cerros.",
+  "Contrato de 12 meses con opción a renovar, precio fijo en USD y depósito reembolsable.",
+  "Oficina con puerta y aire acondicionado, lejos del ruido de la calle.",
+  "Barandales y alberca con reja si va a vivir ahí una niña.",
+  "Visitar el colegio y pedir colegiatura, cupo y horario por escrito.",
+  "Probar 2 o 3 meses antes de firmar por años."
+ ],
+ "escenarios": [
+  {
+   "id": "solo",
+   "n": "Solo",
+   "largo": "Solo yo",
+   "personas": 1,
+   "adultos": 1,
+   "ninos": 0,
+   "rec_min": 2
+  },
+  {
+   "id": "pareja",
+   "n": "Pareja",
+   "largo": "Dos adultos",
+   "personas": 2,
+   "adultos": 2,
+   "ninos": 0,
+   "rec_min": 2
+  },
+  {
+   "id": "familia",
+   "n": "Familia",
+   "largo": "Dos adultos y una niña de 5",
+   "personas": 3,
+   "adultos": 2,
+   "ninos": 1,
+   "rec_min": 3
+  }
+ ],
+ "factores": {
+  "_nota": "Cómo cambia cada renglón según quién va (familia = 1). Son supuestos míos.",
+  "super": {
+   "solo": 0.45,
+   "pareja": 0.75,
+   "familia": 1
+  },
+  "luz": {
+   "solo": 0.75,
+   "pareja": 0.85,
+   "familia": 1
+  },
+  "ayuda": {
+   "solo": 0.5,
+   "pareja": 0.5,
+   "familia": 1
+  },
+  "ayuda_txt": {
+   "solo": "medio tiempo",
+   "pareja": "medio tiempo",
+   "familia": "tiempo completo"
+  }
+ }
 }

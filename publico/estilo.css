@@ -29,7 +29,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;margin:0
 /* portada */
 .portada{position:relative;min-height:min(86vh,820px);display:flex;align-items:flex-end;overflow:hidden;color:#fff}
 .portada-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.03)}
-.portada-velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,25,31,.05) 30%,rgba(3,25,31,.72) 100%)}
+.portada-velo{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,25,31,.0) 20%,rgba(3,25,31,.45) 50%,rgba(3,25,31,.82) 100%)}
 .portada-texto{position:relative;padding:0 clamp(18px,5vw,64px) clamp(40px,8vh,84px);max-width:980px}
 .sobre{margin:0 0 14px;font-size:14px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.92}
 .portada h1{font-size:clamp(38px,6.4vw,78px);line-height:1.02;font-weight:600}
@@ -219,7 +219,47 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;margin:0
 .visor-flecha{position:absolute;top:50%;transform:translateY(-50%);background:rgba(255,255,255,.12);border:0;color:#fff;font-size:42px;width:56px;height:56px;border-radius:50%;cursor:pointer}
 .visor-flecha.izq{left:16px}.visor-flecha.der{right:16px}
 
+/* escenario */
+.escenario{display:inline-flex;background:var(--arena);border:1px solid var(--linea);border-radius:999px;padding:3px}
+.escenario button{border:0;background:none;border-radius:999px;padding:6px 12px;font-weight:600;font-size:14px;cursor:pointer;color:var(--tinta2)}
+.escenario button.activo{background:var(--mar);color:#fff}
+.escenario.grande{margin:0 0 22px;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);backdrop-filter:blur(8px)}
+.escenario.grande button{color:#fff;font-size:15.5px;padding:9px 16px}
+.escenario.grande button.activo{background:#fff;color:var(--mar)}
+.ranking-nota{max-width:1200px;margin:-6px auto 14px;color:var(--tenue);font-size:14px}
+.costo-fila{color:var(--laguna)!important;font-weight:600}
+.costo-destino{display:flex;justify-content:space-between;align-items:baseline;gap:12px;background:var(--arena);border-radius:14px;padding:10px 16px;margin:12px 0 4px;color:var(--tinta2);font-size:15px}
+.costo-destino b{font-family:var(--serif);font-size:24px;color:var(--mar);white-space:nowrap}
+.costo-destino small,.total-mes b small{font-size:14px;font-family:var(--sans);color:var(--tinta2)}
+.total-mes span small{color:var(--tenue)}
+.off{opacity:.38}
+.barras i.off::after{background:#b9c3c6}
+.peso.apagado label span{color:var(--tenue);font-weight:500}
+.casa .vivir{font-size:14px;color:var(--tinta2)}
+.casa .vivir b{color:var(--laguna)}
+.casa.no-cabe{opacity:.72}
+.pin-casa.chica{background:#9fb4b8}
+.mini{margin:0;font-size:13px;color:var(--tinta2);font-weight:400}
+.tabla-scroll{overflow-x:auto}
+.tabla.esc{min-width:620px}
+.tabla.esc th{text-align:right;padding:8px 6px;border-bottom:2px solid var(--linea)}
+.tabla.esc th:first-child{text-align:left}
+.tabla.esc th button{border:0;background:none;font-weight:700;font-size:14.5px;cursor:pointer;color:var(--tinta2);padding:6px 10px;border-radius:999px}
+.tabla.esc th.activo button{background:var(--mar);color:#fff}
+.tabla.esc td{text-align:right}
+.tabla.esc td:first-child{text-align:left;font-weight:600}
+.tabla.esc td b{display:block;font-size:17px}
+.tabla.esc td small{display:block;font-size:12.5px;color:var(--tenue);font-weight:500}
+.tabla.esc td.activo{background:#eef8f6}
 @media (max-width:860px){
+  .barra .escenario button{padding:6px 9px;font-size:13px}
+  .barra .tam{display:none}
+  .barra{gap:8px}
+  .barra .herramientas{margin-left:auto}
+}
+@media (max-width:420px){
+  .marca span{display:none}
+  .barra .escenario button{padding:6px 8px}
   .menu{display:none}
   .fila-rank{grid-template-columns:34px 64px 1fr;gap:10px}
   .fila-rank img{width:64px;height:48px}

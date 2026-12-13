@@ -40,7 +40,7 @@ def limpio(s, n=600):
     return s if len(s) <= n else s[: n - 1].rsplit(" ", 1)[0] + "…"
 
 salida = {"fecha": dec["fecha"], "mxn": dec["tipo_cambio_mxn"], "criterios": dec["criterios"], "perfiles": dec["perfiles"],
-          "eleccion": dec["eleccion"], "cotizacion": dec["cotizacion"], "antes_de_firmar": dec["antes_de_firmar"], "destinos": []}
+          "eleccion": dec["eleccion"], "cotizacion": dec["cotizacion"], "escenarios": dec["escenarios"], "factores": dec["factores"], "antes_de_firmar": dec["antes_de_firmar"], "destinos": []}
 
 total_casas = 0
 for clave, ed in dec["destinos"].items():
