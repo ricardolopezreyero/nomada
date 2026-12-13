@@ -1,0 +1,536 @@
+{
+  "destino": "El Tunco / El Zonte / costa de La Libertad",
+  "pais": "El Salvador",
+  "lat": 13.4929,
+  "lng": -89.3841,
+  "zona_horaria": "UTC-6",
+  "diferencia_con_torreon_h": 0,
+  "resumen": "Costa de surf de verdad, a 40–50 min del aeropuerto y a 23–45 min sin tráfico de los colegios internacionales de Zaragoza y San Salvador, con la misma hora que Torreón y la tasa de homicidios más baja de la región (1.3 por 100 mil en 2025, cifra oficial). El mar es bravo (corrientes de retorno y casi sin salvavidas): para una niña de 5 años la alberca de la casa es la playa, y el buceo bueno está a hora y media (Los Cóbanos) o en lagos volcánicos. Lo delicado no es el crimen sino el marco: régimen de excepción vigente desde 2022, ninguna visa de nómada digital y una zona gris fiscal para quien trabaja físicamente desde el país.",
+  "colegios": [
+    {
+      "nombre": "Playa Vida Learning",
+      "zona": "El Zonte",
+      "edades": "4–15",
+      "idioma": "bilingüe (inglés/español)",
+      "acreditacion": null,
+      "colegiatura_usd_anual": null,
+      "inscripcion_usd": null,
+      "distancia_a_zona_recomendada": "en El Zonte; 5 min desde Xanadú, 12 min desde El Tunco, 17 min desde San Blas (OSRM sin tráfico)",
+      "que_lo_hace_bonito": "Abrió en sept-2025 en el pueblo de playa; aprendizaje por proyectos con arte, naturaleza, robótica y circuito ninja; recauda para un campus propio de más de 75 alumnos.",
+      "url": "https://pretalx.com/ab25/talk/8E8LAE/",
+      "verificado": false
+    },
+    {
+      "nombre": "Colegio Maya",
+      "zona": "Zaragoza, Carretera al Puerto de La Libertad km 16.5 (Complejo Tuscania)",
+      "edades": "PreK3 a 12.º grado",
+      "idioma": "bilingüe (inglés/español)",
+      "acreditacion": "NEASC (internacional), MINED; miembro de Tri-Association y AASCA; IEYC en preescolar; AP",
+      "colegiatura_usd_anual": null,
+      "inscripcion_usd": null,
+      "distancia_a_zona_recomendada": "23 min desde San Blas o El Tunco, 31 desde Xanadú, 33 desde El Zonte (OSRM sin tráfico; con tráfico de la mañana será más)",
+      "que_lo_hace_bonito": "Campus verde inaugurado en 2016, sobre la carretera que baja a la playa: es el colegio serio más cercano a la costa; preescolar por juego e indagación (IEYC). Tel. +503 2316-7800; admisiones +503 7207-5213.",
+      "url": "https://colegiomaya.edu.sv/en/",
+      "verificado": true
+    },
+    {
+      "nombre": "Academia Británica Cuscatleca (ABC)",
+      "zona": "Santa Tecla, km 10.5 Carretera a Santa Tecla",
+      "edades": "2–18",
+      "idioma": "inglés y español",
+      "acreditacion": "Council of International Schools; IB (MYP y DP), IPC, Cambridge IGCSE",
+      "colegiatura_usd_anual": null,
+      "inscripcion_usd": null,
+      "distancia_a_zona_recomendada": "no calculado; Santa Tecla queda más lejos que Zaragoza (estimo 40–50 min desde San Blas, sin comprobar)",
+      "que_lo_hace_bonito": "Campus de 13 acres; el colegio británico de referencia del país.",
+      "url": "https://ibo.org/school/000202/",
+      "verificado": false
+    },
+    {
+      "nombre": "Escuela Americana",
+      "zona": "San Salvador (Colonia Escalón)",
+      "edades": "PreK a 12.º grado",
+      "idioma": "inglés/español",
+      "acreditacion": null,
+      "colegiatura_usd_anual": null,
+      "inscripcion_usd": null,
+      "distancia_a_zona_recomendada": "34 min desde El Tunco o San Blas, 44 desde El Zonte (OSRM sin tráfico)",
+      "que_lo_hace_bonito": "El colegio americano tradicional de la capital. Una guía de terceros da EUR 5,494 de colegiatura 2025 y EUR 900 de inscripción, sin confirmar.",
+      "url": "https://www.jarniascyril.com/expatriation/guide-moving-to-el-salvador-expats/best-international-schools-el-salvador/",
+      "verificado": false
+    }
+  ],
+  "luz": {
+    "empresa": "DELSUR (Grupo EPM)",
+    "que_tan_seguido_se_va": "No hay índice público por playa. Hay cortes programados de mantenimiento cada mes (en oct-2026: Conchalío 9:00–16:00, Tamanique 8:00–12:00 y otros de hasta 9 h). DELSUR invierte USD 20 millones en reforzar la red de Surf City porque la demanda crece 25 % al año.",
+    "duracion_tipica": "programados: 4–9 h con aviso; fallas regionales recientes: horas, no días",
+    "apagones_largos_recientes": "1-ago-2026: falla regional, en El Salvador fue breve y parcial; 10-sep-2026: falla regional, normalizada el mismo día a las 12:50. No hallé un apagón general de un día entero. Aparte, el 18-mar-2026 hubo corte de agua en Tamanique y Chiltiupán de 5:30 a 16:00.",
+    "fuentes": [
+      "https://www.elsalvador.com/noticias/nacional/delsur-cortes-energia-octubre-luz/1298015/2026/",
+      "https://diario.elmundo.sv/economia/delsur-reporta-que-la-demanda-de-energia-crecio-25-en-2025-en-las-playas-de-surf-city",
+      "https://www.elsalvador.com/noticias/nacional/falla-electrica-el-salvador-10-de-septiembre/1292788/2026/",
+      "https://www.ejecentral.com.mx/tres-paises-de-centroamerica-regitran-apagon"
+    ]
+  },
+  "starlink": {
+    "legal_y_con_servicio": true,
+    "precio_mensual_usd": 49,
+    "nota_roaming_o_residencial": "Servicio legal desde abril de 2023. USD 49 al mes es el residencial de 2023; también se vende el Mini (equipo USD 200). El precio de 2026 no lo pude confirmar en la página oficial. Llevar el equipo propio y darlo de alta en el plan residencial local.",
+    "fuentes": [
+      "https://www.centralamerica.com/living/daily-life/starlink-in-central-america",
+      "https://www.bloomberglinea.com/2023/04/13/starlink-en-el-salvador-cuanto-cuesta-y-como-funciona/"
+    ]
+  },
+  "seguridad": {
+    "resumen": "Homicidios oficiales 2025: 82 en todo el país (1.3 por 100 mil). El régimen de excepción va en su 57.ª prórroga (27-nov a 26-dic-2026; 93,694 capturados en 4 años y 8 meses) y suspende el derecho de defensa, el plazo de 72 h para presentar al detenido ante un juez y la privacidad de las telecomunicaciones. Desde el 7-jun-2025 rige la Ley de Agentes Extranjeros, que pesa sobre ONG y medios. Para un extranjero discreto el riesgo de crimen es bajo; el riesgo es institucional.",
+    "nivel_alerta_EEUU": "Nivel 1 (precauciones normales)",
+    "fecha_alerta": "2026-06-25",
+    "riesgos_locales": "Ahogamientos por corrientes de retorno (un periodista de 28 años murió en El Zonte el 7-jun-2026); casi no hay salvavidas; las desembocaduras de los ríos son peligrosas; oleaje fuerte que inunda El Tunco, El Sunzal y El Zonte en temporada; los empleados del gobierno de EE. UU. no pueden usar buses públicos.",
+    "fuentes": [
+      "https://travel.state.gov/en/international-travel/travel-advisories/el-salvador.html",
+      "https://diario.elmundo.sv/politica/asamblea-prorroga-por-57-vez-el-regimen-de-excepcion-que-suma-93694-capturados",
+      "https://diario.elmundo.sv/nacionales/seguridad-oficializa-82-homicidios-durante-el-2025",
+      "https://www.hrw.org/news/2025/05/23/el-salvador-foreign-agents-law-targets-civil-society-media",
+      "https://diario.elmundo.sv/nacionales/un-periodista-hondureno-es-el-fallecido-en-la-playa-el-zonte",
+      "https://www.frommers.com/destinations/balsamo-coast/active-pursuits"
+    ]
+  },
+  "salud": {
+    "hospital_mas_cercano_serio": "Hospital de Diagnóstico (Colonia Escalón y Colonia Médica, San Salvador)",
+    "tiempo": "35 min desde San Blas, 36 desde El Tunco, 45 desde El Zonte (OSRM sin tráfico, hasta la Escalón)",
+    "pediatria_y_especialistas": "Urgencias pediátricas en Colonia Médica y Escalón, e inversión en pediatría en 2024 (fuente: publirreportaje). Consulta privada USD 39–70. No hallé acreditación internacional del hospital. En la costa solo hay clínicas.",
+    "fuentes": [
+      "https://www.revistaeyn.com/eyn-brandlab/hospital-de-diagnostico-liderazgo-en-medicina-avanzada-OK28444974",
+      "https://www.riotimesonline.com/cost-of-living-in-el-salvador-2026/"
+    ]
+  },
+  "visa": {
+    "programa": "No existe visa de nómada digital. La vía más cercana es la residencia temporal F8 de rentista. Los mexicanos entran como turistas sin visa: la SRE habla de 90 días; otras fuentes dicen 180, sin confirmar.",
+    "ingreso_minimo_usd_mes": 1635.2,
+    "duracion": "hasta 1 año (USD 140) o 2 años (USD 260), renovable; respuesta en unos 45 días hábiles; se pierde con más de 3 meses seguidos o 4 acumulados fuera del país",
+    "impuestos_sobre_ingreso_extranjero": "La reforma del 12-mar-2024 exenta el ingreso de fuente extranjera, pero según PwC se grava el trabajo hecho físicamente en el país, aunque el cliente pague desde fuera. La residencia fiscal empieza a los 200 días y las tasas van de 10 a 30 %. Además, la F8 pide una declaración jurada de que no habrá actividad remunerada en el país. Trabajar por videollamada desde El Salvador es zona gris: pedir dictamen a un abogado fiscal antes de mudarse.",
+    "permite_niños": true,
+    "fuentes": [
+      "https://drive.google.com/file/d/1KlJdk-2Dce6qY7iW7B8z4mMx7KuL66Fu/view",
+      "https://www.migracion.gob.sv/servicios/residencias/",
+      "https://www.ey.com/en_gl/technical/tax-alerts/2024-0695-el-salvadors-legislative-assembly-approves-reform-to-income-tax-law-exempting-foreign-source-income",
+      "https://taxsummaries.pwc.com/el-salvador/individual/income-determination",
+      "https://portales.sre.gob.mx/guiadeviaje/103-ficha-de-paises/262-el-salvador"
+    ]
+  },
+  "llegar_desde_torreon": {
+    "ruta": "Torreón → Ciudad de México → San Salvador (SAL), y luego 50 min en coche a El Zonte (40–45 a El Tunco/San Blas). Precios vistos por tramo: TRC–MEX redondo desde MXN 2,580 (Kayak); MEX–SAL sencillo desde USD 115 (Volaris). No hallé una tarifa combinada.",
+    "horas_aprox": 7,
+    "precio_redondo_usd_aprox": null,
+    "fuentes": [
+      "https://www.volaris.com/es-sv/vuelos-desde-el-salvador-a-mexico-df"
+    ]
+  },
+  "actividades": [
+    "buceo: modesto. Arrecife rocoso de Los Cóbanos (Sonsonate, 81 min sin tráfico desde El Zonte; mejor de nov a abr); lago de Ilopango (cráter con fumarolas, visibilidad de 1–6 m, Cristo a 30 m); Coatepeque. No es Caribe. Centros: Pacific Paradise Divers y WaterQuest (PADI), La Libertad Diving (SSI)",
+    "surf: Punta Roca, El Sunzal (olas suaves para aprender), El Zonte, El Tunco; escuelas para niños",
+    "volcán de Santa Ana y lago de Coatepeque (excursión de un día)",
+    "tortugas: liberación de ago a dic (Barra de Santiago y otras playas)",
+    "alberca y pozas en marea baja: el mar abierto no es para nado de niños pequeños; Frommer's señala Tamarindo (oriente) como de aguas más calmadas"
+  ],
+  "clima_y_riesgos": "Tropical caliente todo el año. Lluvias de mayo a octubre (tormentas por la tarde) y secas de noviembre a abril. Hay sismos frecuentes y oleajes de fondo que inundan la primera línea de El Tunco, El Sunzal y El Zonte. En oct-2026 llegó lluvia por la influencia del huracán Simon.",
+  "costo_vida_mensual_usd": {
+    "super_y_comida": null,
+    "luz_y_agua": 129,
+    "ayuda_domestica": null,
+    "transporte": null,
+    "notas": "Datos a dic-2026: servicios básicos USD 128.70 al mes para 85 m² (Numbeo vía Rio Times); una casa de playa con A/C gastará más. Internet fijo USD 35.67, celular USD 19.08, comida barata USD 6.75, cena para dos USD 50, gasolina regular USD 4.64 por galón. La canasta básica urbana es de USD 274.47 para un hogar de 3.73 personas (no sirve como presupuesto de expatriado). El salario mínimo de comercio es USD 408.80, referencia legal para la ayuda doméstica de tiempo completo, no una cotización.",
+    "fuentes": [
+      "https://www.riotimesonline.com/cost-of-living-in-el-salvador-2026/",
+      "https://elsalvadoradvisor.com/el-salvador-real-estate-guide-2026/"
+    ]
+  },
+  "agencias_de_renta_larga": [
+    {
+      "nombre": "RE/MAX ELITE El Salvador",
+      "url": "https://remax-elite.com.sv",
+      "telefono_o_contacto_publico": "formulario y teléfonos en cada anuncio"
+    },
+    {
+      "nombre": "Bienes Raíces en El Salvador",
+      "url": "https://bienesraicesenelsalvador.com",
+      "telefono_o_contacto_publico": "+503 7683-1670 / +503 7851-3928"
+    },
+    {
+      "nombre": "Propi (Propilatam)",
+      "url": "https://www.propilatam.com",
+      "telefono_o_contacto_publico": "en el sitio"
+    },
+    {
+      "nombre": "Encuentra24 – casas de playa en renta, La Libertad",
+      "url": "https://www.encuentra24.com/el-salvador-en/real-estate-for-rent-beach-homes/la-libertad",
+      "telefono_o_contacto_publico": "portal; contacto por anuncio"
+    },
+    {
+      "nombre": "Cari.one (índice de casas24 y encuentra24)",
+      "url": "https://casas.cari.one",
+      "telefono_o_contacto_publico": "índice; contacto en el anuncio original"
+    }
+  ],
+  "casas": [
+    {
+      "nombre": "Casa de playa en Playa El Zonte",
+      "zona": "El Zonte (Chiltiupán)",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 2,
+      "banos": 1.5,
+      "m2": 200,
+      "renta_mensual_usd": 2500,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "contrato de 6, 9 o 12 meses (según el texto del anuncio)",
+      "amueblada": true,
+      "vista": "no aclarada en el anuncio",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "no dice",
+      "mascotas": "no dice",
+      "distancia_colegio": "en el mismo pueblo que Playa Vida Learning (a pie o pocos minutos); Colegio Maya a 33 min sin tráfico (OSRM, 36 km)",
+      "url": "https://www.casas24.com/el-salvador-es/propiedades-residenciales-playa-alquiler/casa-de-playa-en-playa-el-zonte-la-libertad/33191863",
+      "fotos": [],
+      "disponible_o_fecha": "publicada 29-oct-2026; dice disponible desde dic-2026",
+      "por_que_si": "Única casa en renta larga hallada en El Zonte, el pueblo con el colegio nuevo y el ambiente más bonito; amueblada, A/C, piscina y jardín.",
+      "por_que_no": "Datos leídos en el índice cari.one y en el resumen del buscador (casas24/encuentra24 bloquean la lectura automática); una versión dice 2 recámaras y otra 3; hoy se renta en Airbnb; sin fotos accesibles; vista al mar no confirmada.",
+      "verificado": false
+    },
+    {
+      "nombre": "Xanadú, casa de mar en residencial privada",
+      "zona": "Xanadú / Tamanique (entre El Tunco y El Zonte)",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 3,
+      "banos": 3,
+      "m2": 250,
+      "renta_mensual_usd": 2200,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "mínimo 1 año, prorrogable",
+      "amueblada": true,
+      "vista": "al mar (según el anuncio)",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "incluido (según el anuncio)",
+      "mascotas": "no dice",
+      "distancia_colegio": "Playa Vida Learning (El Zonte) a 5 min; Colegio Maya a 31 min sin tráfico (OSRM, 33 km)",
+      "url": "https://www.casas24.com/el-salvador-es/propiedades-residenciales-playa-alquiler/se-alquila-xanadu-casa-de-mar-tamanique-la-libertad-residencial-privada-hermosa-casa-en-alquiler-ubicada-en-residenc/33286265",
+      "fotos": [],
+      "disponible_o_fecha": "publicada 19-nov-2026 (antes anunciada a USD 2,500 y 2,000)",
+      "por_que_si": "Residencial privada con vigilancia y mantenimiento incluidos, acceso a playa, piscina privada y vista al mar; a 5 min del colegio de El Zonte; precio en el nivel medio.",
+      "por_que_no": "Datos del índice y del buscador, no del anuncio abierto; otra versión del mismo residencial cobra aparte una cuota de vigilancia de USD 360; sin fotos accesibles.",
+      "verificado": false
+    },
+    {
+      "nombre": "Casa amueblada en Residencial Lomas de San Blas (RE/MAX ELITE, ID 170853)",
+      "zona": "Playa San Blas, La Libertad (Surf City)",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 5,
+      "banos": 4,
+      "m2": null,
+      "renta_mensual_usd": 2850,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "no dice",
+      "amueblada": true,
+      "vista": "terraza con vista al mar",
+      "alberca": true,
+      "respaldo_electrico": "solar",
+      "internet": "no dice",
+      "mascotas": "no dice",
+      "distancia_colegio": "Colegio Maya a 23 min sin tráfico (OSRM, 23 km); Playa Vida Learning a 17 min",
+      "url": "https://remax-elite.com.sv/en/property/furnished-home-for-rent-at-residencial-lomas-de-san-blas-la-libertad-surf-city/",
+      "fotos": [
+        "https://images.remax-ccamls.com/003063760014/hd/25_d4757ebdfae549e79bac6d19d663f53867caddda.jpg",
+        "https://images.remax-ccamls.com/003063760014/hd/26_7cd6904cb3af40448ff748be0cbbc02ef1c6e588.jpg",
+        "https://images.remax-ccamls.com/003063760014/hd/Piscina-principal_6ca8d5131ccd46ddaf553370387f84df91f1b4e2.jpg"
+      ],
+      "disponible_o_fecha": "disponible al 12-dic-2026 (anuncio abierto)",
+      "por_que_si": "La más completa para familia: paneles solares, cisterna, acceso directo a playa, club, seguridad, jardín, piscina y agua incluidos; la más cercana al Colegio Maya.",
+      "por_que_no": "La lista dice USD 2,850 pero la descripción dice USD 3,100 negociable; lote de 385 m² en 2 niveles (m² de construcción no publicados); San Blas es playa de surf, no de nado tranquilo.",
+      "verificado": true
+    },
+    {
+      "nombre": "Apartamento cerca de Playa San Blas (RE/MAX ELITE, ID 171288)",
+      "zona": "Plaza Guadalajara, cerca de Playa San Blas",
+      "lat": null,
+      "lng": null,
+      "tipo": "depa",
+      "recamaras": 2,
+      "banos": 2,
+      "m2": 110,
+      "renta_mensual_usd": 1950,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "no dice",
+      "amueblada": null,
+      "vista": "no dice",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "incluido (luz, agua e internet incluidos en la renta)",
+      "mascotas": "no dice",
+      "distancia_colegio": "Colegio Maya ~23 min sin tráfico (calculado desde Playa San Blas)",
+      "url": "https://remax-elite.com.sv/en/property/apartment-for-rent-near-san-blas-beach/",
+      "fotos": [
+        "https://images.remax-ccamls.com/003094388010/hd/1000539882_0abb16b519a449e5b4d095f11704f8e972a6868f.jpg",
+        "https://images.remax-ccamls.com/003094388010/hd/1000539939_0ff588a7f33648ab932cd102753c4a897e82cee3.jpg"
+      ],
+      "disponible_o_fecha": "disponible al 12-dic-2026 (anuncio abierto)",
+      "por_que_si": "Renta con luz, agua e internet incluidos: costo fijo y simple; a 2 min de la playa; piscina.",
+      "por_que_no": "Departamento sin vista confirmada y no frente al mar; no dice si está amueblado ni el plazo.",
+      "verificado": true
+    },
+    {
+      "nombre": "Penthouse Sunrise, Playa San Blas (código 2259)",
+      "zona": "Playa San Blas, La Libertad",
+      "lat": null,
+      "lng": null,
+      "tipo": "depa",
+      "recamaras": 2,
+      "banos": 2,
+      "m2": null,
+      "renta_mensual_usd": 2500,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "no dice (precio publicado al mes)",
+      "amueblada": true,
+      "vista": "2.ª fila, a 50 m de la playa; vista no confirmada",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "no dice",
+      "mascotas": "no dice",
+      "distancia_colegio": "Colegio Maya ~23 min sin tráfico (OSRM desde Playa San Blas)",
+      "url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-4-apartamentos-penthouse-sunrise-playa-san-blas-sc1-ceap-nse-2259",
+      "fotos": [
+        "https://assets.alterestate.com/fit-in/1280x960/filters:quality(70)/static/properties/78N8EQQ9DP/AXB6GF1CZT/wR3TvZqL68/Penthouse_Sunrise_Apartamentos_de_Lujo_en_Alquiler__Playa_San_Blas.jpeg",
+        "https://assets.alterestate.com/fit-in/1280x960/filters:quality(70)/static/properties/78N8EQQ9DP/2NUCI9QKRG/6e4Jyx3kYK/Penthouse_Sunrise_Apartamentos_de_Lujo_en_Alquiler__Playa_San_Blas_2.jpeg",
+        "https://assets.alterestate.com/fit-in/1280x960/filters:quality(70)/static/properties/78N8EQQ9DP/37GBBCHZCW/U9Ghn6kZYF/Penthouse_Sunrise_Apartamentos_de_Lujo_en_Alquiler__Playa_San_Blas_3.jpeg"
+      ],
+      "disponible_o_fecha": "anuncio de 11-mar-2026, edificio nuevo 2026",
+      "por_que_si": "Edificio nuevo, piscina propia por departamento, cerca de centros comerciales.",
+      "por_que_no": "Departamento de 2 recámaras sin jardín; plazo y vista no confirmados; anuncio de marzo.",
+      "verificado": true
+    },
+    {
+      "nombre": "Casa de playa frente al mar en Sihuapilapa, Mizata (código 2580)",
+      "zona": "Sihuapilapa / Mizata, Teotepeque",
+      "lat": null,
+      "lng": null,
+      "tipo": "villa",
+      "recamaras": 3,
+      "banos": 5,
+      "m2": null,
+      "renta_mensual_usd": 2700,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "no dice (venta USD 750,000 o renta)",
+      "amueblada": "semiamueblada",
+      "vista": "frente al mar, acceso directo",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "no dice",
+      "mascotas": "no dice",
+      "distancia_colegio": "Colegio Maya a 67 min sin tráfico (OSRM, 69 km); Playa Vida Learning a 35 min",
+      "url": "https://bienesraicesenelsalvador.com/propiedad/casa-de-playa-frente-al-mar-en-venta-o-alquiler-en-sihuapilapa-mizata-2580",
+      "fotos": [
+        "https://assets.alterestate.com/fit-in/1024x768/filters:quality(70)/static/properties/78N8EQQ9DP/QUE9NFVUF5/2tFu6Y3G5s/Casa_de_Playa_Frente_al_Mar_en_Venta_o_Alquiler_en_Sihuapilapa_Mizata.jpeg",
+        "https://assets.alterestate.com/fit-in/1280x960/filters:quality(70)/static/properties/78N8EQQ9DP/3P6H05JY46/6H8oq9DDch/Casa_de_Playa_Frente_al_Mar_en_Venta_o_Alquiler_en_Sihuapilapa_Mizata_5.jpeg",
+        "https://assets.alterestate.com/fit-in/1280x960/filters:quality(70)/static/properties/78N8EQQ9DP/3LZ3ITPEOP/MawJyNAcjs/Casa_de_Playa_Frente_al_Mar_en_Venta_o_Alquiler_en_Sihuapilapa_Mizata_6.jpeg",
+        "https://assets.alterestate.com/fit-in/1280x960/filters:quality(70)/static/properties/78N8EQQ9DP/6L8DJMESYF/vhS6doP3H6/Casa_de_Playa_Frente_al_Mar_en_Venta_o_Alquiler_en_Sihuapilapa_Mizata_7.jpeg"
+      ],
+      "disponible_o_fecha": "construida 2026; anuncio abierto al 12-dic-2026",
+      "por_que_si": "La vista más espectacular de la lista: piscina infinita al mar, decks, casa nueva en terreno de 560–800 m².",
+      "por_que_no": "Lejos de todo colegio (más de 1 h al Colegio Maya); se vende a la vez, el dueño podría vender; plazo no dice.",
+      "verificado": true
+    },
+    {
+      "nombre": "Rancho Playa El Tunco (código 1963)",
+      "zona": "El Tunco, Tamanique",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 2,
+      "banos": 3,
+      "m2": null,
+      "renta_mensual_usd": 2000,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "USD 2,000 con contrato de 1 año; USD 2,500 a 6 meses; luz aparte",
+      "amueblada": null,
+      "vista": "no dice; a 300 m de la playa",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "WiFi",
+      "mascotas": "no dice",
+      "distancia_colegio": "Colegio Maya a 23 min sin tráfico (OSRM, 25 km); Playa Vida Learning a 12 min",
+      "url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963",
+      "fotos": [
+        "https://assets.easybroker.com/property_images/3085147/49152181/EB-KV5147.jpg",
+        "https://assets.easybroker.com/property_images/3085147/49152182/EB-KV5147.jpg",
+        "https://assets.easybroker.com/property_images/3085147/49152183/EB-KV5147.jpg",
+        "https://assets.easybroker.com/property_images/3085147/49152187/EB-KV5147.jpg"
+      ],
+      "disponible_o_fecha": "anuncio fechado 30-jun-2022, sigue publicado; disponibilidad no confirmada",
+      "por_que_si": "Terreno de 1,400 m² con piscina grande, A/C y WiFi; equidistante del Colegio Maya y del colegio de El Zonte.",
+      "por_que_no": "Anuncio viejo (2022): precio y disponibilidad pueden haber cambiado; El Tunco es el punto más fiestero de la costa.",
+      "verificado": true
+    },
+    {
+      "nombre": "Casa frente al mar en Barra de Santiago (RE/MAX ELITE)",
+      "zona": "Barra de Santiago, Ahuachapán (fuera de la costa de La Libertad)",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 3,
+      "banos": 4,
+      "m2": 87,
+      "renta_mensual_usd": 1800,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "mínimo 1 año; depósito de 2 meses",
+      "amueblada": true,
+      "vista": "frente al mar, acceso directo a playa de arena volcánica",
+      "alberca": true,
+      "respaldo_electrico": "no dice (solo iluminación exterior solar)",
+      "internet": "sí",
+      "mascotas": "no dice",
+      "distancia_colegio": "lejos: no hay colegio internacional cerca (no calculado; la zona está a más de 2 h de San Salvador según mapa, sin comprobar)",
+      "url": "https://remax-elite.com.sv/en/property/furnished-beachfront-house-for-rent-in-barra-de-santiago-ahuachapan-for-residential-living-or-investment-subletting/",
+      "fotos": [
+        "https://images.remax-ccamls.com/003094070015/hd/BS1-terra503_e4bc7ecbbb1d414d9ee838546ef5e805c90c018d.jpg",
+        "https://images.remax-ccamls.com/003094070015/hd/Casa-Tropical-Moderna-con-Jardin-Vibrante-terra503_ac3f2d9e5c2040d99a59c8eaf1ce5e2a32164e7f.jpg"
+      ],
+      "disponible_o_fecha": "anuncio abierto al 12-dic-2026",
+      "por_que_si": "Frente al mar, manglares, tortugas (ago–dic), piscina con área de niños; contrato de un año confirmado.",
+      "por_que_no": "Muy lejos de colegios y hospitales serios; fuera del destino pedido; solo como referencia de precio.",
+      "verificado": true
+    },
+    {
+      "nombre": "Penthouse en Playa San Diego, 2.ª fila (código 1588)",
+      "zona": "Playa San Diego, La Libertad (al este del puerto)",
+      "lat": null,
+      "lng": null,
+      "tipo": "depa",
+      "recamaras": 1,
+      "banos": null,
+      "m2": null,
+      "renta_mensual_usd": 800,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "contrato de 1 año",
+      "amueblada": null,
+      "vista": "no dice; a 150 m de la playa",
+      "alberca": null,
+      "respaldo_electrico": "no dice",
+      "internet": "no dice",
+      "mascotas": "no dice",
+      "distancia_colegio": "no calculado (San Diego está al este del puerto de La Libertad)",
+      "url": "https://bienesraicesenelsalvador.com/propiedad/alquiler-penthouse-playa-san-diego-en-2da-fila-sc1-ceap-qj040-1588",
+      "fotos": [
+        "https://assets.easybroker.com/property_images/4803073/81412686/EB-RL3073.jpg",
+        "https://assets.easybroker.com/property_images/4803073/81412687/EB-RL3073.jpg",
+        "https://assets.easybroker.com/property_images/4803073/81412688/EB-RL3073.jpg"
+      ],
+      "disponible_o_fecha": "anuncio de 17-oct-2024; disponibilidad no confirmada",
+      "por_que_si": "Único del nivel de USD 1,500 o menos con contrato largo publicado; jacuzzi.",
+      "por_que_no": "Una sola recámara: chico para familia; anuncio de 2024.",
+      "verificado": true
+    },
+    {
+      "nombre": "Rancho de 4 habitaciones frente al mar en Playa San Blas (código 1716)",
+      "zona": "Playa San Blas, La Libertad",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 4,
+      "banos": 4,
+      "m2": null,
+      "renta_mensual_usd": 4000,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "mínimo 3 meses",
+      "amueblada": true,
+      "vista": "frente al mar",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "no dice",
+      "mascotas": "sí",
+      "distancia_colegio": "Colegio Maya ~23 min sin tráfico (OSRM desde Playa San Blas)",
+      "url": "https://bienesraicesenelsalvador.com/propiedad/rancho-de-playa-con-4-habitaciones-en-playa-san-blas-alquiler-1716",
+      "fotos": [
+        "https://assets.easybroker.com/property_images/4473485/74871197/EB-QE3485.jpeg",
+        "https://assets.easybroker.com/property_images/4473485/74871198/EB-QE3485.jpeg",
+        "https://assets.easybroker.com/property_images/4473485/74871199/EB-QE3485.jpeg",
+        "https://assets.easybroker.com/property_images/4473485/74871201/EB-QE3485.jpeg"
+      ],
+      "disponible_o_fecha": "sin fecha en el anuncio (fotos con versión de 2024)",
+      "por_que_si": "Frente al mar en terreno de 1,398 m², una planta, piscina, cisterna, acepta mascotas; nivel alto de presupuesto.",
+      "por_que_no": "Mínimo 3 meses (no confirma 6+); sin fecha de publicación; m² construidos no publicados.",
+      "verificado": true
+    }
+  ],
+  "fotos_destino": [
+    {
+      "archivo_commons": "File:2010.05.05.172922 El Tunco El Sunzal El Salvador.jpg",
+      "autor": "Hermann Luyken",
+      "licencia": "CC BY-SA 3.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:2010.05.05.172922_El_Tunco_El_Sunzal_El_Salvador.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2010.05.05.172922_El_Tunco_El_Sunzal_El_Salvador.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "La roca de El Tunco con oleaje y bañista"
+    },
+    {
+      "archivo_commons": "File:El-Tunco-La-Libertad-3.jpg",
+      "autor": "Pablo J Gonzalez 7",
+      "licencia": "CC BY-SA 4.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:El-Tunco-La-Libertad-3.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/1/14/El-Tunco-La-Libertad-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Atardecer en Playa El Tunco con la roca al fondo"
+    },
+    {
+      "archivo_commons": "File:Surfista en El Tunco.jpg",
+      "autor": "Casa Presidencial El Salvador",
+      "licencia": "CC0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Surfista_en_El_Tunco.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/8/85/Surfista_en_El_Tunco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Surfista en la playa de piedras de El Tunco"
+    },
+    {
+      "archivo_commons": "File:Playa Los Cóbanos.jpg",
+      "autor": "Pollito03",
+      "licencia": "CC BY-SA 4.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Playa_Los_C%C3%B3banos.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/8/80/Playa_Los_C%C3%B3banos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Costa rocosa de Los Cóbanos, la zona de buceo de arrecife"
+    },
+    {
+      "archivo_commons": "File:Coatepeque Vista.jpg",
+      "autor": "JMRAFFi",
+      "licencia": "CC BY 4.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Coatepeque_Vista.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Coatepeque_Vista.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Lago volcánico de Coatepeque desde el mirador"
+    }
+  ],
+  "veredicto": "Sí, con condiciones. (1) Vivir del lado San Blas–El Tunco, a 23 min sin tráfico del Colegio Maya, acreditado NEASC; El Zonte solo si Playa Vida convence en una visita, porque es muy nuevo y sin acreditación comprobada. (2) Casa en residencial con alberca, solar o planta: el mar es para surf, no para que nade una niña de 5 años, y hay cortes programados de 4–9 h. (3) Resolver antes la figura migratoria y fiscal: la F8 prohíbe trabajar en el país y quedarse más de 200 días puede volverlo residente fiscal. (4) Aceptar que vive bajo régimen de excepción.",
+  "lo_que_no_pude_comprobar": [
+    "Colegiaturas del Colegio Maya, la ABC y la Escuela Americana (no están publicadas); acreditación, cuota y web propia de Playa Vida Learning",
+    "Tiempos con tráfico real: todos los tiempos son de OSRM sin tráfico",
+    "Disponibilidad actual y fotos de las casas de casas24 y encuentra24 (bloquean la lectura automática); los datos de El Zonte y Xanadú vienen del índice cari.one y del buscador",
+    "Otras ofertas vistas solo en el índice, sin abrir: Playa Shalpa en primera fila USD 3,000 (6 rec., 23-nov-2026); casa en Condominio San Blas USD 1,200 (3 rec., 9-nov-2026); Carretera a Tamanique ID4025 USD 1,650 (2 rec., vista al mar, desde mar-2026); San Blas 4 rec. USD 2,400 (17-nov-2026); Bahía Dorada USD 3,500 (4 rec.); Atami USD 1,500 (2 rec.)",
+    "Precio de Starlink en 2026",
+    "Frecuencia de apagones por playa: no hay índice público por zona",
+    "Trato fiscal exacto del trabajo remoto hecho desde El Salvador (requiere dictamen)",
+    "Si los mexicanos tienen 90 o 180 días como turistas",
+    "La página de la alerta de EE. UU. bloquea la lectura automática; el Nivel 1 del 25-jun-2026 se vio en el buscador",
+    "Precio redondo combinado Torreón–San Salvador",
+    "Coordenadas exactas de cada casa: los anuncios no las publican, así que van en null"
+  ]
+}

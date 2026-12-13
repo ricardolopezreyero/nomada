@@ -1,0 +1,951 @@
+{
+ "destino": "Roatán, Islas de la Bahía",
+ "pais": "Honduras",
+ "lat": 16.3319,
+ "lng": -86.5656,
+ "zona_horaria": "UTC-6 (sin horario de verano)",
+ "diferencia_con_torreon_h": 0,
+ "resumen": "Roatán da mar de postal, buceo a minutos y la misma hora que Torreón, con casas amuebladas en renta larga desde USD 900 hasta 1,800 al mes cerca de un colegio abierto en inglés. Lo flojo es lo de fondo: un colegio barato y sin acreditación internacional (solo la hondureña), hospitales que resuelven lo básico, luz cara con cortes de isla completa, y una tasa de homicidios del departamento apenas abajo de la media de Honduras. Es un lugar para probar 2 o 3 meses antes de firmar 2 o 3 años.",
+ "colegios": [
+  {
+   "nombre": "Bay Islands International School (BIIS)",
+   "zona": "Sandy Bay (East Sandy Bay Beach Road)",
+   "edades": "PreK a 12.º",
+   "idioma": "Inglés (Common Core de EE. UU.)",
+   "acreditacion": "Secretaría de Educación de Honduras. El propio colegio dice que la acreditación internacional está en trámite, es decir, hoy no la tiene.",
+   "colegiatura_usd_anual": 1715,
+   "inscripcion_usd": null,
+   "distancia_a_zona_recomendada": "0–6 km: 5 min de Sandy Bay y Gibson Bight, 8 min de West End, 14 min de West Bay",
+   "que_lo_hace_bonito": "Grupos de 18 alumnos como máximo, colegio pequeño a un paso de la playa, proyectos de conservación con BICA y el Roatan Marine Park, banda y futbol.",
+   "url": "https://www.roatanschools.org/about-us/faqs",
+   "verificado": true,
+   "detalle": "Ciclo 2026–2027: USD 1,715 al año en preescolar y kínder, USD 2,610 de 1.º a 4.º; el total ya incluye la inscripción (el monto suelto no se desglosa ahí) más 11 mensualidades. Clases del 3-ago-2026 al 16-jun-2027. OJO: preescolar y kínder van solo de 8:00 a 12:00; de 1.º en adelante, de 8:00 a 15:00. Es una fundación sin fines de lucro con alumnado mayormente local."
+  },
+  {
+   "nombre": "Pristine Academy",
+   "zona": "Pristine Bay (dentro de Próspera)",
+   "edades": "",
+   "idioma": "Inglés",
+   "acreditacion": "No encontrada. Se describe como «de inspiración Montessori» e híbrida; antes fue campus de Guidepost Montessori.",
+   "colegiatura_usd_anual": null,
+   "inscripcion_usd": null,
+   "distancia_a_zona_recomendada": "19 km, unos 22–30 min desde Sandy Bay; cerca de French Harbour y Palmetto Bay",
+   "que_lo_hace_bonito": "Montessori dentro de un fraccionamiento con campo de golf y playa.",
+   "url": "https://www.schoolandcollegelistings.com/HN/Roat%C3%A1n/759903287201285/Pristine-Academy%2C-Roatan-Honduras",
+   "verificado": false,
+   "detalle": "Una publicación de abril de 2026 anuncia inscripciones 2026–2027 abiertas. Visto solo en el buscador: la página no se dejó abrir. Próspera está en disputa legal con el Estado; preguntar por la continuidad."
+  },
+  {
+   "nombre": "Escuela Bilingüe Roatán (ESBIR)",
+   "zona": "Mann Trapp, entre Coxen Hole y Sandy Bay",
+   "edades": "Pre-kínder a secundaria",
+   "idioma": "50 % inglés, 50 % español",
+   "acreditacion": "No se indica en su sitio más allá de ser colegio hondureño",
+   "colegiatura_usd_anual": null,
+   "inscripcion_usd": null,
+   "distancia_a_zona_recomendada": "Unos 4–5 km de Sandy Bay",
+   "que_lo_hace_bonito": "El colegio más antiguo de la isla (1983), campus amplio.",
+   "url": "https://www.roatanbilingualschool.com/",
+   "verificado": true,
+   "detalle": "El sitio responde y muestra calendario de matrícula (1–23 de agosto), sin año. Una guía le estima USD 2,000–4,000 al año (https://expatlife.ai/blog/international-school-fees-honduras-2026-complete-guide), no confirmado por el colegio."
+  },
+  {
+   "nombre": "Island Academy",
+   "zona": "Sandy Bay",
+   "edades": "Kínder a 12.º",
+   "idioma": "Inglés, programa tipo homeschool de EE. UU. (Calvert)",
+   "acreditacion": "No encontrada",
+   "colegiatura_usd_anual": null,
+   "inscripcion_usd": null,
+   "distancia_a_zona_recomendada": "Sandy Bay",
+   "que_lo_hace_bonito": "Pequeño, con arte, música y deporte.",
+   "url": "https://kwroatan.com/exploring-educational-excellence-private-schools-in-roatan-honduras/",
+   "verificado": false,
+   "detalle": "Aparece en guías sin fecha; no encontré sitio propio ni prueba de que siga abierto en 2026."
+  },
+  {
+   "nombre": "Discovery Bay",
+   "zona": "Sandy Bay (Coral Stone Center)",
+   "edades": "3 años a 7.º–9.º según la guía",
+   "idioma": "Inglés",
+   "acreditacion": "No encontrada; de inspiración Montessori",
+   "colegiatura_usd_anual": null,
+   "inscripcion_usd": null,
+   "distancia_a_zona_recomendada": "Sandy Bay",
+   "que_lo_hace_bonito": "Montessori pequeño, con campamentos de verano.",
+   "url": "https://roatantourismbureau.com/raising-children-in-roatan",
+   "verificado": false,
+   "detalle": "Solo en guías sin fecha; no comprobé que siga abierto."
+  },
+  {
+   "nombre": "Play Based Projects",
+   "zona": "Sandy Bay",
+   "edades": "Primeros años a 2.º de primaria",
+   "idioma": "",
+   "acreditacion": "No encontrada; enfoque Reggio Emilia",
+   "colegiatura_usd_anual": null,
+   "inscripcion_usd": null,
+   "distancia_a_zona_recomendada": "Sandy Bay",
+   "que_lo_hace_bonito": "Aprendizaje por juego: sería el más lindo para 5 años si sigue abierto.",
+   "url": "https://kwroatan.com/exploring-educational-excellence-private-schools-in-roatan-honduras/",
+   "verificado": false,
+   "detalle": "Solo en una guía inmobiliaria; no comprobé que siga abierto."
+  }
+ ],
+ "luz": {
+  "empresa": "RECO (Roatán Electric Company), red aislada propia, separada de la ENEE del continente",
+  "que_tan_seguido_se_va": "No hay índice publicado que yo encontrara. Anfitriones de la isla avisan de cortes de isla completa «ocasionales» y otro los llama «no poco frecuentes». RECO también anuncia cortes programados.",
+  "duracion_tipica": "Los programados que vi (mayo de 2026) eran de unas 4 horas, de 8:00 a 12:00, en todo Sandy Bay: pegan en horario de oficina. Un anfitrión dice que el servicio «suele volver rápido».",
+  "apagones_largos_recientes": "No encontré ningún apagón de un día entero en Roatán en 2025–2026, pero tampoco una fuente que lo descarte. Los de hasta 30 horas reportados en 2026 son de Guanaja, otra isla. Marzo de 2026: planta nueva de gas LP de 25 MW; la capacidad instalada subió a 74 MW.",
+  "tarifa": "Unos L 6.11/kWh hasta 150 kWh y L 8.95/kWh arriba (cerca de USD 0.33), sept–nov 2026. En junio de 2026 hubo protesta por cobros y la CREE abrió revisión.",
+  "ojo": "Sin luz también se para la bomba de agua de la casa. La batería del Starlink no basta: pedir planta o batería de casa y tinaco.",
+  "fuentes": [
+   {
+    "dato": "Planta de 25 MW, 74 MW totales, 26-mar-2026",
+    "url": "https://www.tunota.com/radar-comercial/reco-inaugura-nueva-planta-para-fortalecer-el-servicio-electrico-en-roatan-2026-04-06",
+    "fecha": "2026-04-06",
+    "verificado": true
+   },
+   {
+    "dato": "Protesta por cobros y revisión de la CREE",
+    "url": "https://icndigital.com/roatan-protesta-contra-cobros-de-reco-y-la-cree-investiga-reclamos-22-6-2026/",
+    "fecha": "2026-06-22",
+    "verificado": true
+   },
+   {
+    "dato": "Tarifa y «los apagones siguen»",
+    "url": "https://thelatinvestor.com/blogs/news/roatan-island-expat-guide",
+    "fecha": "2026",
+    "verificado": true
+   },
+   {
+    "dato": "Aviso de cortes de isla completa y bomba de agua",
+    "url": "https://www.airbnb.com/rooms/1639986756230235280",
+    "fecha": "2026-12",
+    "verificado": true
+   },
+   {
+    "dato": "Cortes «not-infrequent» y batería en casa",
+    "url": "https://www.airbnb.com/rooms/41642189",
+    "fecha": "2026-12",
+    "verificado": true
+   },
+   {
+    "dato": "Red sin redundancia: si cae, cae para todos",
+    "url": "https://roatan.online/roatans-power-grid",
+    "fecha": null,
+    "verificado": true
+   },
+   {
+    "dato": "Cortes programados de mayo de 2026 en Sandy Bay",
+    "url": "https://www.findglocal.com/HN/Roat%C3%A1n/164190280296191/Roatan-Electric-Company---RECO",
+    "fecha": "2026-05",
+    "verificado": false
+   },
+   {
+    "dato": "Guanaja, hasta 30 horas",
+    "url": "https://www.laprensa.hn/honduras/honduras-guanaja-apagones-enee-abonados-turismo-KG30722181",
+    "fecha": "2026",
+    "verificado": false
+   }
+  ]
+ },
+ "starlink": {
+  "legal_y_con_servicio": true,
+  "precio_mensual_usd": 44,
+  "nota_roaming_o_residencial": "Legal y a la venta en Honduras desde diciembre de 2023. Precios de La Prensa en 2025: Residencial Lite L 900 (unos USD 33), Residencial L 1,200 (USD 44), Itinerante 50 GB L 1,300 (USD 48), Itinerante ilimitado L 2,300 (USD 85), a 27 lempiras por dólar. En noviembre de 2026 Conatel autorizó la primera estación terrena del país, que debe bajar la latencia. Varias casas en renta de la isla ya lo traen. Para 2–3 años conviene pasar la antena a una cuenta o dirección hondureña: usar de forma permanente un plan itinerante contratado en México es algo que hay que revisar en los términos vigentes (no lo comprobé).",
+  "fuentes": [
+   {
+    "dato": "Planes y precios",
+    "url": "https://www.laprensa.hn/honduras/unos-30000-hondurenos-ya-usan-internet-de-starlink-de-elon-musk-JL25599880",
+    "fecha": "2025",
+    "verificado": true
+   },
+   {
+    "dato": "Disponible en Honduras",
+    "url": "https://www.bloomberglinea.com/latinoamerica/honduras/starlink-ya-esta-disponible-en-honduras-esto-cuesta-contratar-el-servicio/",
+    "fecha": "2023-12-07",
+    "verificado": true
+   },
+   {
+    "dato": "Estación terrena autorizada",
+    "url": "https://www.laprensa.hn/honduras/autorizan-instalar-primera-estacion-terrestre-starlink-LA32542977",
+    "fecha": "2026-11-04",
+    "verificado": true
+   }
+  ]
+ },
+ "seguridad": {
+  "resumen": "La isla se vive más tranquila que las ciudades del continente y el delito contra extranjeros es sobre todo robo en playa o en casa. Pero la idea de «isla segura» hay que matizarla: en 2025 Islas de la Bahía cerró en 24.9 homicidios por 100 mil habitantes, casi igual que la media de Honduras (26.2) y por encima de Cortés (18.4), con 14 casos en el municipio de Roatán.",
+  "nivel_alerta_EEUU": "Nivel 3, «Reconsidere viajar», para todo Honduras. NO hay una excepción formal que baje de nivel a las islas: el texto solo dice que en las zonas turísticas de Islas de la Bahía hay más recursos y mejor vigilancia. Gracias a Dios está en nivel 4.",
+  "fecha_alerta": "2026-08-25 (fecha vista en el buscador; la página oficial bloqueó la lectura directa)",
+  "riesgos_locales": "Canadá pide evitar de noche Coxen Hole, Los Fuertes y Swampo, y las playas solitarias, y avisa de robos en casas rentadas. Carretera principal oscura y accidentes de moto. Reportes de acoso y pleitos de tierra contra extranjeros que compran. Elegir fraccionamiento con velador.",
+  "fuentes": [
+   {
+    "dato": "Homicidios 2025 por departamento (OV-UNAH)",
+    "url": "https://iudpas.unah.edu.hn/dmsdocument/21323-boletin-nacional-enero-diciembre-2025-ed71",
+    "fecha": "2025",
+    "verificado": true
+   },
+   {
+    "dato": "Alerta de EE. UU.",
+    "url": "https://travel.state.gov/en/international-travel/travel-advisories/honduras.html",
+    "fecha": "2026-08-25",
+    "verificado": false
+   },
+   {
+    "dato": "Texto sobre Islas de la Bahía (copia OSAC)",
+    "url": "https://www.osac.gov/Country/Honduras/Content/Detail/Report/0637c646-95a1-4d23-a75a-25fc8301d997",
+    "fecha": null,
+    "verificado": true
+   },
+   {
+    "dato": "Canadá",
+    "url": "https://travel.gc.ca/destinations/honduras",
+    "fecha": "2026-10-13",
+    "verificado": true
+   },
+   {
+    "dato": "Reino Unido",
+    "url": "https://www.gov.uk/foreign-travel-advice/honduras/regional-risks",
+    "fecha": null,
+    "verificado": true
+   }
+  ]
+ },
+ "salud": {
+  "hospital_mas_cercano_serio": "Hospital CEMESA Roatán (privado, 24 h), Mall Megaplaza, French Harbour. Para algo grave: San Pedro Sula, o evacuación a EE. UU.",
+  "tiempo": "16 km, unos 20–30 min desde Sandy Bay; a San Pedro Sula, vuelo corto o ambulancia aérea",
+  "pediatria_y_especialistas": "CEMESA declara pediatría, urgencias, cirugía, radiología y ginecología. En Sandy Bay está la Clínica Esperanza (sin fines de lucro). El hospital público se quemó en abril de 2024; el nuevo, Satuyé, abrió en septiembre de 2025 y al mes reportó filtraciones. La isla cubre lo rutinario, no cuidados intensivos complejos: un seguro con evacuación aérea no es opcional.",
+  "fuentes": [
+   {
+    "dato": "Especialidades de CEMESA",
+    "url": "https://www.gov.uk/government/publications/list-of-medical-facilities-in-honduras/honduras-medical-facilities",
+    "fecha": null,
+    "verificado": true
+   },
+   {
+    "dato": "Nivel de los hospitales y evacuación",
+    "url": "https://thelatinvestor.com/blogs/news/roatan-island-expat-guide",
+    "fecha": "2026",
+    "verificado": true
+   },
+   {
+    "dato": "Incendio del hospital público y obra nueva",
+    "url": "https://www.laprensa.hn/honduras/roatan-hospitales-pacientes-isla-salud-emergencias-EE26001445",
+    "fecha": "2025",
+    "verificado": true
+   },
+   {
+    "dato": "Filtraciones en el Satuyé",
+    "url": "https://proceso.hn/el-hospital-satuye-de-roatan-sufre-de-filtraciones-de-agua-tras-un-mes-de-su-inauguracion/",
+    "fecha": "2025-10",
+    "verificado": false
+   }
+  ]
+ },
+ "visa": {
+  "programa": "Honduras no tiene visa de nómada digital. Vía práctica: residencia como rentista (o la categoría especial del Acuerdo 374-2025).",
+  "ingreso_minimo_usd_mes": 2500,
+  "duracion": "Como turista: 90 días más 30 de prórroga. Rentista: residencia permanente mientras se mantenga el ingreso; trámite de 5 a 6 meses según un despacho.",
+  "impuestos_sobre_ingreso_extranjero": "Sistema territorial: el ingreso que viene de clientes fuera de Honduras en general no paga ahí. Confirmarlo con un fiscalista, y revisar la residencia fiscal en México.",
+  "permite_niños": "Sí: cónyuge e hijos dependientes entran en la misma solicitud.",
+  "ojo": "El rentista está pensado para renta pasiva (bienes, valores), no para honorarios por trabajo: un abogado hondureño (obligatorio en el trámite) debe decir si sus ingresos califican. Exige recibir el dinero por un banco hondureño. El Acuerdo 374-2025 permite solicitar con al menos 50 % del ingreso, caso por caso. Trabajar en remoto como turista no está ni permitido ni prohibido de forma expresa.",
+  "fuentes": [
+   {
+    "dato": "USD 2,500 rentista, 5–6 meses",
+    "url": "https://consortiumlegal.com/2026/01/16/residencia-permanente-como-rentista-o-pensionado-en-centroamerica/",
+    "fecha": "2026-01-16",
+    "verificado": true
+   },
+   {
+    "dato": "No hay visa nómada; turista 90+30; dependientes; impuestos",
+    "url": "https://guide.genki.world/honduras-digital-nomad-visa/",
+    "fecha": "2026-07-16",
+    "verificado": true
+   },
+   {
+    "dato": "Acuerdo 374-2025",
+    "url": "https://www.tunota.com/honduras-hoy/nuevo-decreto-amplia-acceso-a-la-residencia-migratoria-en-honduras-2025-10-24",
+    "fecha": "2025-10-24",
+    "verificado": true
+   }
+  ]
+ },
+ "llegar_desde_torreon": {
+  "ruta": "Con visa de EE. UU.: Torreón–Dallas–Roatán por American (un solo cambio; Dallas–Roatán, unas 3 h 15 min, no todos los días). Sin visa de EE. UU.: Torreón–Ciudad de México–San Pedro Sula (Aeroméxico, unas 2 h 30 min) y vuelo local a Roatán. Roatán tiene vuelos directos a Dallas, Houston, Miami y Atlanta, y de temporada a Denver y Minneapolis.",
+  "horas_aprox": "10–14 h puerta a puerta vía Dallas si conecta el mismo día; 12–24 h vía Ciudad de México (estimación mía)",
+  "precio_redondo_usd_aprox": 1425,
+  "nota_precio": "Cifra del título de la página de Expedia Torreón–Roatán, vista solo en el buscador; como referencia, entre USD 1,000 y 1,500 por persona.",
+  "fuentes": [
+   {
+    "dato": "USD 1,425 Torreón–Roatán",
+    "url": "https://www.expedia.com/cn/lp/flights/3527/3043/torreon-to-roatan",
+    "fecha": null,
+    "verificado": false
+   },
+   {
+    "dato": "Rutas directas desde Roatán",
+    "url": "https://roame.travel/flightmap/flights-from-rtb",
+    "fecha": "2026-12-13",
+    "verificado": true
+   },
+   {
+    "dato": "Aerolíneas y ampliación del aeropuerto",
+    "url": "https://payamag.com/2026/07/20/airport-upgrade/",
+    "fecha": "2026-07-20",
+    "verificado": true
+   },
+   {
+    "dato": "Aeroméxico a Honduras",
+    "url": "https://www.publimetro.com.mx/plus/2026/01/28/aeromexico-reanuda-su-vuelo-directo-de-ciudad-de-mexico-a-tegucigalpa-honduras/",
+    "fecha": "2026-01-28",
+    "verificado": false
+   }
+  ]
+ },
+ "actividades": [
+  "buceo: el arrecife mesoamericano está a minutos en lancha desde West End, West Bay y Sandy Bay; muchas escuelas PADI",
+  "snorkel desde la playa en West Bay y desde los muelles de Sandy Bay, apto para una niña",
+  "kayak, paddle y lancha-taxi entre West End y West Bay",
+  "delfines, jardín botánico y museo en Sandy Bay (Anthony’s Key y Carambola)",
+  "pesca, vela y freediving",
+  "santuarios de perezosos y monos, tirolesas, manglares en el extremo este",
+  "golf en Pristine Bay"
+ ],
+ "clima_y_riesgos": "Calor húmedo todo el año, 26–31 °C. Lluvias fuertes de octubre a enero, justo cuando más se va la luz. Está en zona de huracanes, aunque los golpes directos son raros: Lisa (noviembre de 2022) pasó cerca con daño mínimo; Sara (noviembre de 2024) se estacionó unas nueve horas sobre la isla, cerró el aeropuerto e inundó caminos. No encontré reportes de impacto en 2025 o 2026. Sargazo: el de febrero de 2026 fue récord; pega más en la costa sur y este que en West Bay y West End (esto último es impresión general, no medido). Jejenes en la playa. El agua de la llave no se bebe.",
+ "costo_vida_mensual_usd": {
+  "super_y_comida": 800,
+  "luz_y_agua": 170,
+  "ayuda_domestica": null,
+  "transporte": 400,
+  "notas": "Tope del nivel «cómodo» de una encuesta local de noviembre de 2026 (super 500–800, luz 100–150, agua 10–20, transporte 150–400), pensada para una persona o pareja. Con niña y A/C en la oficina todo el día calcular más: luz de 200 a 350 (estimación mía). Comer fuera, 500–1,000 aparte. La comida importada es cara. No encontré tarifa confiable de ayuda doméstica.",
+  "fuentes": [
+   {
+    "dato": "Encuesta de costos",
+    "url": "https://goprocaribbean.com/cost-of-living",
+    "fecha": "2026-11",
+    "verificado": true
+   }
+  ]
+ },
+ "agencias_de_renta_larga": [
+  {
+   "nombre": "Roatan Property Management (única con sección de renta larga con precios)",
+   "url": "https://www.roatanpropertymanagement.com/category/vacation-rentals/long-term/",
+   "telefono_o_contacto_publico": "https://www.roatanpropertymanagement.com/contact/"
+  },
+  {
+   "nombre": "Beach Rentals Roatan",
+   "url": "https://beachrentalsroatan.com/long-term-rentals/",
+   "telefono_o_contacto_publico": "+504 9638-6380 · +1 480-235-2529 · beachrentalsroatan@gmail.com"
+  },
+  {
+   "nombre": "Island House (estancias de 4 a 8 semanas, precio a solicitud)",
+   "url": "https://www.islandhouseroatan.com/vacation-rentals/monthly-rentals/",
+   "telefono_o_contacto_publico": "+504 9648-5738 · westbay@islandhouseroatan.com"
+  },
+  {
+   "nombre": "SeaScape Roatan (condominios, 1 a 3 meses)",
+   "url": "https://www.seascaperoatan.com/long-term-rentals",
+   "telefono_o_contacto_publico": "WhatsApp +504 9827-5042 · info@seascaperoatan.com"
+  },
+  {
+   "nombre": "Keller Williams Roatán",
+   "url": "https://kwroatan.com/",
+   "telefono_o_contacto_publico": "+504 9646-4228 · info@kwroatan.com"
+  }
+ ],
+ "referencia_de_rentas": "Rentas largas de 2026: 2 recámaras en West End USD 700–1,200 y en Sandy Bay USD 600–1,000; casas con vista al mar USD 1,200–1,800; una villa de 3 recámaras frente al mar en Dixon Cove se ofreció desde USD 3,500 con mínimo de 3 meses (anuncio ya retirado). Una estancia de menos de 6 meses cuesta de 2 a 3 veces más: los precios de Airbnb de abajo deberían bajar mucho con contrato largo. Mercado flojo: negociar. Fuente: https://thelatinvestor.com/blogs/news/roatan-island-rents",
+ "casas": [
+  {
+   "nombre": "Blue Sky, Apt 3 (dos pisos, último nivel)",
+   "zona": "West End (ladera; la agencia lo clasifica en West End, sin dirección exacta)",
+   "lat": null,
+   "lng": null,
+   "tipo": "depa",
+   "recamaras": 3,
+   "banos": 2.5,
+   "m2": null,
+   "renta_mensual_usd": 1800,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Mínimo 6 meses; primer mes, último y depósito",
+   "amueblada": true,
+   "vista": "Mar y selva desde dos terrazas techadas; el mar se ve a lo lejos, sobre los árboles",
+   "alberca": false,
+   "respaldo_electrico": "no dice",
+   "internet": "No incluido (internet, gas y luz aparte)",
+   "mascotas": null,
+   "distancia_colegio": "Unos 5–7 min en coche a BIIS (estimado; no hay dirección exacta)",
+   "url": "https://www.roatanpropertymanagement.com/blue-sky-apt-3/",
+   "fotos": [
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1785.jpeg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/Front-Main-House-1.jpeg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1768.jpeg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1757.jpeg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1723.jpeg"
+   ],
+   "disponible_o_fecha": "Calendario del anuncio: disponible en diciembre de 2026. Ficha actualizada 20-ago-2026.",
+   "por_que_si": "La mejor renta larga publicada y libre: 3 recámaras (una puede ser oficina), lavandería, fotos nuevas, terraza techada con mar.",
+   "por_que_no": "Es un departamento en una casa compartida con otros dos; sin alberca ni playa a pie; no dice nada de planta ni batería.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 1,800/mes más gas, internet y luz. Limpieza de salida USD 100."
+  },
+  {
+   "nombre": "Skippy's (villa en Sundancer Cabanas)",
+   "zona": "Sandy Bay (Sundancer)",
+   "lat": 16.3423,
+   "lng": -86.5478,
+   "tipo": "villa",
+   "recamaras": 3,
+   "banos": 2,
+   "m2": null,
+   "renta_mensual_usd": 1200,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Mínimo 6 meses; primer mes, último y depósito",
+   "amueblada": true,
+   "vista": "Jardín tropical; playa de arena blanca y muelle comunitarios a unos pasos",
+   "alberca": true,
+   "respaldo_electrico": "no dice",
+   "internet": "Wi-Fi y cable instalados; internet y luz se pagan aparte",
+   "mascotas": null,
+   "distancia_colegio": "3 km, unos 5 min en coche a BIIS",
+   "url": "https://www.roatanpropertymanagement.com/skippys/",
+   "fotos": [
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/1-IMG_4402.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/3-IMG_0371.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/15-IMG_0373.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/6-IMG_4367.jpg"
+   ],
+   "disponible_o_fecha": "Calendario del anuncio: disponible en diciembre de 2026. Ficha actualizada 26-dic-2025.",
+   "por_que_si": "Casa sola de madera recién renovada, alberca, playa, muelle y velador nocturno, a 5 minutos del colegio. La mejor relación precio/vida de playa para la niña.",
+   "por_que_no": "Son 2 recámaras (una con cama individual) más un desván con cama queen; no tiene vista abierta al mar desde la casa; estilo rústico.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 1,200/mes más luz e internet. Coordenada aproximada, tomada de otro anuncio dentro de Sundancer."
+  },
+  {
+   "nombre": "Casa de Ensueño (Top Ridge)",
+   "zona": "Top Ridge (no es frente al mar; a menos de 5 min de la playa más cercana)",
+   "lat": null,
+   "lng": null,
+   "tipo": "depa",
+   "recamaras": 2,
+   "banos": 2,
+   "m2": null,
+   "renta_mensual_usd": 1500,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Mínimo 6 meses; anticipo 20 % y saldo 60 días antes de entrar",
+   "amueblada": true,
+   "vista": "Selva y mar en el horizonte desde una terraza amplia, sitio alto",
+   "alberca": false,
+   "respaldo_electrico": "no dice",
+   "internet": "Starlink incluido",
+   "mascotas": "a tratar",
+   "distancia_colegio": "No calculable: el anuncio no da la ubicación exacta",
+   "url": "https://beachrentalsroatan.com/long-term-rentals/",
+   "fotos": [
+    "https://beachrentalsroatan.com/wp-content/uploads/2026/04/tr-20.jpg",
+    "https://beachrentalsroatan.com/wp-content/uploads/2026/04/tr-17.jpg",
+    "https://beachrentalsroatan.com/wp-content/uploads/2026/04/tr-01.jpg"
+   ],
+   "disponible_o_fecha": "Ver calendario en la página. Página actualizada 12-jun-2026.",
+   "por_que_si": "Nueva, con Starlink ya instalado e incluido: lo más listo para videollamadas desde el primer día; vista de selva y mar.",
+   "por_que_no": "Es la planta baja de otra casa y solo tiene 2 recámaras; luz aparte; no menciona planta eléctrica.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 1,500/mes sin luz, con internet."
+  },
+  {
+   "nombre": "Casa Seaclusion (casa completa, 2 niveles)",
+   "zona": "Sandy Bay, lado de playa",
+   "lat": null,
+   "lng": null,
+   "tipo": "casa",
+   "recamaras": 4,
+   "banos": 3,
+   "m2": null,
+   "renta_mensual_usd": null,
+   "precio_noche_usd": 270,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Acepta renta corta (7 noches) o larga; la tarifa larga no está publicada, hay que pedirla",
+   "amueblada": true,
+   "vista": "Mar desde la sala y la terraza del piso alto; lote de playa propio cruzando la calle",
+   "alberca": false,
+   "respaldo_electrico": "planta",
+   "internet": "Starlink incluido",
+   "mascotas": "a tratar",
+   "distancia_colegio": "Sandy Bay: pocos minutos a BIIS (ubicación exacta no publicada)",
+   "url": "https://beachrentalsroatan.com/",
+   "fotos": [
+    "https://beachrentalsroatan.com/wp-content/uploads/2026/02/Hero2.jpg",
+    "https://beachrentalsroatan.com/wp-content/uploads/2026/02/BackYard.jpg",
+    "https://beachrentalsroatan.com/wp-content/uploads/2026/02/ds2.jpg",
+    "https://beachrentalsroatan.com/wp-content/uploads/2026/02/ds8.jpg"
+   ],
+   "disponible_o_fecha": "Ver calendario en la página. Página actualizada 24-abr-2026.",
+   "por_que_si": "Es la que mejor cumple el encargo: casa con jardín cercado de 3/4 de acre, playa enfrente, planta eléctrica y Starlink ya puestos, en la zona del colegio.",
+   "por_que_no": "No publica precio mensual: solo por noche (USD 150 el piso alto y USD 120 el bajo; 270 es la suma). Sin alberca. Hay que negociar.",
+   "verificado": true,
+   "nota_precio": "Solo precio por noche. La renta mensual larga NO está publicada."
+  },
+  {
+   "nombre": "LunaMar",
+   "zona": "West End / costa norte (cerrada tranquila, «a unos pasos de la playa»)",
+   "lat": null,
+   "lng": null,
+   "tipo": "casa",
+   "recamaras": 3,
+   "banos": 3.5,
+   "m2": null,
+   "renta_mensual_usd": 1200,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Mínimo 6 meses; primer mes, último y depósito",
+   "amueblada": true,
+   "vista": "Mar y brisa desde la terraza del tercer piso",
+   "alberca": false,
+   "respaldo_electrico": "no dice",
+   "internet": "No incluido (agua, cable, internet y luz aparte)",
+   "mascotas": null,
+   "distancia_colegio": "Pocos minutos en coche (la agencia no publica ubicación exacta)",
+   "url": "https://www.roatanpropertymanagement.com/lunamar/",
+   "fotos": [
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/08/DSC_0430-web-1000.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/08/DSC_0424-web-1000.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/08/DSC_0492-web-1000.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/08/DSC_0448-web-1000.jpg"
+   ],
+   "disponible_o_fecha": "Calendario del anuncio: OCUPADA en diciembre de 2026. Preguntar próxima fecha. Ficha actualizada 20-jun-2026.",
+   "por_que_si": "Casa completa con 3 recámaras y 2 cuartos extra que sirven de oficina, por USD 1,200.",
+   "por_que_no": "Aparece ocupada hoy; casas vecinas muy pegadas.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 1,200/mes más servicios. Limpieza de salida USD 75."
+  },
+  {
+   "nombre": "Gibson Point Villas Beach Front (1B)",
+   "zona": "Gibson Bight, entre West End y Sandy Bay",
+   "lat": 16.31897,
+   "lng": -86.58079,
+   "tipo": "depa",
+   "recamaras": 2,
+   "banos": 2.5,
+   "m2": null,
+   "renta_mensual_usd": 1250,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Mínimo 3 meses; primer mes, último y depósito",
+   "amueblada": true,
+   "vista": "Mar Caribe de frente, atardecer, playa y muelle privado",
+   "alberca": true,
+   "respaldo_electrico": "no dice",
+   "internet": "No incluido (luz, cable e internet aparte; agua USD 50/mes)",
+   "mascotas": null,
+   "distancia_colegio": "2.4 km, unos 5 min en coche a BIIS",
+   "url": "https://www.roatanpropertymanagement.com/gibson-point/",
+   "fotos": [
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/Gibson-Pt-1B-Caribbean-Sea-view-1.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/pool-seaview.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/community-pool1.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/Gibson-Pt-1B-Private-Dock-1.jpg"
+   ],
+   "disponible_o_fecha": "Calendario del anuncio: OCUPADO en diciembre de 2026. Ficha actualizada 27-oct-2025.",
+   "por_que_si": "La única renta larga con precio publicado que está de verdad frente al mar, con alberca y muelle. Vale la pena ponerse en lista.",
+   "por_que_no": "Ocupado hoy; es condominio, no casa.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 1,250/mes + USD 50 de agua + luz e internet. Coordenada aproximada de la zona (Gibson Bight)."
+  },
+  {
+   "nombre": "Casa Tulum (townhouse con alberca)",
+   "zona": "Dixon Cove, a media isla",
+   "lat": null,
+   "lng": null,
+   "tipo": "casa",
+   "recamaras": 3,
+   "banos": 3.5,
+   "m2": null,
+   "renta_mensual_usd": 1400,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Mínimo 6 meses; primer mes, último y depósito",
+   "amueblada": true,
+   "vista": "Patio cerrado con alberca; sin vista al mar",
+   "alberca": true,
+   "respaldo_electrico": "no dice",
+   "internet": "No incluido (agua, cable, internet y luz aparte)",
+   "mascotas": null,
+   "distancia_colegio": "Unos 11 km, 15–20 min en coche a BIIS (estimado desde Dixon Cove)",
+   "url": "https://www.roatanpropertymanagement.com/casa-tulum/",
+   "fotos": [
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2024/07/1.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2024/07/3.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2024/07/6.jpg"
+   ],
+   "disponible_o_fecha": "Calendario del anuncio: OCUPADA en diciembre de 2026. Ficha actualizada 8-jul-2025.",
+   "por_que_si": "Tres recámaras, cada una con baño, y alberca privada por USD 1,400.",
+   "por_que_no": "Ocupada hoy y sin vista; cerca del puerto de cruceros.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 1,400/mes más servicios."
+  },
+  {
+   "nombre": "Sunset Villas 12K",
+   "zona": "West End (la ficha lo describe en West End, a pie del pueblo)",
+   "lat": 16.299,
+   "lng": -86.589,
+   "tipo": "depa",
+   "recamaras": 2,
+   "banos": 2,
+   "m2": null,
+   "renta_mensual_usd": 900,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Mínimo 3 meses; primer mes, último y depósito",
+   "amueblada": true,
+   "vista": "Selva desde la terraza; sin mar",
+   "alberca": null,
+   "respaldo_electrico": "no dice",
+   "internet": "Fibra óptica en el edificio; se paga aparte",
+   "mascotas": null,
+   "distancia_colegio": "6 km, unos 8 min en coche a BIIS",
+   "url": "https://www.roatanpropertymanagement.com/sunset-villas-12k/",
+   "fotos": [
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/07/front-porch.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/07/IMG_2449.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/07/1-12K-ENTRANCEI.jpg"
+   ],
+   "disponible_o_fecha": "Calendario del anuncio: disponible en diciembre de 2026. Ficha actualizada 12-mar-2026.",
+   "por_que_si": "La opción económica que está libre: A/C central, lavadora, fibra y West End a pie. Buena base para los primeros 3 meses mientras se busca la casa.",
+   "por_que_no": "No tiene la vista espectacular que pide.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 900/mes más agua, cable, internet y luz. Coordenada aproximada del conjunto."
+  },
+  {
+   "nombre": "Tortuga Bahía, unidad alta",
+   "zona": "West Bay, a 5 min a pie de la playa",
+   "lat": null,
+   "lng": null,
+   "tipo": "depa",
+   "recamaras": 2,
+   "banos": 1,
+   "m2": null,
+   "renta_mensual_usd": 900,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": true,
+   "plazo": "Renta larga; mínimo no indicado; primer mes, último y depósito",
+   "amueblada": true,
+   "vista": "Bosque; la playa de West Bay a 5 minutos a pie",
+   "alberca": null,
+   "respaldo_electrico": "no dice",
+   "internet": "No incluido (agua, cable, internet y luz aparte)",
+   "mascotas": null,
+   "distancia_colegio": "Unos 11 km, 15 min en coche a BIIS (estimado desde West Bay)",
+   "url": "https://www.roatanpropertymanagement.com/tortuga-bahia-upper-unit/",
+   "fotos": [
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/02/1-IMG_0815.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/02/22-West-Bay-Beach-6.jpg",
+    "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/02/2-IMG_0817.jpg"
+   ],
+   "disponible_o_fecha": "Calendario del anuncio: disponible en diciembre de 2026. Ficha actualizada 16-ene-2026.",
+   "por_que_si": "Vivir a 5 minutos a pie de la mejor playa de la isla por USD 900.",
+   "por_que_no": "Sencilla, un solo baño, sin vista al mar.",
+   "verificado": true,
+   "nota_precio": "Publicado: USD 900/mes más servicios."
+  },
+  {
+   "nombre": "Vista Estrellas",
+   "zona": "West End, en lo alto de una zona residencial",
+   "lat": 16.2984,
+   "lng": -86.59172,
+   "tipo": "casa",
+   "recamaras": 2,
+   "banos": 2.5,
+   "m2": null,
+   "renta_mensual_usd": 2468,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": false,
+   "plazo": "Airbnb mensual (28+ noches); para 6 meses o más hay que negociarlo con el anfitrión",
+   "amueblada": true,
+   "vista": "Copas de los árboles y mar a lo lejos desde una terraza grande",
+   "alberca": false,
+   "respaldo_electrico": "batería (el anuncio dice que mantiene la luz «en todo momento»)",
+   "internet": "Fibra óptica",
+   "mascotas": null,
+   "distancia_colegio": "6 km, unos 8 min en coche a BIIS",
+   "url": "https://www.airbnb.com/rooms/41642189",
+   "fotos": [
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6NDE2NDIxODk=/original/ebe7d4a2-3752-4d02-ac49-9ab4038a1e91.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-41642189/original/e73e8645-8a17-4f56-9460-9e6bc6a1ddfc.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-41642189/original/17546a26-56f8-4599-8af3-f869b2cb4457.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-41642189/original/e62bef0f-3a32-4e92-be27-c29e5e5ea7d9.jpeg"
+   ],
+   "disponible_o_fecha": "Libre del 3-may al 2-jun 2027 según la búsqueda",
+   "por_que_si": "Batería de respaldo, fibra y casa ya preparada para niños (barreras, trastes, libros, juguetes). 4.96 con 54 reseñas. Ideal para la estancia de prueba.",
+   "por_que_no": "El mar se ve de lejos; el precio es de estancia mensual, sin contrato largo confirmado.",
+   "verificado": true,
+   "nota_precio": "Precio que Airbnb muestra por 30 noches, 3-may a 2-jun 2027 (temporada baja), 2 adultos y 1 niña; consultado 12-dic-2026. Puede no incluir impuestos. No es contrato de un año."
+  },
+  {
+   "nombre": "Trade Winds (Turtle Crossing)",
+   "zona": "West Bay, comunidad con vigilancia 24/7",
+   "lat": 16.27366,
+   "lng": -86.5942,
+   "tipo": "casa",
+   "recamaras": 2,
+   "banos": 1.5,
+   "m2": null,
+   "renta_mensual_usd": 3920,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": false,
+   "plazo": "Airbnb mensual (28+ noches); para 6 meses o más hay que negociarlo con el anfitrión",
+   "amueblada": true,
+   "vista": "La más espectacular de la lista: mar abierto de frente desde dos terrazas",
+   "alberca": true,
+   "respaldo_electrico": "no dice",
+   "internet": "Wi-Fi (velocidad no indicada); tiene escritorio",
+   "mascotas": null,
+   "distancia_colegio": "12 km, unos 14 min en coche a BIIS",
+   "url": "https://www.airbnb.com/rooms/42175882",
+   "fotos": [
+    "https://a0.muscache.com/im/pictures/cb0b74db-cad9-427c-85f6-e93ce8ae2a6a.jpg",
+    "https://a0.muscache.com/im/pictures/39ad6631-87d9-49fb-bb00-696d707a7c8d.jpg",
+    "https://a0.muscache.com/im/pictures/66390729-c964-43e5-8ffb-45673de3b84a.jpg",
+    "https://a0.muscache.com/im/pictures/bf5e5cdd-4ce2-40de-a6f3-d3cf04d02ef7.jpg"
+   ],
+   "disponible_o_fecha": "Libre del 3-may al 2-jun 2027 según la búsqueda",
+   "por_que_si": "Es la foto que se imagina: mar completo desde la cama y la terraza, alberca infinita compartida, seguridad 24/7 y West Bay al lado. 4.94 con 49 reseñas.",
+   "por_que_no": "Precio de vacaciones, no de renta larga; no dice nada de respaldo eléctrico; 2 recámaras.",
+   "verificado": true,
+   "nota_precio": "Precio que Airbnb muestra por 30 noches, 3-may a 2-jun 2027 (temporada baja), 2 adultos y 1 niña; consultado 12-dic-2026. Puede no incluir impuestos. No es contrato de un año."
+  },
+  {
+   "nombre": "Sunset House (Alpha House)",
+   "zona": "Sandy Bay / Gibson Bight, frente a la playa",
+   "lat": 16.3202,
+   "lng": -86.5806,
+   "tipo": "casa",
+   "recamaras": 2,
+   "banos": 2,
+   "m2": null,
+   "renta_mensual_usd": 3976,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": false,
+   "plazo": "Airbnb mensual (28+ noches); para 6 meses o más hay que negociarlo con el anfitrión",
+   "amueblada": true,
+   "vista": "Atardecer sobre la arena desde el porche; el mar a unos metros",
+   "alberca": false,
+   "respaldo_electrico": "no dice",
+   "internet": "Wi-Fi; avisa que la velocidad baja cuando hay cortes; tiene escritorio",
+   "mascotas": null,
+   "distancia_colegio": "2.5 km, unos 5 min en coche a BIIS",
+   "url": "https://www.airbnb.com/rooms/1771805982294288737",
+   "fotos": [
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1771805982294288737/original/69fac860-d010-43a8-8e6f-5be9c5f10332.png",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1771805982294288737/original/9a9cf74e-6b84-4ad4-a07d-107c50df93a7.png",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1771805982294288737/original/0291886d-69f1-47fd-88ed-44e5981d84fa.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1771805982294288737/original/9efca2ca-bbe7-4020-89db-24e160ecae0d.jpeg"
+   ],
+   "disponible_o_fecha": "Libre del 3-may al 2-jun 2027 según la búsqueda",
+   "por_que_si": "Casa de playa auténtica, con kayak, y el colegio a 5 minutos.",
+   "por_que_no": "Todavía sin calificación visible; es precio mensual de Airbnb.",
+   "verificado": true,
+   "nota_precio": "Precio que Airbnb muestra por 30 noches, 3-may a 2-jun 2027 (temporada baja), 2 adultos y 1 niña; consultado 12-dic-2026. Puede no incluir impuestos. No es contrato de un año."
+  },
+  {
+   "nombre": "Casa Lazylife (planta baja)",
+   "zona": "Sandy Bay / Gibson Bight, frente a la playa",
+   "lat": 16.31988,
+   "lng": -86.58094,
+   "tipo": "casa",
+   "recamaras": 2,
+   "banos": 2,
+   "m2": null,
+   "renta_mensual_usd": 2559,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": false,
+   "plazo": "Airbnb mensual (28+ noches); para 6 meses o más hay que negociarlo con el anfitrión",
+   "amueblada": true,
+   "vista": "Jardín abierto al mar y al arrecife",
+   "alberca": false,
+   "respaldo_electrico": "no dice",
+   "internet": "Wi-Fi y cable incluidos",
+   "mascotas": null,
+   "distancia_colegio": "2.6 km, unos 5 min en coche a BIIS",
+   "url": "https://www.airbnb.com/rooms/4242020",
+   "fotos": [
+    "https://a0.muscache.com/im/pictures/b95322a2-1f44-4333-9020-0f7feeb43f38.jpg",
+    "https://a0.muscache.com/im/pictures/c0c1f626-32f8-47ce-b172-913bf04b50ac.jpg",
+    "https://a0.muscache.com/im/pictures/566598df-e0ad-40a6-9960-96a5714cf353.jpg",
+    "https://a0.muscache.com/im/pictures/f9d573c6-a346-4a02-b9b7-3513a149a5fe.jpg"
+   ],
+   "disponible_o_fecha": "Libre del 3-may al 2-jun 2027 según la búsqueda",
+   "por_que_si": "El mejor precio mensual frente al mar cerca del colegio; dos centros de buceo a pie. 4.74 con 46 reseñas.",
+   "por_que_no": "Es solo la planta baja; interior anticuado; no menciona respaldo eléctrico.",
+   "verificado": true,
+   "nota_precio": "Precio que Airbnb muestra por 30 noches, 3-may a 2-jun 2027 (temporada baja), 2 adultos y 1 niña; consultado 12-dic-2026. Puede no incluir impuestos. No es contrato de un año."
+  },
+  {
+   "nombre": "No Bad Days Villa 1",
+   "zona": "West Bay, costa sur",
+   "lat": 16.2706,
+   "lng": -86.596,
+   "tipo": "villa",
+   "recamaras": 3,
+   "banos": 2,
+   "m2": null,
+   "renta_mensual_usd": 2978,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": false,
+   "plazo": "Airbnb mensual (28+ noches); para 6 meses o más hay que negociarlo con el anfitrión",
+   "amueblada": true,
+   "vista": "Mar al sur desde una terraza de unos 30 m2",
+   "alberca": true,
+   "respaldo_electrico": "no dice",
+   "internet": "Wi-Fi (velocidad no indicada)",
+   "mascotas": null,
+   "distancia_colegio": "11.5 km, unos 13–15 min en coche a BIIS",
+   "url": "https://www.airbnb.com/rooms/973255119055261692",
+   "fotos": [
+    "https://a0.muscache.com/im/pictures/miso/Hosting-973255119055261692/original/33de95c4-6f65-4ad5-940c-6281b009d30f.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-973255119055261692/original/2ab474b3-00c6-4b22-a886-a4fb7e6077a7.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-973255119055261692/original/7695ad34-92fc-449a-b26e-8526ce85c228.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-973255119055261692/original/9f6af95b-4464-4ee2-af89-d5214a4d7ba1.jpeg"
+   ],
+   "disponible_o_fecha": "Libre del 3-may al 2-jun 2027 según la búsqueda",
+   "por_que_si": "Tres recámaras, techos altos, cocina grande, alberca y West Bay a 12 minutos a pie, por debajo de USD 3,000. 4.9 con 21 reseñas.",
+   "por_que_no": "El propio anuncio avisa de una obra grande enfrente hasta el verano de 2027: ruido en las videollamadas.",
+   "verificado": true,
+   "nota_precio": "Precio que Airbnb muestra por 30 noches, 3-may a 2-jun 2027 (temporada baja), 2 adultos y 1 niña; consultado 12-dic-2026. Puede no incluir impuestos. No es contrato de un año."
+  },
+  {
+   "nombre": "White House @ Lawson Rock",
+   "zona": "Lawson Rock, Sandy Bay (fraccionamiento)",
+   "lat": 16.3412,
+   "lng": -86.54845,
+   "tipo": "villa",
+   "recamaras": 3,
+   "banos": 3,
+   "m2": null,
+   "renta_mensual_usd": 4367,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": false,
+   "plazo": "Airbnb mensual (28+ noches); para 6 meses o más hay que negociarlo con el anfitrión",
+   "amueblada": true,
+   "vista": "Jardines del fraccionamiento; no promete mar desde la casa",
+   "alberca": true,
+   "respaldo_electrico": "no dice",
+   "internet": "Wi-Fi (velocidad no indicada)",
+   "mascotas": true,
+   "distancia_colegio": "2.8 km, unos 5 min en coche a BIIS",
+   "url": "https://www.airbnb.com/rooms/1255072928064507643",
+   "fotos": [
+    "https://a0.muscache.com/im/pictures/miso/Hosting-1255072928064507643/original/b29e254d-415c-464b-ab59-a1e53647cc8f.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-1255072928064507643/original/b9c1af00-8608-4a3d-8797-60bc23c2a294.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-1255072928064507643/original/fe8a6050-e434-4eac-b1b7-5b2d9e0624d9.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-1255072928064507643/original/5c989bb6-196c-4a7d-9a16-420e7e746657.jpeg"
+   ],
+   "disponible_o_fecha": "Libre del 1-feb al 3-mar 2027 según la búsqueda",
+   "por_que_si": "La mejor para familia en el nivel alto: tres recámaras con baño, casa nueva, alberca y acceso a playa, a 5 minutos del colegio.",
+   "por_que_no": "Sin vista al mar desde la casa y todavía sin reseñas visibles.",
+   "verificado": true,
+   "nota_precio": "Precio que Airbnb muestra por 30 noches, 1-feb a 3-mar 2027 (temporada alta), 2 adultos y 1 niña; consultado 12-dic-2026. Puede no incluir impuestos. No es contrato de un año."
+  },
+  {
+   "nombre": "Treasure on the Hill",
+   "zona": "Palmetto Bay, costa norte",
+   "lat": 16.36318,
+   "lng": -86.48526,
+   "tipo": "villa",
+   "recamaras": 3,
+   "banos": 3,
+   "m2": null,
+   "renta_mensual_usd": 5433,
+   "precio_noche_usd": null,
+   "es_renta_larga_confirmada": false,
+   "plazo": "Airbnb mensual (28+ noches); para 6 meses o más hay que negociarlo con el anfitrión",
+   "amueblada": true,
+   "vista": "Selva desde la terraza y alberca propias; el título ofrece vista al mar",
+   "alberca": true,
+   "respaldo_electrico": "no dice",
+   "internet": "Wi-Fi con conexión por cable (ethernet) y escritorio",
+   "mascotas": null,
+   "distancia_colegio": "12 km, unos 15–20 min en coche a BIIS",
+   "url": "https://www.airbnb.com/rooms/1561737239833055784",
+   "fotos": [
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1561737239833055784/original/8be4483b-0289-45b7-a501-b3ce2c5165a5.jpeg",
+    "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1561737239833055784/original/c87e4bd9-f54e-4f17-80b7-48e4407718a2.jpeg",
+    "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1561737239833055784/original/0791677d-1304-4340-9a5c-38b0f49f8ddc.jpeg",
+    "https://a0.muscache.com/im/pictures/prohost-api/Hosting-1561737239833055784/original/5473704c-d578-4fe5-81e9-0d4719067e80.jpeg"
+   ],
+   "disponible_o_fecha": "Libre del 3-may al 2-jun 2027 según la búsqueda",
+   "por_que_si": "La más lujosa: villa con alberca privada, cocina exterior, escritorio y ethernet, dentro de una comunidad con playa.",
+   "por_que_no": "La más cara, y queda más lejos del colegio y de West End.",
+   "verificado": true,
+   "nota_precio": "Precio que Airbnb muestra por 30 noches, 3-may a 2-jun 2027 (temporada baja), 2 adultos y 1 niña; consultado 12-dic-2026. Puede no incluir impuestos. No es contrato de un año."
+  }
+ ],
+ "fotos_destino": [
+  {
+   "archivo_commons": "File:Roatan looking north towards West End.jpg",
+   "autor": "Pi3.124",
+   "licencia": "CC BY-SA 4.0",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Roatan_looking_north_towards_West_End.jpg",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/7/79/Roatan_looking_north_towards_West_End.jpg",
+   "que_muestra": "El arrecife y la laguna turquesa vistos desde el aire, hacia West End"
+  },
+  {
+   "archivo_commons": "File:Aerial view of West End, Roatan.jpg",
+   "autor": "Nosferattus",
+   "licencia": "CC0",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_West_End,_Roatan.jpg",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Aerial_view_of_West_End%2C_Roatan.jpg",
+   "que_muestra": "West End y sus bahías desde el aire"
+  },
+  {
+   "archivo_commons": "File:West Bay Beach -Roatan -Honduras-23May2009-e.jpg",
+   "autor": "Adalberto Hernandez Vega from Copan Ruinas, Honduras",
+   "licencia": "CC BY 2.0",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:West_Bay_Beach_-Roatan_-Honduras-23May2009-e.jpg",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/0/02/West_Bay_Beach_-Roatan_-Honduras-23May2009-e.jpg",
+   "que_muestra": "Playa de West Bay con arena blanca y kayaks"
+  },
+  {
+   "archivo_commons": "File:Half Moon Bay, West End, Honduras - panoramio.jpg",
+   "autor": "rh43",
+   "licencia": "CC BY 3.0",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Half_Moon_Bay,_West_End,_Honduras_-_panoramio.jpg",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Half_Moon_Bay%2C_West_End%2C_Honduras_-_panoramio.jpg",
+   "que_muestra": "Half Moon Bay, en West End"
+  },
+  {
+   "archivo_commons": "File:West Bay.jpg",
+   "autor": "Kevin Gabbert - User: (WT-shared) Kevin James at  wts wikivoyage",
+   "licencia": "Public domain",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:West_Bay.jpg",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/3/3a/West_Bay.jpg",
+   "que_muestra": "Muelles y mar en calma en West Bay"
+  },
+  {
+   "archivo_commons": "File:Roatan sunset (11795805825).jpg",
+   "autor": "Sheila Sund from Salem, United States",
+   "licencia": "CC BY 2.0",
+   "url_pagina": "https://commons.wikimedia.org/wiki/File:Roatan_sunset_(11795805825).jpg",
+   "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Roatan_sunset_%2811795805825%29.jpg",
+   "que_muestra": "Atardecer desde un muelle de la isla"
+  }
+ ],
+ "veredicto": "Sí, con condiciones. Puede vivir aquí 2 o 3 años con una niña de 5 si: (1) visita BIIS y acepta un colegio sencillo, sin acreditación internacional y con kínder solo de 8 a 12; (2) vive entre Sandy Bay y West End, en casa con planta o batería, y no solo con la batería del Starlink; (3) contrata seguro con evacuación aérea; (4) un abogado confirma la residencia de rentista. Lo sensato es una estancia de 2 o 3 meses antes de firmar el año. Si el colegio bonito y acreditado es lo primero, Roatán pierde frente a destinos con colegio internacional consolidado.",
+ "lo_que_no_pude_comprobar": [
+  "Frecuencia y duración reales de los apagones de RECO en 2025–2026: no hay índice público ni registro de prensa; preguntar a dos vecinos de la casa elegida.",
+  "Que Island Academy, Discovery Bay y Play Based Projects sigan abiertos en 2026, y la colegiatura de Pristine Academy y ESBIR.",
+  "Encuentra24, VRBO, Facebook Marketplace y grupos: bloquearon la lectura; no incluí nada de ahí. Puede haber casas mejores en grupos locales.",
+  "El texto vigente de la alerta de EE. UU. (25-ago-2026) en la página oficial: la bloqueó; nivel y fecha vienen del buscador y el texto de las islas de una copia de OSAC sin fecha clara.",
+  "Tarifa de renta larga de Casa Seaclusion y si los anfitriones de Airbnb aceptan contrato de 6 a 12 meses.",
+  "Si el calendario de disponibilidad de la agencia está al día, y la ubicación exacta de sus casas.",
+  "Precio y horario exacto Torreón–Roatán con fechas fijas.",
+  "Precio de Starlink en Honduras en diciembre de 2026 (el más reciente es de 2025) y reglas de roaming prolongado.",
+  "Si ingresos por servicios (videollamadas) califican como renta para la residencia de rentista.",
+  "No se confirmó ninguna casa con renta larga publicada en el nivel USD 3,000–6,000: ahí solo hay precio mensual de Airbnb."
+ ],
+ "fecha_investigacion": "2026-12-12"
+}

@@ -1,0 +1,387 @@
+{
+  "destino": "San Juan del Sur / Popoyo",
+  "pais": "Nicaragua",
+  "lat": 11.2529,
+  "lng": -85.8705,
+  "zona_horaria": "UTC-6",
+  "diferencia_con_torreon_h": 0,
+  "resumen": "La bahía y las playas al norte (Marsella, Maderas) son preciosas, las casas cuestan menos que en El Salvador y hay un colegio bilingüe acreditado en un campus-granja con vista a Ometepe. Pero Starlink no está autorizado y la aduana lo decomisa, los mexicanos necesitan visa consultada desde el 16-feb-2026, EE. UU. pide reconsiderar el viaje (Nivel 3) y opinar en redes puede costar detención o deportación. Para alguien que vive de videollamadas y de publicar en internet, el riesgo pesa más que la belleza.",
+  "colegios": [
+    {
+      "nombre": "San Juan del Sur Day School",
+      "zona": "La Cuesta, km 136 Carretera a San Juan del Sur",
+      "edades": "PreK a 12.º grado",
+      "idioma": "bilingüe (inglés/español)",
+      "acreditacion": "Cognia y MINED",
+      "colegiatura_usd_anual": null,
+      "inscripcion_usd": null,
+      "distancia_a_zona_recomendada": "sobre la carretera de entrada al pueblo; tiempo exacto no calculado",
+      "que_lo_hace_bonito": "Campus-granja y bosque de 10 acres con vistas a Ometepe y Costa Rica; 180 alumnos de 21 países; fundado en 2009. Solicitud de C$2,200 (unos USD 60); cuota de entrada exenta de preescolar a 2.º si se ingresa en el 2.º semestre. Colegiatura de unos USD 400–500 al mes según nicaseeker (no confirmado en el colegio).",
+      "url": "https://sjdsdayschool.squarespace.com/admissions",
+      "verificado": true
+    },
+    {
+      "nombre": "Tambran International School",
+      "zona": "TreeCasa Resort, San Juan del Sur",
+      "edades": "PreK a 5.º",
+      "idioma": "bilingüe",
+      "acreditacion": null,
+      "colegiatura_usd_anual": null,
+      "inscripcion_usd": null,
+      "distancia_a_zona_recomendada": "no calculado",
+      "que_lo_hace_bonito": "Colegio pequeño dentro de un resort en la selva, abierto en 2023; USD 400–600 al mes según nicaseeker.",
+      "url": "https://nicaseeker.com/?p=5503",
+      "verificado": false
+    },
+    {
+      "nombre": "Escuela Adelante",
+      "zona": "San Juan del Sur",
+      "edades": "preescolar a 6.º",
+      "idioma": "bilingüe",
+      "acreditacion": null,
+      "colegiatura_usd_anual": null,
+      "inscripcion_usd": null,
+      "distancia_a_zona_recomendada": "no calculado",
+      "que_lo_hace_bonito": "Opción más económica: USD 300–400 al mes más un mes de inscripción, según nicaseeker.",
+      "url": "https://nicaseeker.com/?p=5503",
+      "verificado": false
+    }
+  ],
+  "luz": {
+    "empresa": "Disnorte-Dissur",
+    "que_tan_seguido_se_va": "Según guías de viajeros, hay cortes semanales en temporada de lluvias, normalmente cortos; cuando se va la luz muchas veces se va también el agua de bombeo.",
+    "duracion_tipica": "horas (guías de viajeros; no hay dato oficial)",
+    "apagones_largos_recientes": "1-ago-2026: apagón casi total del país, con solo 35 % recuperado a las 4 h y problemas de bombeo de agua. 10-sep-2026: falla regional. Nov-2026: Corn Island pasó 48 h sin luz (no es la zona de SJDS).",
+    "fuentes": [
+      "https://www.ejecentral.com.mx/tres-paises-de-centroamerica-regitran-apagon",
+      "https://nomads.com/digital-nomad-guide/san-juan-del-sur"
+    ]
+  },
+  "starlink": {
+    "legal_y_con_servicio": false,
+    "precio_mensual_usd": null,
+    "nota_roaming_o_residencial": "No autorizado. La aduana decomisa los equipos y desde la Ley 1223 (vigente desde el 6-nov-2025) y el acuerdo TELCOR 004-2025 se exige homologación y una constancia de no objeción para importar equipos de telecomunicaciones. Llevar el Starlink propio implica riesgo de decomiso y de problemas legales; el roaming tampoco es una salida legal.",
+    "fuentes": [
+      "https://www.centralamerica.com/living/daily-life/starlink-in-central-america",
+      "https://ts2.tech/es/dentro-de-la-frontera-digital-de-nicaragua-la-verdad-sobre-el-acceso-a-internet-y-la-conectividad-satelital/",
+      "https://www.laprensani.com/2025/10/30/politica/3497245-iii-entrega-telcor-arbitro-unico-del-ecosistema-de-telecomunicaciones-en-nicaragua-bajo-la-ley-1223"
+    ]
+  },
+  "seguridad": {
+    "resumen": "El riesgo principal es político. La ley prohíbe a los extranjeros la actividad política, y promover disenso, incluso en redes sociales, puede llevar a detención o deportación; Canadá recomienda no publicar nada al respecto. Hay revisión arbitraria de teléfonos y computadoras, y la nueva Constitución (16-ene-2026) prohíbe la doble nacionalidad. Freedom on the Net 2026 reporta arrestos rutinarios por publicaciones, vigilancia y autocensura. En crimen común, OSAC menciona robos callejeros en San Juan del Sur y Popoyo.",
+    "nivel_alerta_EEUU": "Nivel 3 (reconsidere viajar): detención indebida, aplicación arbitraria de leyes, crimen y salud",
+    "fecha_alerta": "2026-05-14",
+    "riesgos_locales": "Pueden revisar o decomisar teléfonos y computadoras y negar la entrada o la salida; los cigarros electrónicos son ilegales; robos a turistas y asaltos de quienes ofrecen compartir taxi (reportes antiguos de EE. UU.); crimen callejero en SJDS y Popoyo.",
+    "fuentes": [
+      "https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html",
+      "https://travel.gc.ca/en/destinations/nicaragua",
+      "https://freedomhouse.org/country/nicaragua/freedom-net/2026",
+      "https://www.osac.gov/Country/Nicaragua/Content/Detail/Report/ffbdfa45-24ed-4cdb-a534-1c229dd738a3"
+    ]
+  },
+  "salud": {
+    "hospital_mas_cercano_serio": "Hospital Metropolitano Vivian Pellas (Managua)",
+    "tiempo": "2 h 04 min desde SJDS y 2 h 02 desde Popoyo (OSRM sin tráfico). Hospital regional de Rivas a 33 min.",
+    "pediatria_y_especialistas": "En el pueblo hay centro de salud y clínicas privadas pequeñas (Pacific Medical). Pediatría y especialistas serios solo en Managua; no comprobé que haya pediatra privado en SJDS. Canadá recomienda seguro con evacuación.",
+    "fuentes": [
+      "https://travel.gc.ca/en/destinations/nicaragua"
+    ]
+  },
+  "visa": {
+    "programa": "Desde el 16-feb-2026 los mexicanos necesitan visa consultada para entrar (trámite en línea del Ministerio del Interior desde el 21-feb-2026; pasaporte con 6 meses de vigencia). Para quedarse existe la residencia de rentista o pensionado; no hallé visa de nómada digital.",
+    "ingreso_minimo_usd_mes": null,
+    "duracion": "rentista: 1 año renovable (según guías); las cifras de ingreso mínimo no coinciden (USD 600, 750 o 1,250)",
+    "impuestos_sobre_ingreso_extranjero": "No verificado. Se suele describir como sistema territorial, pero no lo confirmé en una fuente oficial o de firma fiscal.",
+    "permite_niños": true,
+    "fuentes": [
+      "https://embamex.sre.gob.mx/nicaragua/comunicadosnic/274-visamexicanos2026",
+      "https://portales.sre.gob.mx/guiadeviaje/103-ficha-de-paises/384-nicaragua"
+    ]
+  },
+  "llegar_desde_torreon": {
+    "ruta": "Torreón → Ciudad de México → Managua (MGA). El vuelo directo de Aeroméxico dura unas 2 h 48; el redondo MEX–MGA se vio desde MXN 8,489 (oferta nov-2026 a ene-2027). Después, 2 h 16 en coche a SJDS (OSRM, 132 km). Alternativa: volar a Liberia, Costa Rica, y manejar 1 h 52 más el cruce de frontera.",
+    "horas_aprox": 9,
+    "precio_redondo_usd_aprox": null,
+    "fuentes": [
+      "https://www.aeromexico.com/es_mx/vuelos-desde-ciudad-de-mexico-a-managua",
+      "https://www.skyscanner.com.mx/rutas/mga/mex/managua-a-ciudad-de-mexico.html"
+    ]
+  },
+  "actividades": [
+    "buceo: casi nulo en la costa del Pacífico; Frommer's dice que en SJDS no hay centros de buceo (dato sin fecha). El buceo bueno está en Corn Islands, en el Caribe y lejos",
+    "surf: Maderas, Hermosa, Remanso, Popoyo (de clase mundial)",
+    "tortugas: anidación en el Refugio La Flor",
+    "vela, pesca y paseos en lancha por la bahía; isla de Ometepe y Granada en excursión",
+    "Playa Marsella y la bahía de SJDS: las aguas más mansas para niños (según las agencias, no comprobado)"
+  ],
+  "clima_y_riesgos": "Tropical seco. Lluvias de mayo a octubre o noviembre; viento del lago (papagayos) de diciembre a marzo. Sismos.",
+  "costo_vida_mensual_usd": {
+    "super_y_comida": null,
+    "luz_y_agua": null,
+    "ayuda_domestica": null,
+    "transporte": null,
+    "notas": "No investigué el costo de vida con fuentes confiables. Lo que sí está publicado: muchas rentas no incluyen luz ni agua, y Oceanview Bliss y Tideview incluyen internet.",
+    "fuentes": []
+  },
+  "agencias_de_renta_larga": [
+    {
+      "nombre": "BVN Real Estate (Bastien Mahé)",
+      "url": "https://www.bvnica.com/categories/longtermrentals",
+      "telefono_o_contacto_publico": "+505 8568-9174"
+    },
+    {
+      "nombre": "Sol & Playa Rentals",
+      "url": "https://solplayarentals.com",
+      "telefono_o_contacto_publico": "+505 7788-6368"
+    },
+    {
+      "nombre": "Invest Nicaragua",
+      "url": "https://www.investnicaragua.com",
+      "telefono_o_contacto_publico": "en el sitio"
+    },
+    {
+      "nombre": "Reliance Realty",
+      "url": "https://reliancerealtynic.com",
+      "telefono_o_contacto_publico": "en el sitio"
+    }
+  ],
+  "casas": [
+    {
+      "nombre": "Casa Coral, Residencial Santorini",
+      "zona": "San Juan del Sur, a 2.5 km de la playa",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 3,
+      "banos": 2,
+      "m2": null,
+      "renta_mensual_usd": 1300,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "solo renta larga, mínimo 12 meses",
+      "amueblada": true,
+      "vista": "no dice",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "incluido (también el mantenimiento de la alberca)",
+      "mascotas": "no dice",
+      "distancia_colegio": "residencial cerca del pueblo, de supermercados y colegios (según el anuncio); tiempo al SJDS Day School no calculado",
+      "url": "https://www.bvnica.com/properties/casa-coral-santorini",
+      "fotos": [
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/68cdbcc1207c5c3cc43e4086_Casa%20Santorini-27.png",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/68cdbd16d7bd57eb943475b2_Casa%20Santorini-26.png",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/68cdbd5ddee8977f5bfd6292_Casa%20Santorini-20.png"
+      ],
+      "disponible_o_fecha": "anuncio sin la etiqueta de rentada en el sitio, publicado por última vez el 10-dic-2026",
+      "por_que_si": "La más pensada para familia: residencial cerrado con calles pavimentadas, seguridad 24/7, alberca privada, 3 recámaras con A/C e internet incluido; contrato largo confirmado.",
+      "por_que_no": "Sin vista al mar confirmada; no menciona planta ni solar.",
+      "verificado": true
+    },
+    {
+      "nombre": "Villa Brisas, Las Brisas",
+      "zona": "San Juan del Sur, colonia Las Brisas",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 2,
+      "banos": 2,
+      "m2": 150,
+      "renta_mensual_usd": 1300,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "precio mensual; una estancia más larga se negocia a menor precio",
+      "amueblada": true,
+      "vista": "a la bahía y a los cerros",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "WiFi de alta velocidad, que paga el inquilino",
+      "mascotas": "no dice",
+      "distancia_colegio": "a minutos del parque central; colegio no calculado",
+      "url": "https://www.bvnica.com/properties/villa-brisas",
+      "fotos": [
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/693326f329174794d1e31345_1.png",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/6933273510a23669e03323f5_3.png",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/69332796a9c1f4ef92cb88e8_2.png"
+      ],
+      "disponible_o_fecha": "anuncio sin la etiqueta de rentada en el sitio, publicado por última vez el 10-dic-2026",
+      "por_que_si": "Vista a la bahía, alberca privada, residencial cerrado y se llega caminando al pueblo.",
+      "por_que_no": "Solo 2 recámaras; A/C portátil bajo pedido; luz, agua e internet aparte.",
+      "verificado": true
+    },
+    {
+      "nombre": "Oceanview Bliss, Playa Coco",
+      "zona": "Playa El Coco, 20 min al sur de San Juan del Sur",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 3,
+      "banos": 3,
+      "m2": 130,
+      "renta_mensual_usd": 2600,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": true,
+      "plazo": "estancia media de 3 a 7 meses",
+      "amueblada": true,
+      "vista": "al mar sin obstrucción, sin vecinos enfrente",
+      "alberca": null,
+      "respaldo_electrico": "no dice",
+      "internet": "incluido (también el gas)",
+      "mascotas": "no dice",
+      "distancia_colegio": "El Coco a 17 min del pueblo (OSRM, 18 km), más el tramo al colegio",
+      "url": "https://www.bvnica.com/properties/oceanview-bliss---home-for-mid-term",
+      "fotos": [
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/68648423b9ad3751aba941ea_Casa%20Bella-playa%20coco-7.png"
+      ],
+      "disponible_o_fecha": "anuncio sin la etiqueta de rentada en el sitio, publicado por última vez el 10-dic-2026",
+      "por_que_si": "La mejor vista de la lista, en Playa El Coco, de las más tranquilas de la zona.",
+      "por_que_no": "Máximo 7 meses: no sirve para 2–3 años; súper y gasolinera a 20 min; luz y agua aparte.",
+      "verificado": true
+    },
+    {
+      "nombre": "Modern Beach Retreat, Bosques del Mar (Playa Marsella)",
+      "zona": "Playa Marsella, 6 km al norte del pueblo",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 3,
+      "banos": 2,
+      "m2": 110,
+      "renta_mensual_usd": 1500,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "no dice (aparece en la sección de renta larga de la agencia)",
+      "amueblada": true,
+      "vista": "no dice; a 1 km de Playa Marsella",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "no dice",
+      "mascotas": "no dice",
+      "distancia_colegio": "Marsella a 11 min del pueblo (OSRM, 7.7 km), más el tramo al colegio",
+      "url": "https://www.bvnica.com/properties/contemporary-beach-retreat",
+      "fotos": [
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/68c0484c5c923737cf70a5c9_3.png",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/68c0489d9a04f1c27168597c_2.png",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/68c048c54d03fc20690284dd_5.png"
+      ],
+      "disponible_o_fecha": "anuncio sin la etiqueta de rentada en el sitio, publicado por última vez el 10-dic-2026",
+      "por_que_si": "Residencial cerrado con guardia 24/7 y sin tráfico de paso (los niños juegan en la calle); acceso privado a Playa Marsella, de las más mansas; alberca y jardín incluidos.",
+      "por_que_no": "Plazo no confirmado; pensada como casa vacacional, con literas.",
+      "verificado": true
+    },
+    {
+      "nombre": "Ideal for family, Bosques del Mar",
+      "zona": "Bosques del Mar, entre Playa Marsella y Maderas",
+      "lat": null,
+      "lng": null,
+      "tipo": "casa",
+      "recamaras": 4,
+      "banos": 3,
+      "m2": 130,
+      "renta_mensual_usd": 1400,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "no dice (la agencia la sugiere como residencia principal)",
+      "amueblada": true,
+      "vista": "no dice",
+      "alberca": null,
+      "respaldo_electrico": "no dice",
+      "internet": "no dice",
+      "mascotas": "no dice",
+      "distancia_colegio": "~11 min al pueblo (OSRM desde Marsella), más el tramo al colegio",
+      "url": "https://www.bvnica.com/properties/casa-blanca-copy",
+      "fotos": [
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/671fdbd93c887e329101877b_36.avif",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/671fdc36254ba358f87b6f97_43.avif"
+      ],
+      "disponible_o_fecha": "anuncio sin la etiqueta de rentada en el sitio, publicado por última vez el 10-dic-2026",
+      "por_que_si": "4 recámaras con A/C, lavadora y secadora, jardines; residencial cerrado con acceso privado a Playa Marsella.",
+      "por_que_no": "Sin alberca mencionada; plazo no confirmado.",
+      "verificado": true
+    },
+    {
+      "nombre": "Tideview Escape, condominio frente a la playa",
+      "zona": "Playa de San Juan del Sur (bahía, en el pueblo)",
+      "lat": null,
+      "lng": null,
+      "tipo": "depa",
+      "recamaras": 4,
+      "banos": 4,
+      "m2": 184,
+      "renta_mensual_usd": 3300,
+      "precio_noche_usd": null,
+      "es_renta_larga_confirmada": false,
+      "plazo": "no dice; depósito de USD 6,000",
+      "amueblada": true,
+      "vista": "terraza privada con vista al mar",
+      "alberca": true,
+      "respaldo_electrico": "no dice",
+      "internet": "WiFi incluido (también cable y agua)",
+      "mascotas": "no dice",
+      "distancia_colegio": "en el pueblo; colegio no calculado",
+      "url": "https://www.bvnica.com/properties/tideview-escape",
+      "fotos": [
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/66edea63dd0aa04cb09f31cb_Condo%20Frente%20a%20la%20playa-1.avif",
+        "https://cdn.prod.website-files.com/609cda5dc95cba4f7a3ffdc8/66edea64726dadc72b5d0cca_Condo%20Frente%20a%20la%20playa-3.avif"
+      ],
+      "disponible_o_fecha": "anuncio sin la etiqueta de rentada en el sitio, publicado por última vez el 10-dic-2026",
+      "por_que_si": "Frente a la bahía de agua mansa, todo a pie, club house y alberca común.",
+      "por_que_no": "Caro para la zona, depósito alto, luz aparte; alberca compartida.",
+      "verificado": true
+    }
+  ],
+  "fotos_destino": [
+    {
+      "archivo_commons": "File:View over Town - San Juan del Sur - Nicaragua - 02 (31706591842).jpg",
+      "autor": "Adam Jones from Kelowna, BC, Canada",
+      "licencia": "CC BY-SA 2.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:View_over_Town_-_San_Juan_del_Sur_-_Nicaragua_-_02_(31706591842).jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/7/76/View_over_Town_-_San_Juan_del_Sur_-_Nicaragua_-_02_%2831706591842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "La bahía en herradura de San Juan del Sur desde el cerro"
+    },
+    {
+      "archivo_commons": "File:Playa Maderas, Nicaragua (Unsplash).jpg",
+      "autor": "Jason Briscoe jbriscoe",
+      "licencia": "CC0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Playa_Maderas,_Nicaragua_(Unsplash).jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/8/88/Playa_Maderas%2C_Nicaragua_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Playa Maderas al atardecer"
+    },
+    {
+      "archivo_commons": "File:Vista along Maderas Beach - North of San Juan del Sur - Nicaragua - 06 (31050343584) (2).jpg",
+      "autor": "Adam Jones from Kelowna, BC, Canada",
+      "licencia": "CC BY-SA 2.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Vista_along_Maderas_Beach_-_North_of_San_Juan_del_Sur_-_Nicaragua_-_06_(31050343584)_(2).jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Vista_along_Maderas_Beach_-_North_of_San_Juan_del_Sur_-_Nicaragua_-_06_%2831050343584%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Costa de Playa Maderas, al norte de SJDS"
+    },
+    {
+      "archivo_commons": "File:Surfing in Popoyo, Nicaragua.jpg",
+      "autor": "Dylan Wooters",
+      "licencia": "CC BY-SA 2.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Surfing_in_Popoyo,_Nicaragua.jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/1/13/Surfing_in_Popoyo%2C_Nicaragua.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Surf en Popoyo"
+    },
+    {
+      "archivo_commons": "File:Panorama of Harbor at Sunset - San Juan del Sur - Nicaragua - 02 (31833934625).jpg",
+      "autor": "Adam Jones from Kelowna, BC, Canada",
+      "licencia": "CC BY-SA 2.0",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Panorama_of_Harbor_at_Sunset_-_San_Juan_del_Sur_-_Nicaragua_-_02_(31833934625).jpg",
+      "url_imagen": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Panorama_of_Harbor_at_Sunset_-_San_Juan_del_Sur_-_Nicaragua_-_02_%2831833934625%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "que_muestra": "Panorámica de la bahía de SJDS al atardecer"
+    }
+  ],
+  "veredicto": "No, como base de 2–3 años para quien vive de videollamadas y de publicar en internet. El Starlink propio no es legal y lo decomisan; los mexicanos necesitan visa consultada; la alerta de EE. UU. es Nivel 3; opinar en redes puede costar la deportación; y en ago-2026 hubo un apagón casi nacional de más de 4 h. Solo sería viable para una estancia corta, con internet local por fibra, sin opinar de política y con seguro de evacuación.",
+  "lo_que_no_pude_comprobar": [
+    "Colegiatura oficial del SJDS Day School (la cifra de USD 400–500 al mes es de nicaseeker)",
+    "Colegio en Popoyo o Tola: no encontré ninguno",
+    "Casas en Popoyo en renta larga: Blue Wave House (USD 1,700) admite máximo 1 mes e Iguana Oasis Villa en Hacienda Iguana pide USD 6,600, por encima del presupuesto",
+    "Varias casas buenas de BVN (Perfect Family Beach House USD 2,700, Family & Friends Villa USD 1,600 con sistema solar, Casa Maggiore USD 1,200 con planta, Spacious Tropical Home USD 1,400, 4-Bed near Remanso USD 1,000, Casa la Niña USD 2,600) aparecen como rentadas al 12-dic-2026",
+    "Los anuncios de Sol & Playa (Palermo USD 1,800 a un año, Casa Encanto del Sur USD 2,700 con solar, Casa Bella USD 1,250) tienen fechas de 2023 a 2025: disponibilidad dudosa",
+    "Ingreso mínimo vigente de la residencia de rentista y trato fiscal del ingreso extranjero",
+    "Frecuencia oficial de apagones en SJDS",
+    "Precio de Torreón–Managua en dólares y costo de vida mensual",
+    "Alerta de EE. UU. y embajada de México: las páginas bloquean la lectura automática y se vieron por el buscador",
+    "Tiempos exactos de cada casa al colegio; coordenadas de las casas (no las publican)"
+  ]
+}
