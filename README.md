@@ -1,38 +1,105 @@
-# Nómada
+# Nómada · dónde vivir los próximos tres años
 
-**Ver en vivo: [nomada.capitaltorreon.com](https://nomada.capitaltorreon.com)**
+### **[Abrir nomada.capitaltorreon.com →](https://nomada.capitaltorreon.com)**
 
-<!-- RLR · Ricardo López Reyero -->
-Dónde vivir 2 a 3 años trabajando por videollamada, con Starlink, colegio cerca y buena vista. La investigación se hizo el 12 de diciembre de 2026 y cubre 7 destinos y 84 casas, con mapa, fotos, ranking ajustable y cotización.
+<!-- RLR · Ricardo López Reyero · _k="EYE" · rev 181218 -->
 
-Arriba hay un selector, **Solo · Pareja · Familia**, que recalcula toda la página: la portada, las dos casas, el ranking (sin niños el colegio no cuenta), el mapa, los destinos, la cotización y el costo de vivir en cada una de las 84 casas. Liga directa a cada escenario: `?para=solo`, `?para=pareja` o `?para=familia`. Las casas y los supuestos de cada escenario están en `escenarios`, `factores` y `cotizacion.destinos[*].casas` de `datos/decision.json`.
+[![Half Moon Bay, Roatán. Abre la investigación](publico/og.jpg)](https://nomada.capitaltorreon.com)
 
-| Lugar | Destino | Calificación (perfil equilibrado) |
-|---|---|---|
-| 1 | El Tunco · San Blas, El Salvador | 7.3 |
-| 2 | Roatán, Honduras | 6.8 |
-| 3 | Lago de Atitlán, Guatemala | 6.3 |
-| 4 | Minca · Santa Marta, Colombia | 6.3 |
-| 5 | Bocas del Toro, Panamá | 5.9 |
-| 6 | Palomino, Colombia | 4.6 |
-| — | San Juan del Sur · Popoyo, Nicaragua | descartado: la aduana decomisa el Starlink |
+> El mar enfrente, un colegio bonito cerca y una videollamada que no se cae.
 
-Si manda el paraíso, gana Roatán (7.5).
+Recorrimos siete lugares del Caribe y del Pacífico que tienen la misma hora que Torreón o una hora más. En cada uno revisamos lo que de verdad importa para vivir ahí y trabajar a distancia: si la luz aguanta, si el Starlink es legal, cómo está la seguridad, qué hospital queda cerca, qué colegio hay para una niña de 5 años y cuánto cuesta todo al mes. Luego buscamos casas una por una, **84 en total, cada una con liga directa al anuncio**.
 
-## Cómo está hecho
+De los siete quedaron dos.
+
+---
+
+## Los dos finalistas
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nomada.capitaltorreon.com/#casas"><img src="publico/fotos/roatan-4.jpg" alt="Half Moon Bay, Roatán"></a>
+<h3>Roatán, Honduras · <i>el paraíso</i></h3>
+El Caribe turquesa, el segundo arrecife más grande del mundo a unos metros de la orilla y la misma hora que Torreón. Hay vuelo directo desde Dallas.<br><br>
+<b>La casa:</b> <a href="https://beachrentalsroatan.com/">Casa Seaclusion, Sandy Bay</a>. Está frente al mar y ya tiene planta de luz y Starlink.<br>
+<b>Plan B:</b> <a href="https://www.roatanpropertymanagement.com/blue-sky-apt-3/">Blue Sky</a>, con vista al mar desde dos terrazas (USD 1,800 al mes), y <a href="https://www.roatanpropertymanagement.com/gibson-point/">Gibson Point</a>, frente al mar con alberca y muelle (USD 1,250).
+</td>
+<td width="50%" valign="top">
+<a href="https://nomada.capitaltorreon.com/#casas"><img src="publico/fotos/elsalvador-2.jpg" alt="Atardecer en El Tunco"></a>
+<h3>El Tunco · San Blas, El Salvador · <i>para quedarse</i></h3>
+Es el más seguro de la lista y el mejor para la familia. Hay un colegio acreditado a 23 minutos, hospitales serios en San Salvador y vuelos directos a Houston y Dallas.<br><br>
+<b>La casa:</b> <a href="https://remax-elite.com.sv/en/property/furnished-home-for-rent-at-residencial-lomas-de-san-blas-la-libertad-surf-city/">Lomas de San Blas</a>, con vista al mar, alberca y paneles solares, por USD 2,850 al mes.<br>
+<b>Solo o en pareja:</b> <a href="https://bienesraicesenelsalvador.com/propiedad/alquiler-rancho-playa-el-tunco-cx-1963">Rancho El Tunco</a>, con alberca grande a 300 m de la playa (USD 2,000).
+</td>
+</tr>
+</table>
+
+---
+
+## ¿Quién va? Cada caso tiene su propia cuenta
+
+Arriba de la página hay un selector **Solo · Pareja · Familia**. Al cambiarlo, la página entera se recalcula: la casa recomendada, el ranking, el costo de cada una de las 84 casas y la cotización completa.
+
+| | 🧍 [Solo](https://nomada.capitaltorreon.com/?para=solo) | 👫 [Pareja](https://nomada.capitaltorreon.com/?para=pareja) | 👨‍👩‍👧 [Familia con niña de 5](https://nomada.capitaltorreon.com/?para=familia) |
+|---|---|---|---|
+| **Roatán**, al mes | USD 2,569 | USD 3,075 | USD 4,247 |
+| **El Salvador**, al mes | USD 3,268 | USD 3,599 | USD 4,958 |
+
+Cada total incluye casa, luz, súper, coche, Starlink, ayuda en casa y dos viajes al año a Torreón. El colegio solo se suma en el caso de la familia. En la página cada cifra viene desglosada y se puede ver en pesos.
+
+---
+
+## Los siete lugares
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/#d-elsalvador"><img src="publico/fotos/elsalvador-1.jpg" alt="La roca de El Tunco"></a><br><b>1 · El Tunco · San Blas</b> · 7.3<br><sub>El más seguro y el mejor para la familia.</sub></td>
+<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/#d-roatan"><img src="publico/fotos/roatan-1.jpg" alt="El arrecife de Roatán desde el aire"></a><br><b>2 · Roatán</b> · 6.8 <i>(7.5 si manda el paraíso)</i><br><sub>El mejor buceo de la lista.</sub></td>
+<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/#d-atitlan"><img src="publico/fotos/atitlan-1.jpg" alt="Lago de Atitlán y sus volcanes"></a><br><b>3 · Lago de Atitlán</b> · 6.3<br><sub>Volcanes sobre el lago, barato y en español.</sub></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://nomada.capitaltorreon.com/#d-minca"><img src="publico/fotos/minca-1.jpg" alt="Santa Marta desde Minca"></a><br><b>4 · Minca · Santa Marta</b> · 6.3<br><sub>El mejor colegio de la lista (IB) a media hora.</sub></td>
+<td valign="top"><a href="https://nomada.capitaltorreon.com/#d-bocas"><img src="publico/fotos/bocas-1.jpg" alt="Cayo Zapatilla, Bocas del Toro"></a><br><b>5 · Bocas del Toro</b> · 5.9<br><sub>Casas sobre el agua y arrecife en la puerta.</sub></td>
+<td valign="top"><a href="https://nomada.capitaltorreon.com/#d-palomino"><img src="publico/fotos/palomino-2.jpg" alt="El río Palomino llegando al Caribe"></a><br><b>6 · Palomino</b> · 4.6<br><sub>Precioso para una temporada, no para años.</sub></td>
+</tr>
+</table>
+
+San Juan del Sur y Popoyo (Nicaragua) quedaron fuera porque la aduana decomisa el Starlink.
+
+---
+
+## Qué vas a encontrar adentro
+
+- 🏡 **[Las dos casas](https://nomada.capitaltorreon.com/#casas)**: galería de fotos, a favor y en contra, plan B y lo que cuesta vivir ahí todo incluido.
+- 🏆 **[Ranking ajustable](https://nomada.capitaltorreon.com/#ranking)**: siete criterios con su porqué. Mueve los pesos o elige *Equilibrado*, *Manda el paraíso* o *Familia primero*.
+- 🗺️ **[Mapa con satélite](https://nomada.capitaltorreon.com/#mapa)**: cada destino y cada casa, para ver la vista antes de pedir informes.
+- 🌴 **[Destino por destino](https://nomada.capitaltorreon.com/#destinos)**: luz, seguridad, salud, residencia, colegios, buceo y agencias de renta.
+- 🧮 **[Cotización](https://nomada.capitaltorreon.com/#cotizacion)**: el mes, la llegada, el primer año y del segundo año en adelante, en dólares o en pesos.
+- 🔎 **[Todas las casas](https://nomada.capitaltorreon.com/#todas)**: filtra por precio, renta larga, respaldo de luz o «me caben».
+- ✍️ **[Antes de firmar](https://nomada.capitaltorreon.com/#firmar)**: lo que hay que preguntar y comprobar antes de mandar un depósito.
+
+Lo que acomodes en la página se guarda solo. Si inicias sesión, también te lo encuentras en otro dispositivo.
+
+---
+
+<sub>**Fotos de los destinos** de Wikimedia Commons: rh43 (CC BY 3.0), Pablo J Gonzalez 7 (CC BY-SA 4.0), Hermann Luyken (CC BY-SA 3.0), Pi3.124 (CC BY-SA 4.0), Murray Foubister (CC BY-SA 2.0), Samuel Rengifo (CC BY-SA 4.0), Dronepicr (CC BY 3.0) y CristhianVarela (CC BY-SA 4.0). Dentro de la página cada foto lleva su crédito completo. Las fotos de las casas son de sus anuncios.</sub>
+
+<details>
+<summary>Para quien lo mantiene</summary>
 
 ```
-datos/investigacion/*.json   lo que se encontró por destino (casas, colegios, luz, seguridad, salud, visa)
-datos/decision.json          las calificaciones con su porqué, las dos casas elegidas y la cotización (se edita a mano)
-herramientas/armar.py        junta las dos cosas en publico/datos.json
-herramientas/fotos_commons.py baja las fotos de Wikimedia Commons con autor y licencia
-publico/                     la página (index.html, app.js, estilo.css, Leaflet)
+datos/investigacion/*.json     lo que se encontró por destino (casas, colegios, luz, seguridad, salud, visa)
+datos/decision.json            calificaciones con su porqué, las dos casas, escenarios y cotización (se edita a mano)
+herramientas/armar.py          junta todo en publico/datos.json
+publico/                       la página (index.html, app.js, estilo.css, Leaflet)
 ```
 
-Para cambiar una calificación o un precio, edita `datos/decision.json` y luego:
+Para cambiar un precio o una calificación, edita `datos/decision.json` y luego corre:
 
 ```bash
 python3 -I herramientas/armar.py && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy
 ```
 
-Login: el widget de [login.capitaltorreon.com](https://login.capitaltorreon.com) va arriba a la derecha, y lo que acomodas (pesos del ranking, cotización, filtros) se guarda en `nomada_ajustes`. La página no se indexa: lleva `noindex` y `robots.txt`.
+Lo que acomoda la persona se guarda en `nomada_ajustes` y el login de [login.capitaltorreon.com](https://login.capitaltorreon.com) lo sincroniza. La página no se indexa (`noindex` y `robots.txt`).
+</details>
