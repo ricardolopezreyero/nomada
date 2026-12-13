@@ -442,15 +442,18 @@
     const mesesTxt = (m) => `${m[0]} meses gastando MXN 100,000 al mes · ${m[1]} con MXN 50,000`;
     $("[data-llegar]").innerHTML = `
       <p class="ll-resumen"><b>${esc(d.nombre)}:</b> ${esc(L2.resumen)}</p>
+      <h3 class="sub" style="margin-bottom:0">Por Dallas</h3>
       <div class="ll-rutas">
         <div class="ll-ruta"><h3>Ida</h3><ol>${L2.ida.map(tramo).join("")}</ol></div>
         <div class="ll-ruta"><h3>Regreso</h3><ol>${L2.regreso.map(tramo).join("")}</ol></div>
       </div>
-      <div class="tabla-scroll"><table class="tabla esc"><thead><tr><th>Redondo Torreón–Roatán</th><th>Turista</th><th>Business</th></tr></thead><tbody>${L2.precios.map((x) => `<tr><td>${esc(x.cuando)}<small>${p === 1 ? "1 persona" : p + " personas"}</small></td><td><b>${dinero(x.turista * p)}</b>${p > 1 ? `<small>${dinero(x.turista)} c/u</small>` : ""}</td><td><b>${dinero(x.business * p)}</b>${p > 1 ? `<small>${dinero(x.business)} c/u</small>` : ""}</td></tr>`).join("")}</tbody></table></div>
+      ${L2.mexico ? `<h3 class="sub" style="margin-bottom:0">${esc(L2.mexico.titulo)}</h3><div class="ll-rutas"><div class="ll-ruta"><h3>Ida</h3><ol>${L2.mexico.ida.map(tramo).join("")}</ol></div><div class="ll-ruta"><h3>Regreso</h3><ol>${L2.mexico.regreso.map(tramo).join("")}</ol></div></div>` : ""}
+      ${L2.comparacion ? `<h3 class="sub" style="margin-bottom:0">Dallas contra Ciudad de México</h3><div class="tabla-scroll"><table class="tabla esc ll-comp"><thead><tr>${L2.comparacion[0].map((x) => `<th>${esc(x)}</th>`).join("")}</tr></thead><tbody>${L2.comparacion.slice(1).map((r) => `<tr>${r.map((x, i) => i ? `<td>${esc(x)}</td>` : `<td><b>${esc(x)}</b></td>`).join("")}</tr>`).join("")}</tbody></table></div><p class="nota-mapa" style="margin:0">${esc(L2.comparacion_nota)}</p>` : ""}
+      <div class="tabla-scroll"><table class="tabla esc"><thead><tr><th>Redondo Torreón–Roatán por Dallas</th><th>Turista</th><th>Business</th></tr></thead><tbody>${L2.precios.map((x) => `<tr><td>${esc(x.cuando)}<small>${p === 1 ? "1 persona" : p + " personas"}</small></td><td><b>${dinero(x.turista * p)}</b>${p > 1 ? `<small>${dinero(x.turista)} c/u</small>` : ""}</td><td><b>${dinero(x.business * p)}</b>${p > 1 ? `<small>${dinero(x.business)} c/u</small>` : ""}</td></tr>`).join("")}</tbody></table></div>
       <p class="nota-mapa" style="margin:0">${esc(L2.precios_nota)}</p>
       <div class="bu-nota"><b>Visa:</b> ${esc(L2.visa)}<br><b>Sin dormir en Dallas:</b> ${esc(L2.sin_dormir)}<br><b>Plan B:</b> ${esc(L2.otras)}</div>
       <h3 class="sub">Con puntos: qué tarjeta sacar</h3>
-      <div class="ll-caminos">${L2.caminos.map((c) => `<div class="bu-sel ll-camino"><span class="et">${esc(c.et)}</span><h3>${esc(c.tarjeta)}</h3><p class="ll-prog">${esc(c.programa)}</p><ol>${c.pasos.map((x) => `<li>${esc(x)}</li>`).join("")}</ol><ul>${c.datos.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><div class="ll-meses"><div><b>Turista para 3, redondo</b><span>${mesesTxt(c.meses.turista)}</span></div><div><b>Primera/Business para 3, redondo</b><span>${mesesTxt(c.meses.primera)}</span></div></div><details><summary>Cómo lo calculé</summary><p>${esc(c.calculo)}</p></details><a href="${esc(c.url)}" target="_blank" rel="noopener">Ver la tarjeta</a></div>`).join("")}</div>
+      <div class="ll-caminos">${L2.caminos.map((c) => `<div class="bu-sel ll-camino"><span class="et">${esc(c.et)}</span><h3>${esc(c.tarjeta)}</h3><p class="ll-prog">${esc(c.programa)}</p><ol>${c.pasos.map((x) => `<li>${esc(x)}</li>`).join("")}</ol><ul>${c.datos.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>${c.meses ? `<div class="ll-meses"><div><b>Turista para 3, redondo</b><span>${mesesTxt(c.meses.turista)}</span></div><div><b>Primera/Business para 3, redondo</b><span>${mesesTxt(c.meses.primera)}</span></div></div>` : ""}${c.calculo ? `<details><summary>Cómo lo calculé</summary><p>${esc(c.calculo)}</p></details>` : ""}<a href="${esc(c.url)}" target="_blank" rel="noopener">Ver la tarjeta</a></div>`).join("")}</div>
       <div class="bu-nota"><b>Lo que descarté:</b> ${esc(L2.descartado)}<br><small>${esc(L2.nota)}</small></div>`;
   }
 
