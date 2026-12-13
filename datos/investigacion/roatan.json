@@ -360,9 +360,9 @@
  "casas": [
   {
    "nombre": "Blue Sky, Apt 3 (dos pisos, último nivel)",
-   "zona": "West End (ladera; la agencia lo clasifica en West End, sin dirección exacta)",
-   "lat": null,
-   "lng": null,
+   "zona": "Entre West End y Sandy Bay (ubicación del mapa que publica el anuncio)",
+   "lat": 16.308065,
+   "lng": -86.584395,
    "tipo": "depa",
    "recamaras": 3,
    "banos": 2.5,

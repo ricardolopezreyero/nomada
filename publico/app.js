@@ -592,7 +592,7 @@
 
   // ---------- arranque ----------
   async function iniciar() {
-    D = await fetch("datos.json", { cache: "no-cache" }).then((r) => r.json());
+    D = await fetch("/datos.json", { cache: "no-cache" }).then((r) => r.json());
     const g = leerAjustes(), base = D.perfiles[0];
     const porLiga = new URLSearchParams(location.search).get("para");
     aj = {

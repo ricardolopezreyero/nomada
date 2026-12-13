@@ -1,0 +1,901 @@
+{
+ "v": 1,
+ "fecha": "13 de diciembre de 2026",
+ "portada": {
+  "ceja": "La decisión",
+  "titulo": "Roatán, Sandy Bay",
+  "baja": "La casa favorita y tres de respaldo, las dos mejores opciones para bucear y cada contacto a un clic.",
+  "cifras": [
+   [
+    "el colegio de la favorita",
+    "550 m"
+   ],
+   [
+    "Anthony's Key, para bucear",
+    "350 m"
+   ],
+   [
+    "el mejor sitio cercano, Bear's Den",
+    "900 m"
+   ],
+   [
+    "renta de las de respaldo",
+    "USD 1,000–1,800"
+   ]
+  ],
+  "og": "La casa en Sandy Bay y tres de respaldo, buceo a 350 m, el colegio a 550 m y cada contacto a un clic."
+ },
+ "casas": [
+  {
+   "url": "https://beachrentalsroatan.com/",
+   "corto": "Casa Seaclusion · Sandy Bay",
+   "precio": "Precio por mes por pedir",
+   "zona": "USD 150 la noche el piso alto y USD 120 el bajo",
+   "contacto": "seaclusion",
+   "pros": [
+    "Planta de luz y Starlink ya puestos",
+    "Playa propia cruzando la calle y jardín cercado de 3/4 de acre",
+    "4 recámaras: una es tu oficina",
+    "El colegio a 550 m y Anthony's Key a 350 m"
+   ],
+   "contras": [
+    "Está a la venta con Sotheby's (unos USD 540 mil): el contrato tiene que seguir aunque se venda",
+    "No publica precio por mes: hay que negociarlo",
+    "Sin alberca; luz y agua aparte; depósito del 20 %"
+   ],
+   "ojo": [
+    "a la venta"
+   ],
+   "preguntar": [
+    "¿Cuánto por 12 meses rentando los dos pisos?",
+    "La casa está a la venta: ¿el contrato se respeta si se vende? Que quede por escrito.",
+    "¿Qué incluye: Starlink, agua, jardinero, limpieza? ¿Cuánto sale la luz?",
+    "¿Cuántas horas aguanta la planta y entra sola?",
+    "¿Se puede ver por videollamada antes de firmar?"
+   ],
+   "venta": "https://sothebysrealty.ca/en/property/global/region-honduras/roatan-real-estate/3167419/casa-seaclusion-4b-3b-home-with-oceanfront-lot"
+  },
+  {
+   "url": "https://www.roatanpropertymanagement.com/blue-sky-apt-3/",
+   "corto": "Blue Sky, Apt 3 · entre West End y Sandy Bay",
+   "precio": "USD 1,800 al mes",
+   "zona": "mínimo 6 meses · libre ya",
+   "contacto": "rpm",
+   "pros": [
+    "3 recámaras y 2.5 baños en dos pisos",
+    "Dos terrazas techadas con vista al mar",
+    "El plan B que ya teníamos"
+   ],
+   "contras": [
+    "Comparte la casa con otros dos departamentos",
+    "No dice si tiene planta de luz",
+    "Primer mes, último y depósito; luz e internet aparte"
+   ],
+   "ojo": [
+    "planta de luz: preguntar"
+   ],
+   "preguntar": [
+    "¿Tiene planta o batería?",
+    "¿Cuánto sale la luz en promedio?",
+    "¿Se puede poner Starlink?",
+    "¿Dirección exacta?"
+   ]
+  },
+  {
+   "url": "https://www.roatanpropertymanagement.com/skippys/",
+   "corto": "Skippy's · Sandy Bay",
+   "precio": "USD 1,200 al mes",
+   "zona": "mínimo 6 meses · libre ya",
+   "contacto": "rpm",
+   "pros": [
+    "Casa sola; alberca de la comunidad",
+    "Playa y muelle de la comunidad a unos pasos",
+    "Velador de noche",
+    "El colegio a 5 min"
+   ],
+   "contras": [
+    "2 recámaras más un desván con cama",
+    "Sin vista abierta al mar",
+    "No dice si tiene planta de luz",
+    "Primer mes, último y depósito; luz e internet aparte"
+   ],
+   "ojo": [
+    "planta de luz: preguntar"
+   ],
+   "preguntar": [
+    "¿Tiene planta o batería?",
+    "¿La alberca es privada o de la comunidad?",
+    "¿El desván sirve de oficina?"
+   ]
+  },
+  {
+   "url": "https://www.roatanpropertymanagement.com/big-dolphin-2/",
+   "corto": "Big Dolphin · Gibson Point",
+   "precio": "USD 1,000 al mes",
+   "zona": "libre desde el 1 de enero de 2027",
+   "contacto": "rpm",
+   "pros": [
+    "3 recámaras con aire acondicionado",
+    "Alberca, playa y muelle de la comunidad",
+    "Cuidador de tiempo completo",
+    "Palapa en la azotea con vista al atardecer"
+   ],
+   "contras": [
+    "Fotos antiguas",
+    "No dice si tiene planta de luz",
+    "Primer mes, último y depósito; luz e internet aparte"
+   ],
+   "ojo": [
+    "planta de luz: preguntar"
+   ],
+   "preguntar": [
+    "¿Hay planta comunal?",
+    "¿Fotos recientes?",
+    "¿Disponible para 2027?"
+   ]
+  }
+ ],
+ "casas_nota": "Las otras 28 casas de Roatán y las de los otros seis destinos quedan en el archivo.",
+ "contactos": {
+  "seaclusion": {
+   "nombre": "Beach Rentals Roatan",
+   "persona": "Beach Rentals Roatan · no publica el nombre del dueño",
+   "horario": "lun–vie 9:00–17:00",
+   "tels": [
+    {
+     "num": "+504 9638-6380",
+     "et": "Honduras",
+     "wa": true
+    },
+    {
+     "num": "+1 480-235-2529",
+     "et": "EE. UU."
+    }
+   ],
+   "correos": [
+    "beachrentalsroatan@gmail.com"
+   ],
+   "web": "https://beachrentalsroatan.com/"
+  },
+  "rpm": {
+   "nombre": "Roatan Property Management",
+   "persona": "Tanisha Levy, reservaciones · dueños: Stella y Fran Marazzito",
+   "tels": [
+    {
+     "num": "+504 9920-2189",
+     "et": "oficina",
+     "wa": true
+    },
+    {
+     "num": "+504 9833-9300",
+     "et": "celular"
+    },
+    {
+     "num": "+1 305-748-4325",
+     "et": "EE. UU."
+    }
+   ],
+   "correos": [
+    "westend@roatanpropertymanagement.com"
+   ],
+   "web": "https://www.roatanpropertymanagement.com/category/vacation-rentals/long-term/"
+  },
+  "akr": {
+   "nombre": "Anthony's Key Resort",
+   "persona": "Oficina del resort en Sandy Bay",
+   "horario": "tienda de buceo desde 7:30",
+   "tels": [
+    {
+     "num": "+504 9556-0211",
+     "et": "oficina",
+     "wa": true
+    },
+    {
+     "num": "+504 9556-0212",
+     "et": "delfines (RIMS)",
+     "wa": true
+    },
+    {
+     "num": "+504 2407-2244",
+     "et": "fijo"
+    }
+   ],
+   "correos": [
+    "reservations@anthonyskey.com",
+    "rimsdesk@anthonyskey.com"
+   ],
+   "web": "https://anthonyskey.com/",
+   "ig": "https://www.instagram.com/anthonyskeyresort/"
+  },
+  "ctd": {
+   "nombre": "Coconut Tree Divers",
+   "persona": "West End, Half Moon Bay",
+   "horario": "los 7 días, desde las 8:00",
+   "tels": [
+    {
+     "num": "+504 3346-6512",
+     "et": "",
+     "wa": true
+    }
+   ],
+   "correos": [
+    "coconuttreedivers@gmail.com"
+   ],
+   "web": "https://coconuttreediversroatan.com/",
+   "maps": "https://www.google.com/maps/search/?api=1&query=16.3057097,-86.5928715",
+   "ig": "https://www.instagram.com/coconuttreedivers/"
+  }
+ },
+ "buceo": [
+  {
+   "contacto": "akr",
+   "n": "Anthony's Key Resort",
+   "et": "La de al lado",
+   "lat": 16.328745,
+   "lng": -86.572564,
+   "por_que": "La de más prestigio de la isla: más de 55 años, PADI 5 Star, cámara hiperbárica propia y más de 35 sitios en la costa norte, la más protegida.",
+   "precios": [
+    [
+     "Una inmersión",
+     "USD 45 (60 con equipo) + 15 %"
+    ],
+    [
+     "Curso Open Water",
+     "USD 475 + impuestos, desde 10 años"
+    ],
+    [
+     "Bubblemaker",
+     "USD 100, desde 8 años"
+    ]
+   ],
+   "nina": "Delfines en el RIMS: Encounter desde los 3 años y Action Swim desde los 5 (precios por confirmar con ellos). Bubblemaker desde los 8.",
+   "sitios": "Bear's Den, Spooky Channel y el pecio El Águila, a 1 km o menos de la casa."
+  },
+  {
+   "contacto": "ctd",
+   "n": "Coconut Tree Divers",
+   "et": "Para bucear cada semana",
+   "lat": 16.305718,
+   "lng": -86.592765,
+   "por_que": "PADI 5 Star IDC en West End desde 2002, más de 4 salidas al día y el mejor precio para quien vive en la isla.",
+   "precios": [
+    [
+     "Una inmersión con tu equipo",
+     "USD 45"
+    ],
+    [
+     "10 inmersiones con tu equipo",
+     "USD 400"
+    ],
+    [
+     "Divemaster con buceo ilimitado",
+     "USD 1,050 + 168 de PADI"
+    ],
+    [
+     "Parque marino",
+     "USD 10 al año"
+    ]
+   ],
+   "nina": "Su Open Water empieza a los 10 años; para ella, Anthony's Key.",
+   "sitios": "West End Wall, el mejor sitio del lado oeste, a unos minutos en lancha."
+  }
+ ],
+ "lugares": [
+  {
+   "id": "biis",
+   "n": "Bay Islands International School",
+   "ico": "🎓",
+   "lat": 16.331886,
+   "lng": -86.565623,
+   "p": "Colegio en inglés, PreK a 12.º · USD 1,715 al año",
+   "u": "#dir-colegio",
+   "cerca": true
+  },
+  {
+   "id": "esperanza",
+   "n": "Clínica Esperanza",
+   "ico": "✚",
+   "lat": 16.3267326,
+   "lng": -86.5688538,
+   "p": "Clínica en Sandy Bay",
+   "u": "#dir-salud",
+   "cerca": true
+  },
+  {
+   "id": "cemesa",
+   "n": "Hospital CEMESA",
+   "ico": "🏥",
+   "lat": 16.3516089,
+   "lng": -86.4644394,
+   "p": "Hospital privado 24 h · French Harbour",
+   "u": "#dir-salud"
+  },
+  {
+   "id": "eldons",
+   "n": "Eldon's · Coxen Hole",
+   "ico": "🛒",
+   "lat": 16.3211096,
+   "lng": -86.536702,
+   "p": "Supermercado",
+   "u": "#dir-super"
+  },
+  {
+   "id": "rtb",
+   "n": "Aeropuerto de Roatán",
+   "ico": "✈︎",
+   "lat": 16.317969,
+   "lng": -86.526891,
+   "p": "RTB · Coxen Hole",
+   "u": "#llegar"
+  }
+ ],
+ "directorio": [
+  {
+   "id": "colegio",
+   "ico": "🎓",
+   "titulo": "Colegio",
+   "items": [
+    {
+     "n": "Bay Islands International School (BIIS)",
+     "por": "En inglés, PreK a 12.º, a 550 m de Casa Seaclusion. Kínder de 8:00 a 12:00, grupos de 18.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9338-0471",
+        "et": "admisiones",
+        "wa": true
+       }
+      ],
+      "correos": [
+       "admin@roatanschools.org"
+      ],
+      "web": "https://roatanschools.org/",
+      "maps": "https://www.google.com/maps/search/?api=1&query=16.331886,-86.565623"
+     }
+    }
+   ],
+   "datos": [
+    {
+     "t": "Kínder: USD 175 de inscripción + 11 mensualidades de USD 140 = USD 1,715 al año.",
+     "fuente": "https://drive.google.com/uc?id=1Z4Suwf7HyDN7z3thEhnCC3NOg8mB5Sry&export=download"
+    },
+    {
+     "t": "El ciclo va del 3 de agosto de 2026 al 16 de junio de 2027; si llegan a mitad de año, el tercer trimestre empieza el 11 de enero de 2027.",
+     "fuente": "https://drive.google.com/uc?id=1Z4Suwf7HyDN7z3thEhnCC3NOg8mB5Sry&export=download"
+    },
+    {
+     "t": "Para aplicar: formulario de interés y visita agendada por correo o WhatsApp.",
+     "fuente": "https://docs.google.com/forms/d/1-Gntrl0rdAvXbHSqWV7N-xxMrQVdrODPve68GHotayw/viewform"
+    },
+    {
+     "t": "Acreditado por la Secretaría de Educación de Honduras; la acreditación internacional sigue en trámite.",
+     "fuente": "https://roatanschools.org/about-us/faqs"
+    }
+   ]
+  },
+  {
+   "id": "salud",
+   "ico": "🏥",
+   "titulo": "Salud",
+   "items": [
+    {
+     "n": "Hospital CEMESA",
+     "por": "Privado, urgencias 24 h, terapia intensiva y pediatría. En French Harbour, unos 25 min.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9446-0097",
+        "et": "urgencias 24 h"
+       },
+       {
+        "num": "+504 9446-8596",
+        "et": "citas y pediatría"
+       }
+      ],
+      "correos": [
+       "admision@cemesaroatan.com"
+      ],
+      "web": "https://cemesaroatan.com/",
+      "maps": "https://www.google.com/maps/search/?api=1&query=16.3516089,-86.4644394"
+     }
+    },
+    {
+     "n": "Cámara hiperbárica · Cornerstone Medical",
+     "por": "La única cámara de la isla, en Anthony's Key, a 350 m de la casa. También atiende urgencias.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9450-3253",
+        "et": "",
+        "wa": true
+       }
+      ],
+      "correos": [
+       "cms@anthonyskey.com"
+      ],
+      "web": "https://anthonyskey.com/hyperbaric-chamber-medical-clinic/"
+     }
+    },
+    {
+     "n": "Clínica Esperanza",
+     "por": "A unos 200 m de la casa: pediatría, dentista, farmacia y laboratorio.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9776-2120",
+        "et": ""
+       }
+      ],
+      "correos": [
+       "info@clinicaesperanza.org"
+      ],
+      "web": "https://clinicaesperanza.org/",
+      "maps": "https://www.google.com/maps/search/?api=1&query=16.3267326,-86.5688538"
+     }
+    },
+    {
+     "n": "Alert International Rescue",
+     "por": "Ambulancia terrestre y aérea, con membresía familiar de 1 o 6 meses.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9472-9790",
+        "et": "emergencias",
+        "wa": true
+       }
+      ],
+      "correos": [
+       "ops@alertinternationalrescue.com"
+      ],
+      "web": "https://alertinternationalrescue.com/"
+     }
+    }
+   ],
+   "datos": [
+    {
+     "t": "El hospital público de Coxen Hole se incendió en 2024; lo grave va a CEMESA o al continente.",
+     "fuente": "https://www.laprensa.hn/honduras/honduras-centros-salud-roatan-estaran-abiertos-12-horas-KC18838299"
+    }
+   ]
+  },
+  {
+   "id": "emergencias",
+   "ico": "🚨",
+   "titulo": "Emergencias",
+   "items": [
+    {
+     "n": "911",
+     "por": "Policía, bomberos y ambulancia en todo Honduras.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "911",
+        "et": ""
+       }
+      ]
+     }
+    },
+    {
+     "n": "Bomberos de Roatán",
+     "por": "La estación de la isla, por si el 911 no contesta.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 2445-0428",
+        "et": ""
+       }
+      ],
+      "correos": [
+       "roatan@bomberoshonduras.hn"
+      ]
+     }
+    },
+    {
+     "n": "Roatan Marine Park",
+     "por": "Cuida el arrecife frente a Sandy Bay; patrullas en el mar.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9430-3193",
+        "et": "Sandy Bay"
+       }
+      ],
+      "correos": [
+       "info@roatanmarinepark.org"
+      ],
+      "web": "https://www.roatanmarinepark.org/"
+     }
+    }
+   ]
+  },
+  {
+   "id": "mexico",
+   "ico": "🇲🇽",
+   "titulo": "México en Honduras",
+   "items": [
+    {
+     "n": "Consulado de México en San Pedro Sula",
+     "por": "El que les toca: cubre las Islas de la Bahía.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 3391-5951",
+        "et": "protección 24 h"
+       },
+       {
+        "num": "+504 2544-0119",
+        "et": "conmutador"
+       }
+      ],
+      "correos": [
+       "atencionpublicospa@sre.gob.mx"
+      ],
+      "web": "https://consulmex.sre.gob.mx/sanpedrosula/"
+     }
+    },
+    {
+     "n": "Embajada de México en Tegucigalpa",
+     "por": "Con su propia línea de emergencias para mexicanos.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 3176-8207",
+        "et": "emergencias 24 h"
+       },
+       {
+        "num": "+504 2202-7610",
+        "et": "atención"
+       }
+      ],
+      "web": "https://embamex.sre.gob.mx/honduras/"
+     }
+    }
+   ],
+   "datos": [
+    {
+     "t": "Entran sin visa por 90 días, compartidos con Guatemala, El Salvador y Nicaragua: solo salir de los cuatro reinicia la cuenta.",
+     "fuente": "https://www.riotimesonline.com/honduras-visa-residency/"
+    },
+    {
+     "t": "Prórroga en migración de Coxen Hole: unos USD 20 por mes extra; pedirla 3 días antes de que venza.",
+     "fuente": "https://roatantourismbureau.squarespace.com/residency-and-visas"
+    },
+    {
+     "t": "La niña necesita su propio pasaporte. Con los dos papás no hace falta el formato SAM.",
+     "fuente": "https://www.gob.mx/inm/acciones-y-programas/formato-de-salida-de-menores"
+    },
+    {
+     "t": "Pasaportes con más de 6 meses de vigencia.",
+     "fuente": "https://roatantourismbureau.squarespace.com/residency-and-visas"
+    }
+   ]
+  },
+  {
+   "id": "residencia",
+   "ico": "📄",
+   "titulo": "Residencia",
+   "items": [
+    {
+     "n": "Tugliani & Tugliani",
+     "por": "Despacho en Sandy Bay que anuncia trámites de residencia.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 2445-3317",
+        "et": "oficina"
+       }
+      ],
+      "web": "http://tuglianilaw.com/"
+     }
+    },
+    {
+     "n": "C. A. Gonzales & Associates",
+     "por": "Lic. César Gonzales: derecho inmobiliario y migratorio en Roatán.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9990-1094",
+        "et": "oficina"
+       }
+      ],
+      "correos": [
+       "roatanlawyers@gmail.com"
+      ],
+      "web": "https://roatanlawyers.blogspot.com"
+     }
+    }
+   ],
+   "datos": [
+    {
+     "t": "Rentista: ingreso fijo de al menos USD 2,500 al mes, recibido en un banco hondureño. Incluye a la familia sin monto extra.",
+     "fuente": "https://www.riotimesonline.com/honduras-visa-residency/"
+    },
+    {
+     "t": "USD 300 por expediente, de 6 a 9 meses, y abogado obligatorio. No hay visa de nómada.",
+     "fuente": "https://roatantourismbureau.squarespace.com/residency-and-visas"
+    },
+    {
+     "t": "Lista oficial de requisitos (Gobernación).",
+     "fuente": "https://www.sgjd.gob.hn/servicios-y-gestiones-web/requisitos/servicios-de-atencion-al-ciudadano/extranjeria/1910-requisitos-de-extranjerias-revisados/expediente"
+    }
+   ]
+  },
+  {
+   "id": "servicios",
+   "ico": "💡",
+   "titulo": "Luz e internet",
+   "items": [
+    {
+     "n": "RECO · la luz de la isla",
+     "por": "Contratos, recibos y fallas. Pago en línea.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 2405-1130",
+        "et": "atención"
+       }
+      ],
+      "correos": [
+       "cs@recoroatan.com"
+      ],
+      "web": "https://www.recoroatan.com/"
+     }
+    },
+    {
+     "n": "Starlink",
+     "por": "Legal en Honduras: unos USD 44 al mes el residencial. Casa Seaclusion ya lo tiene.",
+     "contacto": {
+      "web": "https://www.starlink.com/hn"
+     }
+    }
+   ],
+   "datos": [
+    {
+     "t": "No encontré fibra casera confirmada en Sandy Bay: preguntarlo en cada casa.",
+     "fuente": null
+    }
+   ]
+  },
+  {
+   "id": "super",
+   "ico": "🛒",
+   "titulo": "Súper",
+   "items": [
+    {
+     "n": "Eldon's",
+     "por": "El más completo de la isla; el más cercano está en Coxen Hole, unos 15 min.",
+     "contacto": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=16.3211096,-86.536702"
+     }
+    },
+    {
+     "n": "Plaza Mar",
+     "por": "El otro súper grande, de los más baratos según guías locales.",
+     "contacto": {
+      "maps": "https://www.google.com/maps/search/?api=1&query=Supermercado Plaza Mar Roatan"
+     }
+    }
+   ],
+   "datos": [
+    {
+     "t": "Ninguno publica entrega a domicilio.",
+     "fuente": null
+    }
+   ]
+  },
+  {
+   "id": "moverse",
+   "ico": "🚗",
+   "titulo": "Moverse",
+   "items": [
+    {
+     "n": "Ferry Galaxy Wave a La Ceiba",
+     "por": "Sale de Roatán a las 7:00 y a las 14:00; desde USD 30 por adulto.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 2408-4540",
+        "et": "información"
+       }
+      ],
+      "correos": [
+       "info@roatanferry.com"
+      ],
+      "web": "https://www.roatanferry.com/schedule-fares/"
+     }
+    },
+    {
+     "n": "Enterprise · aeropuerto",
+     "por": "Renta mensual a cotizar en el mostrador.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 3391-7020",
+        "et": "mostrador"
+       }
+      ],
+      "web": "https://www.enterprise.com/en/car-rental/locations/honduras/roatan-airport-k702.html"
+     }
+    },
+    {
+     "n": "Avis · aeropuerto",
+     "por": "Para comparar la renta mensual.",
+     "contacto": {
+      "tels": [
+       {
+        "num": "+504 9452-2116",
+        "et": "mostrador"
+       }
+      ],
+      "web": "https://www.avis.com/en/locations/lat/hd/coxen-hole/rtb"
+     }
+    }
+   ]
+  },
+  {
+   "id": "banco",
+   "ico": "💵",
+   "titulo": "Dinero",
+   "items": [
+    {
+     "n": "Banco Atlántida",
+     "por": "Agencia en French Harbour; su app abre cuenta con pasaporte.",
+     "contacto": {
+      "web": "https://www.bancatlan.hn/"
+     }
+    },
+    {
+     "n": "BAC Honduras",
+     "por": "Buena banca en línea; su localizador marca sucursales y cajeros.",
+     "contacto": {
+      "web": "https://www.baccredomatic.com/es-hn"
+     }
+    }
+   ],
+   "datos": [
+    {
+     "t": "El dólar se acepta casi en todos lados; lleven billetes chicos y limpios. Para la residencia hace falta cuenta en un banco hondureño.",
+     "fuente": "https://www.riotimesonline.com/honduras-visa-residency/"
+    }
+   ]
+  }
+ ],
+ "pasos": [
+  {
+   "t": "Precios de las cuatro casas.",
+   "d": "Los correos salen solos el lunes 14 de diciembre a las 11:00; las respuestas llenan la tabla de arriba.",
+   "ligas": [
+    [
+     "Ver la tabla",
+     "#precios"
+    ]
+   ]
+  },
+  {
+   "t": "Casa Seaclusion: que el contrato aguante la venta.",
+   "d": "Está anunciada con Sotheby's. Antes de firmar, que el contrato diga por escrito que se respeta aunque cambie de dueño.",
+   "ligas": [
+    [
+     "WhatsApp a la casa",
+     "https://wa.me/50496386380"
+    ],
+    [
+     "Anuncio de venta",
+     "https://sothebysrealty.ca/en/property/global/region-honduras/roatan-real-estate/3167419/casa-seaclusion-4b-3b-home-with-oceanfront-lot"
+    ]
+   ]
+  },
+  {
+   "t": "Planta de luz en las de respaldo.",
+   "d": "Ninguna de las tres de Roatan Property Management dice si tiene planta o batería: preguntarlo a Tanisha.",
+   "ligas": [
+    [
+     "WhatsApp a la agencia",
+     "https://wa.me/50499202189"
+    ]
+   ]
+  },
+  {
+   "t": "Lugar en el colegio.",
+   "d": "Escribir a BIIS para kínder 2027.",
+   "ligas": [
+    [
+     "Ver contacto",
+     "#dir-colegio"
+    ]
+   ]
+  },
+  {
+   "t": "La tarjeta de los vuelos.",
+   "d": "Sacar la Inbursa Aeroméxico Horizon y meterle el gasto digital del negocio.",
+   "ligas": [
+    [
+     "Las cuentas de los puntos",
+     "/archivo/#llegar"
+    ]
+   ]
+  },
+  {
+   "t": "La residencia.",
+   "d": "Hablar con un abogado de migración sobre la residencia de rentista.",
+   "ligas": [
+    [
+     "Ver trámites",
+     "#dir-residencia"
+    ]
+   ]
+  }
+ ],
+ "falta": [
+  "La tarifa por mes de Casa Seaclusion y si la venta afecta la renta.",
+  "Si Blue Sky 3, Skippy's y Big Dolphin tienen planta de luz.",
+  "Cada cuánto y cuánto dura un apagón real en Sandy Bay: preguntar a dos vecinos de la casa.",
+  "Los precios de los delfines del RIMS para la niña (salen solo en buscadores).",
+  "El teléfono de un pediatra privado en el lado oeste y el de un veterinario."
+ ],
+ "llegar": {
+  "et": "La recomendada",
+  "titulo": "Por Ciudad de México y San Pedro Sula",
+  "txt": "Aeroméxico hasta San Pedro Sula y CM Airlines a Roatán. De ida se duerme una noche en Ciudad de México; el regreso puede ser el mismo día. No se pasa por Estados Unidos.",
+  "filas": [
+   [
+    "Ida",
+    "unas 21 h, con la noche en CDMX"
+   ],
+   [
+    "Regreso",
+    "unas 10 h, el mismo día"
+   ],
+   [
+    "Por persona, redondo",
+    "MXN 12,268 turista · 15,575 Premier"
+   ],
+   [
+    "Tramo San Pedro Sula–Roatán",
+    "USD 93 cada vuelta"
+   ],
+   [
+    "La tarjeta",
+    "Inbursa Aeroméxico Horizon"
+   ]
+  ]
+ },
+ "precios": {
+  "titulo": "Precios pedidos",
+  "nota": "Les preguntamos por correo el precio por semana, por mes y por un año pagado mes a mes. Esta tabla se llena sola con sus respuestas.",
+  "filas": [
+   {
+    "casa": "Casa Seaclusion",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "publicado": "USD 150 la noche el piso alto y USD 120 el bajo"
+   },
+   {
+    "casa": "Blue Sky, Apt 3",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "publicado": "USD 1,800 al mes"
+   },
+   {
+    "casa": "Skippy's",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "publicado": "USD 1,200 al mes"
+   },
+   {
+    "casa": "Big Dolphin",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "publicado": "USD 1,000 al mes"
+   }
+  ]
+ }
+}

@@ -1,225 +1,131 @@
 <!DOCTYPE html>
-<!-- RLR · Nómada · nomada.capitaltorreon.com — Ricardo López Reyero -->
+<!-- RLR · Nómada · Roatán al frente — Ricardo López Reyero -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nómada · dónde vivir y trabajar 2 a 3 años</title>
-<meta name="description" content="Siete destinos y 84 casas revisadas para vivir y trabajar por videollamada: mapa, fotos, ranking y cotización.">
+<title>Roatán · la casa, el buceo y los contactos · Nómada</title>
+<meta name="description" content="La casa en Sandy Bay y tres de respaldo, buceo a 350 m, el colegio a 550 m y cada contacto a un clic.">
 <meta name="author" content="Ricardo López Reyero">
 <meta name="rev" content="181218">
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nomada.capitaltorreon.com/">
-<meta property="og:title" content="Nómada · dónde vivir y trabajar 2 a 3 años">
-<meta property="og:description" content="Roatán para el paraíso, El Salvador para quedarse. Siete destinos, 84 casas, mapa y cotización.">
-<meta property="og:image" content="https://nomada.capitaltorreon.com/og.jpg">
+<meta property="og:title" content="Roatán · la casa, el buceo y los contactos">
+<meta property="og:description" content="La casa en Sandy Bay y tres de respaldo, buceo a 350 m, el colegio a 550 m y cada contacto a un clic.">
+<meta property="og:image" content="https://nomada.capitaltorreon.com/og-roatan.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#06303a">
-<link rel="icon" href="icono.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icono-180.png">
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icono-180.png">
+<link rel="preload" as="image" href="/fotos/roatan-portada-900.jpg" imagesrcset="/fotos/roatan-portada-900.jpg 900w, /fotos/roatan-portada-1600.jpg 1600w" imagesizes="100vw">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="estilo.css?v=10">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/inicio.css?v=1">
+<script>try{var g=JSON.parse(localStorage.getItem("nomada_ajustes"))||{};document.documentElement.style.setProperty("--escala",[0.9,1,1.1,1.25,1.45][g.escala==null?1:g.escala])}catch(_){}</script>
 </head>
 <body>
 <!-- RLR -->
 <header class="barra">
-  <a class="marca" href="#arriba" aria-label="Nómada, inicio">
-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5 14.2 12 12 20.5 9.8 12z" fill="currentColor"/></svg>
-    <span>Nómada</span>
-  </a>
-  <nav class="menu" aria-label="Secciones">
-    <a href="#casas">Casas</a>
-    <a href="#ranking">Ranking</a>
-    <a href="#mapa">Mapa</a>
-    <a href="#buceo">Buceo</a>
-    <a href="#llegar">Vuelos</a>
-    <a href="#destinos">Destinos</a>
-    <a href="#faltaba">Lo que faltaba</a>
-    <a href="#cotizacion">Cotización</a>
-    <a href="#servicios">Servicios</a>
-    <a href="#todas">Lista</a>
-  </nav>
-  <div class="herramientas">
-    <div class="escenario" role="group" aria-label="¿Quién va?">
-      <button data-escenario="solo">Solo</button><button data-escenario="pareja">Pareja</button><button data-escenario="familia">Familia</button>
-    </div>
-    <button class="tam" data-tam="-1" aria-label="Letra más chica">A−</button>
-    <button class="tam" data-tam="1" aria-label="Letra más grande">A+</button>
-    <div class="cuenta" data-login-ct></div>
-  </div>
+  <a class="marca" href="/" aria-label="Nómada · Roatán"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5 14.2 12 12 20.5 9.8 12z" fill="currentColor"/></svg>Roatán</a>
+  <nav class="menu" aria-label="Secciones"><a href="#casas">Casas</a><a href="#mapa-sec">Mapa</a><a href="#buceo">Buceo</a><a href="#contactos">Contactos</a><a href="#pasos">Pasos</a><a href="#llegar">Llegar</a><a href="/archivo/">Archivo</a></nav>
+  <div class="herr"><button class="tam" data-tam="-1" aria-label="Letra más chica">A−</button><button class="tam" data-tam="1" aria-label="Letra más grande">A+</button><div class="cuenta" data-login-ct></div></div>
 </header>
+<main>
+<section class="portada">
+  <picture><source media="(min-width:901px)" srcset="/fotos/roatan-portada-1600.jpg"><img src="/fotos/roatan-portada-900.jpg" alt="El arrecife y la laguna turquesa de Roatán vistos desde el aire" fetchpriority="high" width="1600" height="900"></picture>
+  <div class="portada-txt">
+    <p class="ceja">La decisión</p>
+    <h1>Roatán, Sandy Bay</h1>
+    <p class="baja">La casa favorita y tres de respaldo, las dos mejores opciones para bucear y cada contacto a un clic.</p>
+    <ul class="cifras"><li><b>550 m</b>el colegio de la favorita</li><li><b>350 m</b>Anthony&#x27;s Key, para bucear</li><li><b>900 m</b>el mejor sitio cercano, Bear&#x27;s Den</li><li><b>USD 1,000–1,800</b>renta de las de respaldo</li></ul>
+    <div class="btns"><a class="b wa grande" href="https://wa.me/50496386380" target="_blank" rel="noopener">Escribirle a la casa por WhatsApp</a><a class="b claro grande" href="#casas">Ver las 4 casas</a></div>
+  </div>
+  <p class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Roatan_looking_north_towards_West_End.jpg" target="_blank" rel="noopener">Pi3.124</a>, CC BY-SA 4.0</p>
+</section>
 
-<main id="arriba">
-  <section class="portada">
-    <img class="portada-foto" src="fotos/roatan-4.jpg" alt="Casa frente al agua turquesa en Half Moon Bay, West End, Roatán">
-    <div class="portada-velo"></div>
-    <div class="portada-texto">
-      <p class="sobre">Investigación al <span data-fecha></span> · <span data-total-casas></span> casas en 7 destinos</p>
-      <h1 data-titulo>Roatán para el paraíso.<br><em>El Salvador para quedarse.</em></h1>
-      <p class="baja" data-baja>Dónde vivir 2 a 3 años trabajando por videollamada, con Starlink, colegio cerca y una vista que valga la pena.</p>
-      <div class="escenario grande" role="group" aria-label="¿Quién va?"><button data-escenario="solo">Solo yo</button><button data-escenario="pareja">Dos adultos</button><button data-escenario="familia">Dos adultos y una niña</button></div>
-      <div class="portada-botones">
-        <a class="boton claro" href="#casas">Ver las dos casas</a>
-        <a class="boton vidrio" href="#mapa">Abrir el mapa</a>
-      </div>
-    </div>
-    <p class="credito" data-credito-portada></p>
-  </section>
+<section class="sec" id="casas">
+  <div class="enc"><div><p class="ceja">La favorita y tres más</p><h2>Las casas</h2></div></div>
+  <div class="ancho casas"><article class="casa fav" id="casa-1">
+  <div class="fotos"><span class="num">★ La favorita</span><img src="https://beachrentalsroatan.com/wp-content/uploads/2026/02/Hero2.jpg" alt="Foto de Casa Seaclusion · Sandy Bay" loading="eager" decoding="async" data-fotos='[&quot;https://beachrentalsroatan.com/wp-content/uploads/2026/02/Hero2.jpg&quot;, &quot;https://beachrentalsroatan.com/wp-content/uploads/2026/02/BackYard.jpg&quot;, &quot;https://beachrentalsroatan.com/wp-content/uploads/2026/02/ds2.jpg&quot;, &quot;https://beachrentalsroatan.com/wp-content/uploads/2026/02/ds8.jpg&quot;]'><button class="fl prev" data-mover="-1" aria-label="Foto anterior">‹</button><button class="fl next" data-mover="1" aria-label="Foto siguiente">›</button><span class="cnt">1 / 4</span></div>
+  <div class="cuerpo">
+    <h3>Casa Seaclusion · Sandy Bay</h3>
+    <div class="precio">Precio por mes por pedir <small>· USD 150 la noche el piso alto y USD 120 el bajo</small></div>
+    <ul class="chips"><li>4 recámaras</li><li>3 baños</li><li>planta de luz</li><li>colegio a 550 m</li><li>buceo a 350 m</li><li class="no">a la venta</li></ul>
+    <ul class="pros"><li>Planta de luz y Starlink ya puestos</li><li>Playa propia cruzando la calle y jardín cercado de 3/4 de acre</li><li>4 recámaras: una es tu oficina</li><li>El colegio a 550 m y Anthony&#x27;s Key a 350 m</li><li class="contra">Está a la venta con Sotheby&#x27;s (unos USD 540 mil): el contrato tiene que seguir aunque se venda</li><li class="contra">No publica precio por mes: hay que negociarlo</li><li class="contra">Sin alberca; luz y agua aparte; depósito del 20 %</li></ul>
+    <details class="preg"><summary>Qué preguntar antes de firmar</summary><ol><li>¿Cuánto por 12 meses rentando los dos pisos?</li><li>La casa está a la venta: ¿el contrato se respeta si se vende? Que quede por escrito.</li><li>¿Qué incluye: Starlink, agua, jardinero, limpieza? ¿Cuánto sale la luz?</li><li>¿Cuántas horas aguanta la planta y entra sola?</li><li>¿Se puede ver por videollamada antes de firmar?</li></ol></details>
+    <div class="contacto"><span class="quien">Beach Rentals Roatan · no publica el nombre del dueño · lun–vie 9:00–17:00</span><div class="btns"><a class="b wa grande" href="https://wa.me/50496386380" target="_blank" rel="noopener">WhatsApp <small>Honduras</small></a><a class="b tel grande" href="tel:+50496386380">Llamar <small>Honduras</small></a><a class="b tel grande" href="tel:+14802352529">Llamar <small>EE. UU.</small></a><a class="b grande" href="mailto:beachrentalsroatan@gmail.com">beachrentalsroatan@gmail.com</a><a class="b grande" href="https://beachrentalsroatan.com/" target="_blank" rel="noopener">Página</a></div><div class="btns"><a class="b" href="https://beachrentalsroatan.com/" target="_blank" rel="noopener">Ver anuncio y fotos</a><a class="b" href="https://sothebysrealty.ca/en/property/global/region-honduras/roatan-real-estate/3167419/casa-seaclusion-4b-3b-home-with-oceanfront-lot" target="_blank" rel="noopener">Anuncio de venta</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.328604,-86.569481" target="_blank" rel="noopener">Ubicación</a></div></div>
+  </div>
+</article><article class="casa" id="casa-2">
+  <div class="fotos"><span class="num">2</span><img src="https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1785.jpeg" alt="Foto de Blue Sky, Apt 3 · entre West End y Sandy Bay" loading="lazy" decoding="async" data-fotos='[&quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1785.jpeg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/Front-Main-House-1.jpeg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1768.jpeg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1757.jpeg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1723.jpeg&quot;]'><button class="fl prev" data-mover="-1" aria-label="Foto anterior">‹</button><button class="fl next" data-mover="1" aria-label="Foto siguiente">›</button><span class="cnt">1 / 5</span></div>
+  <div class="cuerpo">
+    <h3>Blue Sky, Apt 3 · entre West End y Sandy Bay</h3>
+    <div class="precio">USD 1,800 al mes <small>· mínimo 6 meses · libre ya</small></div>
+    <ul class="chips"><li>3 recámaras</li><li>2.5 baños</li><li>colegio a 3.3 km</li><li>buceo a 950 m</li><li class="no">planta de luz: preguntar</li></ul>
+    <ul class="pros"><li>3 recámaras y 2.5 baños en dos pisos</li><li>Dos terrazas techadas con vista al mar</li><li>El plan B que ya teníamos</li><li class="contra">Comparte la casa con otros dos departamentos</li><li class="contra">No dice si tiene planta de luz</li><li class="contra">Primer mes, último y depósito; luz e internet aparte</li></ul>
+    <details class="preg"><summary>Qué preguntar antes de firmar</summary><ol><li>¿Tiene planta o batería?</li><li>¿Cuánto sale la luz en promedio?</li><li>¿Se puede poner Starlink?</li><li>¿Dirección exacta?</li></ol></details>
+    <div class="contacto"><span class="quien">Tanisha Levy, reservaciones · dueños: Stella y Fran Marazzito</span><div class="btns"><a class="b wa" href="https://wa.me/50499202189" target="_blank" rel="noopener">WhatsApp <small>oficina</small></a><a class="b tel" href="tel:+50499202189">Llamar <small>oficina</small></a><a class="b tel" href="tel:+50498339300">Llamar <small>celular</small></a><a class="b tel" href="tel:+13057484325">Llamar <small>EE. UU.</small></a><a class="b" href="mailto:westend@roatanpropertymanagement.com">westend@roatanpropertymanagement.com</a><a class="b" href="https://www.roatanpropertymanagement.com/category/vacation-rentals/long-term/" target="_blank" rel="noopener">Página</a></div><div class="btns"><a class="b" href="https://www.roatanpropertymanagement.com/blue-sky-apt-3/" target="_blank" rel="noopener">Ver anuncio y fotos</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.308065,-86.584395" target="_blank" rel="noopener">Ubicación</a></div></div>
+  </div>
+</article><article class="casa" id="casa-3">
+  <div class="fotos"><span class="num">3</span><img src="https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/1-IMG_4402.jpg" alt="Foto de Skippy&#x27;s · Sandy Bay" loading="lazy" decoding="async" data-fotos='[&quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/1-IMG_4402.jpg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/3-IMG_0371.jpg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/15-IMG_0373.jpg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/6-IMG_4367.jpg&quot;]'><button class="fl prev" data-mover="-1" aria-label="Foto anterior">‹</button><button class="fl next" data-mover="1" aria-label="Foto siguiente">›</button><span class="cnt">1 / 4</span></div>
+  <div class="cuerpo">
+    <h3>Skippy&#x27;s · Sandy Bay</h3>
+    <div class="precio">USD 1,200 al mes <small>· mínimo 6 meses · libre ya</small></div>
+    <ul class="chips"><li>3 recámaras</li><li>2 baños</li><li>alberca</li><li>colegio a 2.2 km</li><li>buceo a 3.0 km</li><li class="no">planta de luz: preguntar</li></ul>
+    <ul class="pros"><li>Casa sola; alberca de la comunidad</li><li>Playa y muelle de la comunidad a unos pasos</li><li>Velador de noche</li><li>El colegio a 5 min</li><li class="contra">2 recámaras más un desván con cama</li><li class="contra">Sin vista abierta al mar</li><li class="contra">No dice si tiene planta de luz</li><li class="contra">Primer mes, último y depósito; luz e internet aparte</li></ul>
+    <details class="preg"><summary>Qué preguntar antes de firmar</summary><ol><li>¿Tiene planta o batería?</li><li>¿La alberca es privada o de la comunidad?</li><li>¿El desván sirve de oficina?</li></ol></details>
+    <div class="contacto"><span class="quien">Tanisha Levy, reservaciones · dueños: Stella y Fran Marazzito</span><div class="btns"><a class="b wa" href="https://wa.me/50499202189" target="_blank" rel="noopener">WhatsApp <small>oficina</small></a><a class="b tel" href="tel:+50499202189">Llamar <small>oficina</small></a><a class="b tel" href="tel:+50498339300">Llamar <small>celular</small></a><a class="b tel" href="tel:+13057484325">Llamar <small>EE. UU.</small></a><a class="b" href="mailto:westend@roatanpropertymanagement.com">westend@roatanpropertymanagement.com</a><a class="b" href="https://www.roatanpropertymanagement.com/category/vacation-rentals/long-term/" target="_blank" rel="noopener">Página</a></div><div class="btns"><a class="b" href="https://www.roatanpropertymanagement.com/skippys/" target="_blank" rel="noopener">Ver anuncio y fotos</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.3423,-86.5478" target="_blank" rel="noopener">Ubicación</a></div></div>
+  </div>
+</article><article class="casa" id="casa-4">
+  <div class="fotos"><span class="num">4</span><img src="https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/tower-view.jpg" alt="Foto de Big Dolphin · Gibson Point" loading="lazy" decoding="async" data-fotos='[&quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/tower-view.jpg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/IMG_5464.jpg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/beach-and-dock1.jpg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/living-room-3-3.jpg&quot;, &quot;https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/IMG_5466.jpg&quot;]'><button class="fl prev" data-mover="-1" aria-label="Foto anterior">‹</button><button class="fl next" data-mover="1" aria-label="Foto siguiente">›</button><span class="cnt">1 / 5</span></div>
+  <div class="cuerpo">
+    <h3>Big Dolphin · Gibson Point</h3>
+    <div class="precio">USD 1,000 al mes <small>· libre desde el 1 de enero de 2027</small></div>
+    <ul class="chips"><li>3 recámaras</li><li>2 baños</li><li>alberca</li><li>colegio a 2.1 km</li><li>buceo a 1.3 km</li><li class="no">planta de luz: preguntar</li></ul>
+    <ul class="pros"><li>3 recámaras con aire acondicionado</li><li>Alberca, playa y muelle de la comunidad</li><li>Cuidador de tiempo completo</li><li>Palapa en la azotea con vista al atardecer</li><li class="contra">Fotos antiguas</li><li class="contra">No dice si tiene planta de luz</li><li class="contra">Primer mes, último y depósito; luz e internet aparte</li></ul>
+    <details class="preg"><summary>Qué preguntar antes de firmar</summary><ol><li>¿Hay planta comunal?</li><li>¿Fotos recientes?</li><li>¿Disponible para 2027?</li></ol></details>
+    <div class="contacto"><span class="quien">Tanisha Levy, reservaciones · dueños: Stella y Fran Marazzito</span><div class="btns"><a class="b wa" href="https://wa.me/50499202189" target="_blank" rel="noopener">WhatsApp <small>oficina</small></a><a class="b tel" href="tel:+50499202189">Llamar <small>oficina</small></a><a class="b tel" href="tel:+50498339300">Llamar <small>celular</small></a><a class="b tel" href="tel:+13057484325">Llamar <small>EE. UU.</small></a><a class="b" href="mailto:westend@roatanpropertymanagement.com">westend@roatanpropertymanagement.com</a><a class="b" href="https://www.roatanpropertymanagement.com/category/vacation-rentals/long-term/" target="_blank" rel="noopener">Página</a></div><div class="btns"><a class="b" href="https://www.roatanpropertymanagement.com/big-dolphin-2/" target="_blank" rel="noopener">Ver anuncio y fotos</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.3185,-86.579" target="_blank" rel="noopener">Ubicación</a></div></div>
+  </div>
+</article></div>
+  <p class="ancho nota">Las otras 28 casas de Roatán y las de los otros seis destinos quedan en el archivo.</p>
+  <div class="ancho precios" id="precios"><h3>Precios pedidos</h3><div class="tabla-x"><table><thead><tr><th>Casa</th><th>Semana</th><th>Mes</th><th>Año, pagado al mes</th><th>Estado</th></tr></thead><tbody><tr><td><b>Casa Seaclusion</b><br><small>publicado: USD 150 la noche el piso alto y USD 120 el bajo</small></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><small>Correo programado: lunes 14 de diciembre, 11:00</small></td></tr><tr><td><b>Blue Sky, Apt 3</b><br><small>publicado: USD 1,800 al mes</small></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><small>Correo programado: lunes 14 de diciembre, 11:00</small></td></tr><tr><td><b>Skippy&#x27;s</b><br><small>publicado: USD 1,200 al mes</small></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><small>Correo programado: lunes 14 de diciembre, 11:00</small></td></tr><tr><td><b>Big Dolphin</b><br><small>publicado: USD 1,000 al mes</small></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><span class=espera>—</span></td><td><small>Correo programado: lunes 14 de diciembre, 11:00</small></td></tr></tbody></table></div><p class="nota">Les preguntamos por correo el precio por semana, por mes y por un año pagado mes a mes. Esta tabla se llena sola con sus respuestas.</p></div>
+</section>
 
-  <section id="casas" class="seccion">
-    <div class="encabezado">
-      <p class="ceja">La respuesta</p>
-      <h2>Las dos casas</h2>
-    </div>
-    <div class="elegidas" data-elegidas></div>
-  </section>
+<section class="sec fondo" id="mapa-sec">
+  <div class="enc"><div><p class="ceja">Dónde queda todo</p><h2>El mapa</h2></div><a class="b" href="/roatan/">Ver los 30 sitios de buceo →</a></div>
+  <div class="ancho"><div class="mapa-caja"><div id="mapa" aria-label="Mapa de Roatán con las casas, el buceo y los lugares de diario"></div></div>
+  <div class="mapa-ley"><span><span class="pin fav" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">★</span> la favorita</span><span><span class="pin" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">2</span> las otras casas</span><span><span class="pin bu" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">🤿</span> buceo</span><span><span class="pin lugar" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">•</span> colegio, hospital, súper, aeropuerto</span></div></div>
+  <script type="application/json" id="puntos">[{"t": "casa", "i": 1, "n": "Casa Seaclusion · Sandy Bay", "lat": 16.328604, "lng": -86.569481, "p": "Precio por mes por pedir", "f": "https://beachrentalsroatan.com/wp-content/uploads/2026/02/Hero2.jpg", "u": "#casa-1", "aprox": false}, {"t": "casa", "i": 2, "n": "Blue Sky, Apt 3 · entre West End y Sandy Bay", "lat": 16.308065, "lng": -86.584395, "p": "USD 1,800 al mes", "f": "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2026/07/IMG_1785.jpeg", "u": "#casa-2", "aprox": false}, {"t": "casa", "i": 3, "n": "Skippy's · Sandy Bay", "lat": 16.3423, "lng": -86.5478, "p": "USD 1,200 al mes", "f": "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/2025/06/1-IMG_4402.jpg", "u": "#casa-3", "aprox": false}, {"t": "casa", "i": 4, "n": "Big Dolphin · Gibson Point", "lat": 16.3185, "lng": -86.579, "p": "USD 1,000 al mes", "f": "https://www.roatanpropertymanagement.com/wordpress/wp-content/uploads/tower-view.jpg", "u": "#casa-4", "aprox": false}, {"t": "bu", "n": "Anthony's Key Resort", "lat": 16.328745, "lng": -86.572564, "p": "La de al lado", "u": "#buceo"}, {"t": "bu", "n": "Coconut Tree Divers", "lat": 16.305718, "lng": -86.592765, "p": "Para bucear cada semana", "u": "#buceo"}, {"t": "lugar", "n": "Bay Islands International School", "lat": 16.331886, "lng": -86.565623, "p": "Colegio en inglés, PreK a 12.º · USD 1,715 al año", "ico": "🎓", "u": "#dir-colegio"}, {"t": "lugar", "n": "Clínica Esperanza", "lat": 16.3267326, "lng": -86.5688538, "p": "Clínica en Sandy Bay", "ico": "✚", "u": "#dir-salud"}, {"t": "lugar", "n": "Hospital CEMESA", "lat": 16.3516089, "lng": -86.4644394, "p": "Hospital privado 24 h · French Harbour", "ico": "🏥", "u": "#dir-salud"}, {"t": "lugar", "n": "Eldon's · Coxen Hole", "lat": 16.3211096, "lng": -86.536702, "p": "Supermercado", "ico": "🛒", "u": "#dir-super"}, {"t": "lugar", "n": "Aeropuerto de Roatán", "lat": 16.317969, "lng": -86.526891, "p": "RTB · Coxen Hole", "ico": "✈︎", "u": "#llegar"}]</script>
+</section>
 
-  <section id="ranking" class="seccion fondo">
-    <div class="encabezado">
-      <p class="ceja">De 0 a 10</p>
-      <h2>Ranking</h2>
-    </div>
-    <div class="perfiles" role="group" aria-label="Qué pesa más" data-perfiles></div>
-    <p class="ranking-nota" data-ranking-nota></p>
-    <ol class="ranking" data-ranking></ol>
-    <details class="pesos">
-      <summary>Ajustar lo que me importa</summary>
-      <div class="pesos-lista" data-pesos></div>
-    </details>
-  </section>
+<section class="sec" id="buceo">
+  <div class="enc"><div><p class="ceja">Dos opciones, las mejores</p><h2>Buceo</h2></div></div>
+  <div class="ancho dos"><article class="tarjeta"><span class="et">La de al lado · a 350 m de la casa</span><h3>Anthony&#x27;s Key Resort</h3><p>La de más prestigio de la isla: más de 55 años, PADI 5 Star, cámara hiperbárica propia y más de 35 sitios en la costa norte, la más protegida.</p>
+<ul class="lista-p"><li><span>Una inmersión</span><b>USD 45 (60 con equipo) + 15 %</b></li><li><span>Curso Open Water</span><b>USD 475 + impuestos, desde 10 años</b></li><li><span>Bubblemaker</span><b>USD 100, desde 8 años</b></li></ul><p><b>Para la niña:</b> Delfines en el RIMS: Encounter desde los 3 años y Action Swim desde los 5 (precios por confirmar con ellos). Bubblemaker desde los 8.</p><p><b>Sitios cerca:</b> Bear&#x27;s Den, Spooky Channel y el pecio El Águila, a 1 km o menos de la casa.</p><span class="quien">Oficina del resort en Sandy Bay · tienda de buceo desde 7:30</span><div class="btns"><a class="b wa" href="https://wa.me/50495560211" target="_blank" rel="noopener">WhatsApp <small>oficina</small></a><a class="b wa" href="https://wa.me/50495560212" target="_blank" rel="noopener">WhatsApp <small>delfines (RIMS)</small></a><a class="b tel" href="tel:+50495560211">Llamar <small>oficina</small></a><a class="b tel" href="tel:+50495560212">Llamar <small>delfines (RIMS)</small></a><a class="b tel" href="tel:+50424072244">Llamar <small>fijo</small></a><a class="b" href="mailto:reservations@anthonyskey.com">reservations@anthonyskey.com</a><a class="b" href="mailto:rimsdesk@anthonyskey.com">rimsdesk@anthonyskey.com</a><a class="b" href="https://anthonyskey.com/" target="_blank" rel="noopener">Página</a><a class="b" href="https://www.instagram.com/anthonyskeyresort/" target="_blank" rel="noopener">Instagram</a></div></article><article class="tarjeta"><span class="et">Para bucear cada semana · a 3.6 km de la casa</span><h3>Coconut Tree Divers</h3><p>PADI 5 Star IDC en West End desde 2002, más de 4 salidas al día y el mejor precio para quien vive en la isla.</p>
+<ul class="lista-p"><li><span>Una inmersión con tu equipo</span><b>USD 45</b></li><li><span>10 inmersiones con tu equipo</span><b>USD 400</b></li><li><span>Divemaster con buceo ilimitado</span><b>USD 1,050 + 168 de PADI</b></li><li><span>Parque marino</span><b>USD 10 al año</b></li></ul><p><b>Para la niña:</b> Su Open Water empieza a los 10 años; para ella, Anthony&#x27;s Key.</p><p><b>Sitios cerca:</b> West End Wall, el mejor sitio del lado oeste, a unos minutos en lancha.</p><span class="quien">West End, Half Moon Bay · los 7 días, desde las 8:00</span><div class="btns"><a class="b wa" href="https://wa.me/50433466512" target="_blank" rel="noopener">WhatsApp <small></small></a><a class="b tel" href="tel:+50433466512">Llamar <small>+504 3346-6512</small></a><a class="b" href="mailto:coconuttreedivers@gmail.com">coconuttreedivers@gmail.com</a><a class="b" href="https://coconuttreediversroatan.com/" target="_blank" rel="noopener">Página</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.3057097,-86.5928715" target="_blank" rel="noopener">Cómo llegar</a><a class="b" href="https://www.instagram.com/coconuttreedivers/" target="_blank" rel="noopener">Instagram</a></div></article></div>
+</section>
 
-  <section id="mapa" class="seccion">
-    <div class="encabezado fila">
-      <div><p class="ceja">Centroamérica y el Caribe</p><h2>Mapa</h2></div>
-      <div class="mapa-controles">
-        <button class="chip activo" data-capa="mapa">Mapa</button>
-        <button class="chip" data-capa="satelite">Satélite</button>
-        <button class="chip" data-ver-todo>Ver todo</button>
-      </div>
-    </div>
-    <div class="mapa-capas" role="group" aria-label="Qué mostrar en el mapa">
-      <button class="chip-capa activo" data-mostrar="casas"><i class="pin-casa"></i>Casas</button>
-      <button class="chip-capa activo" data-mostrar="buceo"><i class="ico-mapa buceo">🤿</i>Buceo y snorkel</button>
-      <button class="chip-capa activo" data-mostrar="escuelas"><i class="ico-mapa escuela">🎓</i>Escuelas de buceo</button>
-      <button class="chip-capa activo" data-mostrar="actividades"><i class="ico-mapa actividad">✦</i>Qué hacer</button>
-    </div>
-    <div class="mapa-caja"><div id="mapa-leaflet" aria-label="Mapa de destinos, casas y buceo"></div></div>
-    <p class="nota-mapa">Los números son el lugar en el ranking. Toca un destino para acercarte a sus casas y a sus sitios de buceo; la casa amarilla es la elegida. Lo que no publica su ubicación exacta va en el centro de su zona.</p>
-  </section>
+<section class="sec fondo" id="contactos">
+  <div class="enc"><div><p class="ceja">Todo a un clic</p><h2>Contactos</h2></div></div>
+  <div class="ancho dir"><section class="cat" id="dir-colegio"><h3><span aria-hidden="true">🎓</span>Colegio</h3><div class="item"><b>Bay Islands International School (BIIS)</b><span class="por">En inglés, PreK a 12.º, a 550 m de Casa Seaclusion. Kínder de 8:00 a 12:00, grupos de 18.</span><div class="btns"><a class="b wa" href="https://wa.me/50493380471" target="_blank" rel="noopener">WhatsApp <small>admisiones</small></a><a class="b tel" href="tel:+50493380471">Llamar <small>admisiones</small></a><a class="b" href="mailto:admin@roatanschools.org">admin@roatanschools.org</a><a class="b" href="https://roatanschools.org/" target="_blank" rel="noopener">Página</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.331886,-86.565623" target="_blank" rel="noopener">Cómo llegar</a></div></div><ul class="datos"><li>Kínder: USD 175 de inscripción + 11 mensualidades de USD 140 = USD 1,715 al año. <a href="https://drive.google.com/uc?id=1Z4Suwf7HyDN7z3thEhnCC3NOg8mB5Sry&amp;export=download" target="_blank" rel="noopener">fuente</a></li><li>El ciclo va del 3 de agosto de 2026 al 16 de junio de 2027; si llegan a mitad de año, el tercer trimestre empieza el 11 de enero de 2027. <a href="https://drive.google.com/uc?id=1Z4Suwf7HyDN7z3thEhnCC3NOg8mB5Sry&amp;export=download" target="_blank" rel="noopener">fuente</a></li><li>Para aplicar: formulario de interés y visita agendada por correo o WhatsApp. <a href="https://docs.google.com/forms/d/1-Gntrl0rdAvXbHSqWV7N-xxMrQVdrODPve68GHotayw/viewform" target="_blank" rel="noopener">fuente</a></li><li>Acreditado por la Secretaría de Educación de Honduras; la acreditación internacional sigue en trámite. <a href="https://roatanschools.org/about-us/faqs" target="_blank" rel="noopener">fuente</a></li></ul></section><section class="cat" id="dir-salud"><h3><span aria-hidden="true">🏥</span>Salud</h3><div class="item"><b>Hospital CEMESA</b><span class="por">Privado, urgencias 24 h, terapia intensiva y pediatría. En French Harbour, unos 25 min.</span><div class="btns"><a class="b tel" href="tel:+50494460097">Llamar <small>urgencias 24 h</small></a><a class="b tel" href="tel:+50494468596">Llamar <small>citas y pediatría</small></a><a class="b" href="mailto:admision@cemesaroatan.com">admision@cemesaroatan.com</a><a class="b" href="https://cemesaroatan.com/" target="_blank" rel="noopener">Página</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.3516089,-86.4644394" target="_blank" rel="noopener">Cómo llegar</a></div></div><div class="item"><b>Cámara hiperbárica · Cornerstone Medical</b><span class="por">La única cámara de la isla, en Anthony&#x27;s Key, a 350 m de la casa. También atiende urgencias.</span><div class="btns"><a class="b wa" href="https://wa.me/50494503253" target="_blank" rel="noopener">WhatsApp <small></small></a><a class="b tel" href="tel:+50494503253">Llamar <small>+504 9450-3253</small></a><a class="b" href="mailto:cms@anthonyskey.com">cms@anthonyskey.com</a><a class="b" href="https://anthonyskey.com/hyperbaric-chamber-medical-clinic/" target="_blank" rel="noopener">Página</a></div></div><div class="item"><b>Clínica Esperanza</b><span class="por">A unos 200 m de la casa: pediatría, dentista, farmacia y laboratorio.</span><div class="btns"><a class="b tel" href="tel:+50497762120">Llamar <small>+504 9776-2120</small></a><a class="b" href="mailto:info@clinicaesperanza.org">info@clinicaesperanza.org</a><a class="b" href="https://clinicaesperanza.org/" target="_blank" rel="noopener">Página</a><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.3267326,-86.5688538" target="_blank" rel="noopener">Cómo llegar</a></div></div><div class="item"><b>Alert International Rescue</b><span class="por">Ambulancia terrestre y aérea, con membresía familiar de 1 o 6 meses.</span><div class="btns"><a class="b wa" href="https://wa.me/50494729790" target="_blank" rel="noopener">WhatsApp <small>emergencias</small></a><a class="b tel" href="tel:+50494729790">Llamar <small>emergencias</small></a><a class="b" href="mailto:ops@alertinternationalrescue.com">ops@alertinternationalrescue.com</a><a class="b" href="https://alertinternationalrescue.com/" target="_blank" rel="noopener">Página</a></div></div><ul class="datos"><li>El hospital público de Coxen Hole se incendió en 2024; lo grave va a CEMESA o al continente. <a href="https://www.laprensa.hn/honduras/honduras-centros-salud-roatan-estaran-abiertos-12-horas-KC18838299" target="_blank" rel="noopener">fuente</a></li></ul></section><section class="cat" id="dir-emergencias"><h3><span aria-hidden="true">🚨</span>Emergencias</h3><div class="item"><b>911</b><span class="por">Policía, bomberos y ambulancia en todo Honduras.</span><div class="btns"><a class="b tel" href="tel:911">Llamar <small>911</small></a></div></div><div class="item"><b>Bomberos de Roatán</b><span class="por">La estación de la isla, por si el 911 no contesta.</span><div class="btns"><a class="b tel" href="tel:+50424450428">Llamar <small>+504 2445-0428</small></a><a class="b" href="mailto:roatan@bomberoshonduras.hn">roatan@bomberoshonduras.hn</a></div></div><div class="item"><b>Roatan Marine Park</b><span class="por">Cuida el arrecife frente a Sandy Bay; patrullas en el mar.</span><div class="btns"><a class="b tel" href="tel:+50494303193">Llamar <small>Sandy Bay</small></a><a class="b" href="mailto:info@roatanmarinepark.org">info@roatanmarinepark.org</a><a class="b" href="https://www.roatanmarinepark.org/" target="_blank" rel="noopener">Página</a></div></div></section><section class="cat" id="dir-mexico"><h3><span aria-hidden="true">🇲🇽</span>México en Honduras</h3><div class="item"><b>Consulado de México en San Pedro Sula</b><span class="por">El que les toca: cubre las Islas de la Bahía.</span><div class="btns"><a class="b tel" href="tel:+50433915951">Llamar <small>protección 24 h</small></a><a class="b tel" href="tel:+50425440119">Llamar <small>conmutador</small></a><a class="b" href="mailto:atencionpublicospa@sre.gob.mx">atencionpublicospa@sre.gob.mx</a><a class="b" href="https://consulmex.sre.gob.mx/sanpedrosula/" target="_blank" rel="noopener">Página</a></div></div><div class="item"><b>Embajada de México en Tegucigalpa</b><span class="por">Con su propia línea de emergencias para mexicanos.</span><div class="btns"><a class="b tel" href="tel:+50431768207">Llamar <small>emergencias 24 h</small></a><a class="b tel" href="tel:+50422027610">Llamar <small>atención</small></a><a class="b" href="https://embamex.sre.gob.mx/honduras/" target="_blank" rel="noopener">Página</a></div></div><ul class="datos"><li>Entran sin visa por 90 días, compartidos con Guatemala, El Salvador y Nicaragua: solo salir de los cuatro reinicia la cuenta. <a href="https://www.riotimesonline.com/honduras-visa-residency/" target="_blank" rel="noopener">fuente</a></li><li>Prórroga en migración de Coxen Hole: unos USD 20 por mes extra; pedirla 3 días antes de que venza. <a href="https://roatantourismbureau.squarespace.com/residency-and-visas" target="_blank" rel="noopener">fuente</a></li><li>La niña necesita su propio pasaporte. Con los dos papás no hace falta el formato SAM. <a href="https://www.gob.mx/inm/acciones-y-programas/formato-de-salida-de-menores" target="_blank" rel="noopener">fuente</a></li><li>Pasaportes con más de 6 meses de vigencia. <a href="https://roatantourismbureau.squarespace.com/residency-and-visas" target="_blank" rel="noopener">fuente</a></li></ul></section><section class="cat" id="dir-residencia"><h3><span aria-hidden="true">📄</span>Residencia</h3><div class="item"><b>Tugliani &amp; Tugliani</b><span class="por">Despacho en Sandy Bay que anuncia trámites de residencia.</span><div class="btns"><a class="b tel" href="tel:+50424453317">Llamar <small>oficina</small></a><a class="b" href="http://tuglianilaw.com/" target="_blank" rel="noopener">Página</a></div></div><div class="item"><b>C. A. Gonzales &amp; Associates</b><span class="por">Lic. César Gonzales: derecho inmobiliario y migratorio en Roatán.</span><div class="btns"><a class="b tel" href="tel:+50499901094">Llamar <small>oficina</small></a><a class="b" href="mailto:roatanlawyers@gmail.com">roatanlawyers@gmail.com</a><a class="b" href="https://roatanlawyers.blogspot.com" target="_blank" rel="noopener">Página</a></div></div><ul class="datos"><li>Rentista: ingreso fijo de al menos USD 2,500 al mes, recibido en un banco hondureño. Incluye a la familia sin monto extra. <a href="https://www.riotimesonline.com/honduras-visa-residency/" target="_blank" rel="noopener">fuente</a></li><li>USD 300 por expediente, de 6 a 9 meses, y abogado obligatorio. No hay visa de nómada. <a href="https://roatantourismbureau.squarespace.com/residency-and-visas" target="_blank" rel="noopener">fuente</a></li><li>Lista oficial de requisitos (Gobernación). <a href="https://www.sgjd.gob.hn/servicios-y-gestiones-web/requisitos/servicios-de-atencion-al-ciudadano/extranjeria/1910-requisitos-de-extranjerias-revisados/expediente" target="_blank" rel="noopener">fuente</a></li></ul></section><section class="cat" id="dir-servicios"><h3><span aria-hidden="true">💡</span>Luz e internet</h3><div class="item"><b>RECO · la luz de la isla</b><span class="por">Contratos, recibos y fallas. Pago en línea.</span><div class="btns"><a class="b tel" href="tel:+50424051130">Llamar <small>atención</small></a><a class="b" href="mailto:cs@recoroatan.com">cs@recoroatan.com</a><a class="b" href="https://www.recoroatan.com/" target="_blank" rel="noopener">Página</a></div></div><div class="item"><b>Starlink</b><span class="por">Legal en Honduras: unos USD 44 al mes el residencial. Casa Seaclusion ya lo tiene.</span><div class="btns"><a class="b" href="https://www.starlink.com/hn" target="_blank" rel="noopener">Página</a></div></div><ul class="datos"><li>No encontré fibra casera confirmada en Sandy Bay: preguntarlo en cada casa.</li></ul></section><section class="cat" id="dir-super"><h3><span aria-hidden="true">🛒</span>Súper</h3><div class="item"><b>Eldon&#x27;s</b><span class="por">El más completo de la isla; el más cercano está en Coxen Hole, unos 15 min.</span><div class="btns"><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=16.3211096,-86.536702" target="_blank" rel="noopener">Cómo llegar</a></div></div><div class="item"><b>Plaza Mar</b><span class="por">El otro súper grande, de los más baratos según guías locales.</span><div class="btns"><a class="b" href="https://www.google.com/maps/search/?api=1&amp;query=Supermercado Plaza Mar Roatan" target="_blank" rel="noopener">Cómo llegar</a></div></div><ul class="datos"><li>Ninguno publica entrega a domicilio.</li></ul></section><section class="cat" id="dir-moverse"><h3><span aria-hidden="true">🚗</span>Moverse</h3><div class="item"><b>Ferry Galaxy Wave a La Ceiba</b><span class="por">Sale de Roatán a las 7:00 y a las 14:00; desde USD 30 por adulto.</span><div class="btns"><a class="b tel" href="tel:+50424084540">Llamar <small>información</small></a><a class="b" href="mailto:info@roatanferry.com">info@roatanferry.com</a><a class="b" href="https://www.roatanferry.com/schedule-fares/" target="_blank" rel="noopener">Página</a></div></div><div class="item"><b>Enterprise · aeropuerto</b><span class="por">Renta mensual a cotizar en el mostrador.</span><div class="btns"><a class="b tel" href="tel:+50433917020">Llamar <small>mostrador</small></a><a class="b" href="https://www.enterprise.com/en/car-rental/locations/honduras/roatan-airport-k702.html" target="_blank" rel="noopener">Página</a></div></div><div class="item"><b>Avis · aeropuerto</b><span class="por">Para comparar la renta mensual.</span><div class="btns"><a class="b tel" href="tel:+50494522116">Llamar <small>mostrador</small></a><a class="b" href="https://www.avis.com/en/locations/lat/hd/coxen-hole/rtb" target="_blank" rel="noopener">Página</a></div></div></section><section class="cat" id="dir-banco"><h3><span aria-hidden="true">💵</span>Dinero</h3><div class="item"><b>Banco Atlántida</b><span class="por">Agencia en French Harbour; su app abre cuenta con pasaporte.</span><div class="btns"><a class="b" href="https://www.bancatlan.hn/" target="_blank" rel="noopener">Página</a></div></div><div class="item"><b>BAC Honduras</b><span class="por">Buena banca en línea; su localizador marca sucursales y cajeros.</span><div class="btns"><a class="b" href="https://www.baccredomatic.com/es-hn" target="_blank" rel="noopener">Página</a></div></div><ul class="datos"><li>El dólar se acepta casi en todos lados; lleven billetes chicos y limpios. Para la residencia hace falta cuenta en un banco hondureño. <a href="https://www.riotimesonline.com/honduras-visa-residency/" target="_blank" rel="noopener">fuente</a></li></ul></section></div>
+</section>
 
-  <section id="buceo" class="seccion fondo">
-    <div class="encabezado fila">
-      <div><p class="ceja">Lo que inclina la balanza</p><h2>Buceo y qué hacer</h2><p style="margin:6px 0 0"><a class="boton" href="roatan/">🗺️ Mapa de Roatán: la casa y todos los sitios de buceo</a></p></div>
-      <div class="perfiles" role="group" aria-label="Destino" data-bu-destinos></div>
-    </div>
-    <div class="buceo" data-buceo></div>
-  </section>
+<section class="sec" id="pasos">
+  <div class="enc"><div><p class="ceja">En orden</p><h2>Los pasos</h2></div></div>
+  <div class="ancho"><ol class="pasos"><li><b>Precios de las cuatro casas.</b> Los correos salen solos el lunes 14 de diciembre a las 11:00; las respuestas llenan la tabla de arriba.<div class=btns><a class="b" href="#precios">Ver la tabla</a></div></li><li><b>Casa Seaclusion: que el contrato aguante la venta.</b> Está anunciada con Sotheby&#x27;s. Antes de firmar, que el contrato diga por escrito que se respeta aunque cambie de dueño.<div class=btns><a class="b wa" href="https://wa.me/50496386380" target="_blank" rel="noopener">WhatsApp a la casa</a><a class="b" href="https://sothebysrealty.ca/en/property/global/region-honduras/roatan-real-estate/3167419/casa-seaclusion-4b-3b-home-with-oceanfront-lot" target="_blank" rel="noopener">Anuncio de venta</a></div></li><li><b>Planta de luz en las de respaldo.</b> Ninguna de las tres de Roatan Property Management dice si tiene planta o batería: preguntarlo a Tanisha.<div class=btns><a class="b wa" href="https://wa.me/50499202189" target="_blank" rel="noopener">WhatsApp a la agencia</a></div></li><li><b>Lugar en el colegio.</b> Escribir a BIIS para kínder 2027.<div class=btns><a class="b" href="#dir-colegio">Ver contacto</a></div></li><li><b>La tarjeta de los vuelos.</b> Sacar la Inbursa Aeroméxico Horizon y meterle el gasto digital del negocio.<div class=btns><a class="b" href="/archivo/#llegar">Las cuentas de los puntos</a></div></li><li><b>La residencia.</b> Hablar con un abogado de migración sobre la residencia de rentista.<div class=btns><a class="b" href="#dir-residencia">Ver trámites</a></div></li></ol>
+  <p class="ceja" style="margin-top:22px">Lo que todavía no está confirmado</p><ul class="falta"><li>La tarifa por mes de Casa Seaclusion y si la venta afecta la renta.</li><li>Si Blue Sky 3, Skippy&#x27;s y Big Dolphin tienen planta de luz.</li><li>Cada cuánto y cuánto dura un apagón real en Sandy Bay: preguntar a dos vecinos de la casa.</li><li>Los precios de los delfines del RIMS para la niña (salen solo en buscadores).</li><li>El teléfono de un pediatra privado en el lado oeste y el de un veterinario.</li></ul></div>
+</section>
 
-  <section id="destinos" class="seccion">
-    <div class="encabezado">
-      <p class="ceja">Uno por uno</p>
-      <h2>Destinos</h2>
-    </div>
-    <div class="destinos" data-destinos></div>
-  </section>
-
-  <section id="faltaba" class="seccion fondo">
-    <div class="encabezado fila">
-      <div><p class="ceja" data-fal-ceja>El primer lugar, a fondo</p><h2>Lo que no habías preguntado</h2></div>
-      <div class="perfiles" role="group" aria-label="Filtrar" data-fal-filtros></div>
-    </div>
-    <p class="fal-resumen" data-fal-resumen></p>
-    <div class="fal-lista" data-fal-lista></div>
-    <div class="fal-colegios" data-fal-colegios></div>
-  </section>
-
-  <section id="cotizacion" class="seccion">
-    <div class="encabezado">
-      <p class="ceja" data-cot-sub>Al mes</p>
-      <h2>Cotización</h2>
-    </div>
-    <div class="cotiza">
-      <div class="cotiza-controles">
-        <label>Destino <select data-cot-destino></select></label>
-        <label>¿Quién va? <select data-cot-personas><option value="solo">Solo yo</option><option value="pareja">Dos adultos</option><option value="familia">Dos adultos y una niña de 5</option></select></label>
-        <label>Renta (USD al mes) <input type="number" min="0" step="50" data-cot-renta></label>
-        <label class="mxn"><input type="checkbox" data-cot-mxn> Ver en pesos (toda la página)</label>
-        <p class="mini">Solo o en pareja la cotización usa una casa de 2 recámaras (dormir y oficina); con la niña, de 3. El súper, la luz y la ayuda en casa se ajustan a cuántos son, y el colegio solo cuenta con la niña.</p>
-      </div>
-      <div class="cotiza-tabla" data-cot-tabla></div>
-    </div>
-    <div class="cotiza-comparar">
-      <h3>Los tres escenarios</h3>
-      <div class="tabla-scroll" data-cot-escenarios></div>
-    </div>
-    <div class="cotiza-comparar">
-      <h3>Comparación entre destinos · <span data-escenario-txt></span></h3>
-      <div data-cot-comparar></div>
-    </div>
-  </section>
-
-  <section id="llegar" class="seccion fondo">
-    <div class="encabezado fila">
-      <div><p class="ceja">Vuelos y puntos</p><h2>Cómo llegar</h2></div>
-    </div>
-    <div class="llegar" data-llegar></div>
-  </section>
-
-  <section id="servicios" class="seccion">
-    <div class="encabezado fila">
-      <div><p class="ceja">Para que la casa se lleve sola</p><h2>Servicios de la casa</h2></div>
-      <div class="perfiles" role="group" aria-label="Destino" data-srv-destinos></div>
-    </div>
-    <div class="servicios">
-      <aside class="paquete" data-srv-paquete></aside>
-      <div class="srv-grupos" data-srv-grupos></div>
-    </div>
-  </section>
-
-  <section id="todas" class="seccion fondo">
-    <div class="encabezado fila">
-      <div><p class="ceja">Liga directa al anuncio</p><h2>Todas las casas</h2></div>
-      <div class="filtros">
-        <select data-f-destino aria-label="Destino"><option value="">Todos los destinos</option></select>
-        <select data-f-precio aria-label="Precio"><option value="">Cualquier precio</option><option value="1500">Hasta USD 1,500</option><option value="3000">Hasta USD 3,000</option><option value="6000">Hasta USD 6,000</option></select>
-        <label class="chk"><input type="checkbox" data-f-larga> Renta larga confirmada</label>
-        <label class="chk"><input type="checkbox" data-f-luz> Con respaldo de luz</label>
-        <label class="chk"><input type="checkbox" data-f-cabe> Me caben</label>
-      </div>
-    </div>
-    <p class="conteo" data-conteo></p>
-    <div class="rejilla" data-rejilla></div>
-  </section>
-
-  <section id="firmar" class="seccion">
-    <div class="encabezado">
-      <p class="ceja">Lista para el dueño</p>
-      <h2>Antes de firmar</h2>
-    </div>
-    <ol class="lista-firmar" data-firmar></ol>
-  </section>
+<section class="sec fondo" id="llegar">
+  <div class="enc"><div><p class="ceja">Torreón → Roatán</p><h2>Cómo llegar</h2></div><a class="b" href="/archivo/#llegar">Horarios, precios y puntos →</a></div>
+  <div class="ancho dos"><article class="tarjeta"><span class="et">La recomendada</span><h3>Por Ciudad de México y San Pedro Sula</h3><p>Aeroméxico hasta San Pedro Sula y CM Airlines a Roatán. De ida se duerme una noche en Ciudad de México; el regreso puede ser el mismo día. No se pasa por Estados Unidos.</p><ul class="lista-p"><li><span>Ida</span><b>unas 21 h, con la noche en CDMX</b></li><li><span>Regreso</span><b>unas 10 h, el mismo día</b></li><li><span>Por persona, redondo</span><b>MXN 12,268 turista · 15,575 Premier</b></li><li><span>Tramo San Pedro Sula–Roatán</span><b>USD 93 cada vuelta</b></li><li><span>La tarjeta</span><b>Inbursa Aeroméxico Horizon</b></li></ul></article></div>
+</section>
 </main>
-
-<footer class="pie">
-  <p>Investigación hecha el <span data-fecha></span> en sitios públicos: anuncios, colegios, gobiernos y prensa. No se contactó a ningún dueño: precio y disponibilidad pueden cambiar. Fotos de destinos: Wikimedia Commons, con su autor y licencia en cada una. Fotos de casas: de cada anuncio, con liga al original.</p>
-  <p>Tipo de cambio: <span data-mxn></span> pesos por dólar.</p>
-</footer>
-
-<div class="visor" data-visor hidden>
-  <button class="visor-cerrar" data-visor-cerrar aria-label="Cerrar">×</button>
-  <button class="visor-flecha izq" data-visor-ant aria-label="Anterior">‹</button>
-  <figure><img data-visor-img alt=""><figcaption data-visor-txt></figcaption></figure>
-  <button class="visor-flecha der" data-visor-sig aria-label="Siguiente">›</button>
-</div>
-
-<script src="lib/leaflet.js"></script>
-<script src="app.js?v=10"></script>
+<footer class="pie"><div class="ancho"><span>Nómada · Roatán. Revisado el 13 de diciembre de 2026.</span><nav><a href="/archivo/">Archivo: los siete destinos</a><a href="/archivo/#cotizacion">Cotización</a><a href="/archivo/#servicios">Servicios</a><a href="/archivo/#faltaba">Las 52 preguntas</a><a href="/roatan/">Mapa de buceo</a></nav></div></footer>
+<script src="/inicio.js?v=1" defer></script>
 <script src="https://login.capitaltorreon.com/login.js" data-prefs="nomada_ajustes" defer></script>
 <!-- Ricardo López Reyero · RLR · EYE -->
 </body>

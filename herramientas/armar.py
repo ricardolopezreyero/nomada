@@ -113,5 +113,15 @@ for clave, ed in dec["destinos"].items():
     })
 
 salida["total_casas"] = total_casas
+def absolutas(o):  # las fotos propias con ruta absoluta, para que sirvan desde /archivo/ y desde la raíz
+    if isinstance(o, dict): return {k: absolutas(v) for k, v in o.items()}
+    if isinstance(o, list): return [absolutas(v) for v in o]
+    if isinstance(o, str) and o.startswith("fotos/"): return "/" + o
+    return o
+salida = absolutas(salida)
 (RAIZ / "publico" / "datos.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")))
 print("destinos", len(salida["destinos"]), "casas", total_casas, "bytes", (RAIZ / "publico" / "datos.json").stat().st_size)
+
+# Roatán al frente: la portada se arma después de datos.json
+import runpy
+runpy.run_path(str(RAIZ / "herramientas" / "roatan.py"))

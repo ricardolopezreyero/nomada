@@ -4,9 +4,24 @@
 
 <!-- RLR · Ricardo López Reyero · _k="EYE" · rev 181218 -->
 
-[![Half Moon Bay, Roatán. Abre la investigación](publico/og.jpg)](https://nomada.capitaltorreon.com)
+[![Roatán, Sandy Bay. Abre la página](publico/og-roatan.jpg)](https://nomada.capitaltorreon.com)
 
 > El mar enfrente, un colegio bonito cerca y una videollamada que no se cae.
+
+## Ya se decidió: Roatán, Sandy Bay
+
+La portada es ahora solo Roatán, ligera y lista para usarse:
+
+- 🏡 **[Las 4 casas](https://nomada.capitaltorreon.com/#casas)**: la favorita, Casa Seaclusion (planta de luz, Starlink, playa enfrente, el colegio a 550 m), y tres de respaldo de USD 1,000 a 1,800 al mes. Cada una con WhatsApp, llamada y correo a un clic, lo que hay que preguntar antes de firmar y la tabla de **precios pedidos** (semana, mes y año), que se llena sola con las respuestas de las casas.
+- 🤿 **[Buceo, dos opciones](https://nomada.capitaltorreon.com/#buceo)**: Anthony's Key Resort, a 350 m (delfines para la niña, cámara hiperbárica), y Coconut Tree Divers, el mejor precio para bucear cada semana.
+- 📇 **[Contactos](https://nomada.capitaltorreon.com/#contactos)**: colegio, salud, emergencias, Consulado de México, abogados de residencia, luz, súper, ferry, renta de coche y bancos, cada uno a un clic y con sus datos clave y fuente.
+- 🗺️ **[Mapa](https://nomada.capitaltorreon.com/#mapa-sec)** con las casas, el buceo y los lugares de diario, y **[los pasos en orden](https://nomada.capitaltorreon.com/#pasos)**.
+
+Todo lo demás (los siete destinos, las 117 casas, el ranking, la cotización y las 52 preguntas) quedó en el **[archivo](https://nomada.capitaltorreon.com/archivo/)**.
+
+---
+
+## Cómo llegamos aquí
 
 Recorrimos siete lugares del Caribe y del Pacífico que tienen la misma hora que Torreón o una hora más. En cada uno revisamos lo que de verdad importa para vivir ahí y trabajar a distancia: si la luz aguanta, si el Starlink es legal, cómo está la seguridad, qué hospital queda cerca, qué colegio hay para una niña de 5 años y cuánto cuesta todo al mes. Luego buscamos casas una por una, **117 en total, cada una con liga directa al anuncio**.
 
@@ -54,14 +69,14 @@ Cada total incluye casa, luz, súper, coche, Starlink, limpieza (o empleada de p
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/#d-elsalvador"><img src="publico/fotos/elsalvador-1.jpg" alt="La roca de El Tunco"></a><br><b>1 · El Tunco · San Blas</b> · 7.3<br><sub>El más seguro y el mejor para la familia.</sub></td>
-<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/#d-roatan"><img src="publico/fotos/roatan-1.jpg" alt="El arrecife de Roatán desde el aire"></a><br><b>2 · Roatán</b> · 6.8 <i>(7.5 si manda el paraíso)</i><br><sub>El mejor buceo de la lista.</sub></td>
-<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/#d-atitlan"><img src="publico/fotos/atitlan-1.jpg" alt="Lago de Atitlán y sus volcanes"></a><br><b>3 · Lago de Atitlán</b> · 6.3<br><sub>Volcanes sobre el lago, barato y en español.</sub></td>
+<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/archivo/#d-elsalvador"><img src="publico/fotos/elsalvador-1.jpg" alt="La roca de El Tunco"></a><br><b>1 · El Tunco · San Blas</b> · 7.3<br><sub>El más seguro y el mejor para la familia.</sub></td>
+<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/archivo/#d-roatan"><img src="publico/fotos/roatan-1.jpg" alt="El arrecife de Roatán desde el aire"></a><br><b>2 · Roatán</b> · 6.8 <i>(7.5 si manda el paraíso)</i><br><sub>El mejor buceo de la lista.</sub></td>
+<td width="33%" valign="top"><a href="https://nomada.capitaltorreon.com/archivo/#d-atitlan"><img src="publico/fotos/atitlan-1.jpg" alt="Lago de Atitlán y sus volcanes"></a><br><b>3 · Lago de Atitlán</b> · 6.3<br><sub>Volcanes sobre el lago, barato y en español.</sub></td>
 </tr>
 <tr>
-<td valign="top"><a href="https://nomada.capitaltorreon.com/#d-minca"><img src="publico/fotos/minca-1.jpg" alt="Santa Marta desde Minca"></a><br><b>4 · Minca · Santa Marta</b> · 6.3<br><sub>El mejor colegio de la lista (IB) a media hora.</sub></td>
-<td valign="top"><a href="https://nomada.capitaltorreon.com/#d-bocas"><img src="publico/fotos/bocas-1.jpg" alt="Cayo Zapatilla, Bocas del Toro"></a><br><b>5 · Bocas del Toro</b> · 5.9<br><sub>Casas sobre el agua y arrecife en la puerta.</sub></td>
-<td valign="top"><a href="https://nomada.capitaltorreon.com/#d-palomino"><img src="publico/fotos/palomino-2.jpg" alt="El río Palomino llegando al Caribe"></a><br><b>6 · Palomino</b> · 4.6<br><sub>Precioso para una temporada, no para años.</sub></td>
+<td valign="top"><a href="https://nomada.capitaltorreon.com/archivo/#d-minca"><img src="publico/fotos/minca-1.jpg" alt="Santa Marta desde Minca"></a><br><b>4 · Minca · Santa Marta</b> · 6.3<br><sub>El mejor colegio de la lista (IB) a media hora.</sub></td>
+<td valign="top"><a href="https://nomada.capitaltorreon.com/archivo/#d-bocas"><img src="publico/fotos/bocas-1.jpg" alt="Cayo Zapatilla, Bocas del Toro"></a><br><b>5 · Bocas del Toro</b> · 5.9<br><sub>Casas sobre el agua y arrecife en la puerta.</sub></td>
+<td valign="top"><a href="https://nomada.capitaltorreon.com/archivo/#d-palomino"><img src="publico/fotos/palomino-2.jpg" alt="El río Palomino llegando al Caribe"></a><br><b>6 · Palomino</b> · 4.6<br><sub>Precioso para una temporada, no para años.</sub></td>
 </tr>
 </table>
 
@@ -72,17 +87,17 @@ San Juan del Sur y Popoyo (Nicaragua) quedaron fuera porque la aduana decomisa e
 ## Qué vas a encontrar adentro
 
 - 🏡 **[Las dos casas](https://nomada.capitaltorreon.com/#casas)**: galería de fotos, a favor y en contra, plan B y lo que cuesta vivir ahí todo incluido.
-- 🏆 **[Ranking ajustable](https://nomada.capitaltorreon.com/#ranking)**: siete criterios con su porqué. Mueve los pesos o elige *Equilibrado*, *Manda el paraíso* o *Familia primero*.
-- 🗺️ **[Mapa con satélite](https://nomada.capitaltorreon.com/#mapa)**: cada destino, cada casa, cada sitio de buceo, las escuelas de buceo y qué hacer, con botones para prender y apagar cada capa.
-- 🤿 **[Buceo y qué hacer](https://nomada.capitaltorreon.com/#buceo)**: lo que inclina la balanza. En Roatán, 30 sitios y 12 escuelas: West End Wall es el mejor sitio para quien vive en el oeste, Mary's Place el más famoso, Anthony's Key Resort la escuela de más prestigio (más de 50 años, cámara hiperbárica, delfines para la niña) y Coconut Tree Divers la mejor para vivir ahí (PADI 5 Star IDC, 10 inmersiones por USD 400). En El Salvador, el pecio S.S. Douglas en Los Cóbanos, WaterQuest (PADI 5 Star IDC), La Libertad Diving a 15 min de San Blas y las ballenas jorobadas de diciembre a marzo. Cada uno con su distancia a la casa elegida.
+- 🏆 **[Ranking ajustable](https://nomada.capitaltorreon.com/archivo/#ranking)**: siete criterios con su porqué. Mueve los pesos o elige *Equilibrado*, *Manda el paraíso* o *Familia primero*.
+- 🗺️ **[Mapa con satélite](https://nomada.capitaltorreon.com/archivo/#mapa)**: cada destino, cada casa, cada sitio de buceo, las escuelas de buceo y qué hacer, con botones para prender y apagar cada capa.
+- 🤿 **[Buceo y qué hacer](https://nomada.capitaltorreon.com/archivo/#buceo)**: lo que inclina la balanza. En Roatán, 30 sitios y 12 escuelas: West End Wall es el mejor sitio para quien vive en el oeste, Mary's Place el más famoso, Anthony's Key Resort la escuela de más prestigio (más de 50 años, cámara hiperbárica, delfines para la niña) y Coconut Tree Divers la mejor para vivir ahí (PADI 5 Star IDC, 10 inmersiones por USD 400). En El Salvador, el pecio S.S. Douglas en Los Cóbanos, WaterQuest (PADI 5 Star IDC), La Libertad Diving a 15 min de San Blas y las ballenas jorobadas de diciembre a marzo. Cada uno con su distancia a la casa elegida.
 - 🗺️ **[Mapa de Roatán](https://nomada.capitaltorreon.com/roatan/)**: satélite a pantalla completa con la casa propuesta en Sandy Bay, sus fotos y los 30 sitios de buceo, las escuelas y qué hacer, cada uno con su distancia a la casa: Bear's Den a 900 m, el pecio El Águila a 1 km, Spooky Channel a 1.2 km.
-- 🌴 **[Destino por destino](https://nomada.capitaltorreon.com/#destinos)**: luz, seguridad, salud, residencia, colegios, buceo y agencias de renta.
-- ✈️ **[Cómo llegar](https://nomada.capitaltorreon.com/#llegar)**: Torreón → Dallas → Roatán con American, con horarios reales, la noche en Dallas, precios para 1, 2 o 3 personas (USD 1,298 redondo por persona en turista en enero) y qué tarjeta sacar para pagarlo con millas: INVEX AAdvantage para ir vía Dallas, o Banorte United Universe, que da el triple de millas, para ir por Houston saliendo de Monterrey. Y la ruta por Ciudad de México y San Pedro Sula con Aeroméxico, que tarda menos y no pide visa de EE. UU. Al final, las tres tarjetas a competir para meterle todo el gasto: gana la Inbursa Aeroméxico Horizon.
-- 🔍 **[Lo que no habías preguntado](https://nomada.capitaltorreon.com/#faltaba)**: 52 preguntas sobre El Tunco · San Blas con respuesta y fuente: cortes de luz, tsunami, el mar y la niña, residencia, impuestos en México, el peso contra el dólar, hospitales, dengue, colegio, el perro en avión y más.
-- 🧮 **[Cotización](https://nomada.capitaltorreon.com/#cotizacion)**: el mes, la llegada, el primer año y del segundo año en adelante, en dólares o en pesos.
-- 🧑‍🍳 **[Servicios de la casa](https://nomada.capitaltorreon.com/#servicios)**: chef, limpieza, chofer, súper y alberca en Roatán y El Tunco · San Blas: 44 opciones con su precio y liga. Lo que marques se suma a la cotización.
-- 🔎 **[Todas las casas](https://nomada.capitaltorreon.com/#todas)**: filtra por precio, renta larga, respaldo de luz o «me caben».
-- ✍️ **[Antes de firmar](https://nomada.capitaltorreon.com/#firmar)**: lo que hay que preguntar y comprobar antes de mandar un depósito.
+- 🌴 **[Destino por destino](https://nomada.capitaltorreon.com/archivo/#destinos)**: luz, seguridad, salud, residencia, colegios, buceo y agencias de renta.
+- ✈️ **[Cómo llegar](https://nomada.capitaltorreon.com/archivo/#llegar)**: Torreón → Dallas → Roatán con American, con horarios reales, la noche en Dallas, precios para 1, 2 o 3 personas (USD 1,298 redondo por persona en turista en enero) y qué tarjeta sacar para pagarlo con millas: INVEX AAdvantage para ir vía Dallas, o Banorte United Universe, que da el triple de millas, para ir por Houston saliendo de Monterrey. Y la ruta por Ciudad de México y San Pedro Sula con Aeroméxico, que tarda menos y no pide visa de EE. UU. Al final, las tres tarjetas a competir para meterle todo el gasto: gana la Inbursa Aeroméxico Horizon.
+- 🔍 **[Lo que no habías preguntado](https://nomada.capitaltorreon.com/archivo/#faltaba)**: 52 preguntas sobre El Tunco · San Blas con respuesta y fuente: cortes de luz, tsunami, el mar y la niña, residencia, impuestos en México, el peso contra el dólar, hospitales, dengue, colegio, el perro en avión y más.
+- 🧮 **[Cotización](https://nomada.capitaltorreon.com/archivo/#cotizacion)**: el mes, la llegada, el primer año y del segundo año en adelante, en dólares o en pesos.
+- 🧑‍🍳 **[Servicios de la casa](https://nomada.capitaltorreon.com/archivo/#servicios)**: chef, limpieza, chofer, súper y alberca en Roatán y El Tunco · San Blas: 44 opciones con su precio y liga. Lo que marques se suma a la cotización.
+- 🔎 **[Todas las casas](https://nomada.capitaltorreon.com/archivo/#todas)**: filtra por precio, renta larga, respaldo de luz o «me caben».
+- ✍️ **[Antes de firmar](https://nomada.capitaltorreon.com/archivo/#firmar)**: lo que hay que preguntar y comprobar antes de mandar un depósito.
 
 Lo que acomodes en la página se guarda solo. Si inicias sesión, también te lo encuentras en otro dispositivo.
 

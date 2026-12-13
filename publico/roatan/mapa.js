@@ -49,11 +49,12 @@
       L.marker([casa.lat + r / 111.2, casa.lng], { opacity: 0, interactive: false, keyboard: false, icon: L.divIcon({ className: "", iconSize: [0, 0] }) })
         .bindTooltip(`${r} km`, { permanent: true, direction: "center", className: "ro-anillo" }).addTo(mapa);
     }
-    // otras casas de Roatán, chiquitas
+    // las tres casas de respaldo (las demás quedan en el archivo)
+    const elegidas = await fetch("elegidas.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => []);
     for (const o of d.casas) {
-      if (o.url === casa.url || o.lat == null) continue;
+      if (o.url === casa.url || o.lat == null || !elegidas.includes(o.url)) continue;
       L.marker([o.lat, o.lng], { icon: L.divIcon({ className: "", html: '<div class="pin-otra"></div>', iconSize: [14, 14] }), title: o.n })
-        .bindPopup(`<div class="pop">${o.fotos?.[0] ? `<img src="${esc(o.fotos[0])}" alt="" loading="lazy">` : ""}<small>Otra casa${o.aprox ? " · ubicación aproximada" : ""}</small><br><b>${esc(o.n)}</b><br><span class="p">${o.mes ? `USD ${Number(o.mes).toLocaleString("es-MX")} al mes` : "precio por pedir"}</span><br><small>${esc(o.zona)} · a ${kmTxt(km([casa.lat, casa.lng], [o.lat, o.lng]))} de la casa</small><br><a href="${esc(o.url)}" target="_blank" rel="noopener">Ver anuncio</a></div>`, { maxWidth: 270 })
+        .bindPopup(`<div class="pop">${o.fotos?.[0] ? `<img src="${esc(o.fotos[0])}" alt="" loading="lazy">` : ""}<small>Casa de respaldo${o.aprox ? " · ubicación aproximada" : ""}</small><br><b>${esc(o.n)}</b><br><span class="p">${o.mes ? `USD ${Number(o.mes).toLocaleString("es-MX")} al mes` : "precio por pedir"}</span><br><small>${esc(o.zona)} · a ${kmTxt(km([casa.lat, casa.lng], [o.lat, o.lng]))} de la casa</small><br><a href="${esc(o.url)}" target="_blank" rel="noopener">Ver anuncio</a></div>`, { maxWidth: 270 })
         .addTo(mapa);
     }
     // sitios

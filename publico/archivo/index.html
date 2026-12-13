@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<!-- RLR · Nómada · nomada.capitaltorreon.com — Ricardo López Reyero -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Archivo · los siete destinos · Nómada</title>
+<meta name="description" content="Siete destinos y 84 casas revisadas para vivir y trabajar por videollamada: mapa, fotos, ranking y cotización.">
+<meta name="author" content="Ricardo López Reyero">
+<meta name="rev" content="181218">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nomada.capitaltorreon.com/archivo/">
+<meta property="og:title" content="Nómada · dónde vivir y trabajar 2 a 3 años">
+<meta property="og:description" content="Roatán para el paraíso, El Salvador para quedarse. Siete destinos, 84 casas, mapa y cotización.">
+<meta property="og:image" content="https://nomada.capitaltorreon.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06303a">
+<link rel="icon" href="/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/lib/leaflet.css">
+<link rel="stylesheet" href="/estilo.css?v=11">
+</head>
+<body>
+<!-- RLR -->
+<header class="barra">
+  <a class="marca" href="#arriba" aria-label="Nómada, inicio">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5 14.2 12 12 20.5 9.8 12z" fill="currentColor"/></svg>
+    <span>Nómada</span>
+  </a>
+  <nav class="menu" aria-label="Secciones">
+    <a href="#casas">Casas</a>
+    <a href="#ranking">Ranking</a>
+    <a href="#mapa">Mapa</a>
+    <a href="#buceo">Buceo</a>
+    <a href="#llegar">Vuelos</a>
+    <a href="#destinos">Destinos</a>
+    <a href="#faltaba">Lo que faltaba</a>
+    <a href="#cotizacion">Cotización</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#todas">Lista</a>
+  </nav>
+  <div class="herramientas">
+    <div class="escenario" role="group" aria-label="¿Quién va?">
+      <button data-escenario="solo">Solo</button><button data-escenario="pareja">Pareja</button><button data-escenario="familia">Familia</button>
+    </div>
+    <button class="tam" data-tam="-1" aria-label="Letra más chica">A−</button>
+    <button class="tam" data-tam="1" aria-label="Letra más grande">A+</button>
+    <div class="cuenta" data-login-ct></div>
+  </div>
+</header>
+<div class="aviso-archivo"><b>Archivo.</b> Aquí quedan los siete destinos, las 117 casas, el ranking y la cotización. Lo vigente es Roatán: <a href="/">ir a Roatán →</a></div>
+
+<main id="arriba">
+  <section class="portada">
+    <img class="portada-foto" src="/fotos/roatan-4.jpg" alt="Casa frente al agua turquesa en Half Moon Bay, West End, Roatán">
+    <div class="portada-velo"></div>
+    <div class="portada-texto">
+      <p class="sobre">Investigación al <span data-fecha></span> · <span data-total-casas></span> casas en 7 destinos</p>
+      <h1 data-titulo>Roatán para el paraíso.<br><em>El Salvador para quedarse.</em></h1>
+      <p class="baja" data-baja>Dónde vivir 2 a 3 años trabajando por videollamada, con Starlink, colegio cerca y una vista que valga la pena.</p>
+      <div class="escenario grande" role="group" aria-label="¿Quién va?"><button data-escenario="solo">Solo yo</button><button data-escenario="pareja">Dos adultos</button><button data-escenario="familia">Dos adultos y una niña</button></div>
+      <div class="portada-botones">
+        <a class="boton claro" href="#casas">Ver las dos casas</a>
+        <a class="boton vidrio" href="#mapa">Abrir el mapa</a>
+      </div>
+    </div>
+    <p class="credito" data-credito-portada></p>
+  </section>
+
+  <section id="casas" class="seccion">
+    <div class="encabezado">
+      <p class="ceja">La respuesta</p>
+      <h2>Las dos casas</h2>
+    </div>
+    <div class="elegidas" data-elegidas></div>
+  </section>
+
+  <section id="ranking" class="seccion fondo">
+    <div class="encabezado">
+      <p class="ceja">De 0 a 10</p>
+      <h2>Ranking</h2>
+    </div>
+    <div class="perfiles" role="group" aria-label="Qué pesa más" data-perfiles></div>
+    <p class="ranking-nota" data-ranking-nota></p>
+    <ol class="ranking" data-ranking></ol>
+    <details class="pesos">
+      <summary>Ajustar lo que me importa</summary>
+      <div class="pesos-lista" data-pesos></div>
+    </details>
+  </section>
+
+  <section id="mapa" class="seccion">
+    <div class="encabezado fila">
+      <div><p class="ceja">Centroamérica y el Caribe</p><h2>Mapa</h2></div>
+      <div class="mapa-controles">
+        <button class="chip activo" data-capa="mapa">Mapa</button>
+        <button class="chip" data-capa="satelite">Satélite</button>
+        <button class="chip" data-ver-todo>Ver todo</button>
+      </div>
+    </div>
+    <div class="mapa-capas" role="group" aria-label="Qué mostrar en el mapa">
+      <button class="chip-capa activo" data-mostrar="casas"><i class="pin-casa"></i>Casas</button>
+      <button class="chip-capa activo" data-mostrar="buceo"><i class="ico-mapa buceo">🤿</i>Buceo y snorkel</button>
+      <button class="chip-capa activo" data-mostrar="escuelas"><i class="ico-mapa escuela">🎓</i>Escuelas de buceo</button>
+      <button class="chip-capa activo" data-mostrar="actividades"><i class="ico-mapa actividad">✦</i>Qué hacer</button>
+    </div>
+    <div class="mapa-caja"><div id="mapa-leaflet" aria-label="Mapa de destinos, casas y buceo"></div></div>
+    <p class="nota-mapa">Los números son el lugar en el ranking. Toca un destino para acercarte a sus casas y a sus sitios de buceo; la casa amarilla es la elegida. Lo que no publica su ubicación exacta va en el centro de su zona.</p>
+  </section>
+
+  <section id="buceo" class="seccion fondo">
+    <div class="encabezado fila">
+      <div><p class="ceja">Lo que inclina la balanza</p><h2>Buceo y qué hacer</h2><p style="margin:6px 0 0"><a class="boton" href="/roatan/">🗺️ Mapa de Roatán: la casa y todos los sitios de buceo</a></p></div>
+      <div class="perfiles" role="group" aria-label="Destino" data-bu-destinos></div>
+    </div>
+    <div class="buceo" data-buceo></div>
+  </section>
+
+  <section id="destinos" class="seccion">
+    <div class="encabezado">
+      <p class="ceja">Uno por uno</p>
+      <h2>Destinos</h2>
+    </div>
+    <div class="destinos" data-destinos></div>
+  </section>
+
+  <section id="faltaba" class="seccion fondo">
+    <div class="encabezado fila">
+      <div><p class="ceja" data-fal-ceja>El primer lugar, a fondo</p><h2>Lo que no habías preguntado</h2></div>
+      <div class="perfiles" role="group" aria-label="Filtrar" data-fal-filtros></div>
+    </div>
+    <p class="fal-resumen" data-fal-resumen></p>
+    <div class="fal-lista" data-fal-lista></div>
+    <div class="fal-colegios" data-fal-colegios></div>
+  </section>
+
+  <section id="cotizacion" class="seccion">
+    <div class="encabezado">
+      <p class="ceja" data-cot-sub>Al mes</p>
+      <h2>Cotización</h2>
+    </div>
+    <div class="cotiza">
+      <div class="cotiza-controles">
+        <label>Destino <select data-cot-destino></select></label>
+        <label>¿Quién va? <select data-cot-personas><option value="solo">Solo yo</option><option value="pareja">Dos adultos</option><option value="familia">Dos adultos y una niña de 5</option></select></label>
+        <label>Renta (USD al mes) <input type="number" min="0" step="50" data-cot-renta></label>
+        <label class="mxn"><input type="checkbox" data-cot-mxn> Ver en pesos (toda la página)</label>
+        <p class="mini">Solo o en pareja la cotización usa una casa de 2 recámaras (dormir y oficina); con la niña, de 3. El súper, la luz y la ayuda en casa se ajustan a cuántos son, y el colegio solo cuenta con la niña.</p>
+      </div>
+      <div class="cotiza-tabla" data-cot-tabla></div>
+    </div>
+    <div class="cotiza-comparar">
+      <h3>Los tres escenarios</h3>
+      <div class="tabla-scroll" data-cot-escenarios></div>
+    </div>
+    <div class="cotiza-comparar">
+      <h3>Comparación entre destinos · <span data-escenario-txt></span></h3>
+      <div data-cot-comparar></div>
+    </div>
+  </section>
+
+  <section id="llegar" class="seccion fondo">
+    <div class="encabezado fila">
+      <div><p class="ceja">Vuelos y puntos</p><h2>Cómo llegar</h2></div>
+    </div>
+    <div class="llegar" data-llegar></div>
+  </section>
+
+  <section id="servicios" class="seccion">
+    <div class="encabezado fila">
+      <div><p class="ceja">Para que la casa se lleve sola</p><h2>Servicios de la casa</h2></div>
+      <div class="perfiles" role="group" aria-label="Destino" data-srv-destinos></div>
+    </div>
+    <div class="servicios">
+      <aside class="paquete" data-srv-paquete></aside>
+      <div class="srv-grupos" data-srv-grupos></div>
+    </div>
+  </section>
+
+  <section id="todas" class="seccion fondo">
+    <div class="encabezado fila">
+      <div><p class="ceja">Liga directa al anuncio</p><h2>Todas las casas</h2></div>
+      <div class="filtros">
+        <select data-f-destino aria-label="Destino"><option value="">Todos los destinos</option></select>
+        <select data-f-precio aria-label="Precio"><option value="">Cualquier precio</option><option value="1500">Hasta USD 1,500</option><option value="3000">Hasta USD 3,000</option><option value="6000">Hasta USD 6,000</option></select>
+        <label class="chk"><input type="checkbox" data-f-larga> Renta larga confirmada</label>
+        <label class="chk"><input type="checkbox" data-f-luz> Con respaldo de luz</label>
+        <label class="chk"><input type="checkbox" data-f-cabe> Me caben</label>
+      </div>
+    </div>
+    <p class="conteo" data-conteo></p>
+    <div class="rejilla" data-rejilla></div>
+  </section>
+
+  <section id="firmar" class="seccion">
+    <div class="encabezado">
+      <p class="ceja">Lista para el dueño</p>
+      <h2>Antes de firmar</h2>
+    </div>
+    <ol class="lista-firmar" data-firmar></ol>
+  </section>
+</main>
+
+<footer class="pie">
+  <p>Investigación hecha el <span data-fecha></span> en sitios públicos: anuncios, colegios, gobiernos y prensa. No se contactó a ningún dueño: precio y disponibilidad pueden cambiar. Fotos de destinos: Wikimedia Commons, con su autor y licencia en cada una. Fotos de casas: de cada anuncio, con liga al original.</p>
+  <p>Tipo de cambio: <span data-mxn></span> pesos por dólar.</p>
+</footer>
+
+<div class="visor" data-visor hidden>
+  <button class="visor-cerrar" data-visor-cerrar aria-label="Cerrar">×</button>
+  <button class="visor-flecha izq" data-visor-ant aria-label="Anterior">‹</button>
+  <figure><img data-visor-img alt=""><figcaption data-visor-txt></figcaption></figure>
+  <button class="visor-flecha der" data-visor-sig aria-label="Siguiente">›</button>
+</div>
+
+<script src="/lib/leaflet.js"></script>
+<script src="/app.js?v=11"></script>
+<script src="https://login.capitaltorreon.com/login.js" data-prefs="nomada_ajustes" defer></script>
+<!-- Ricardo López Reyero · RLR · EYE -->
+</body>
+</html>
