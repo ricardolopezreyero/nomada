@@ -48,6 +48,9 @@ for clave, ed in dec["destinos"].items():
     # segunda vuelta (más casas y servicios de la casa), si existe
     ex_p = INV / "segunda_vuelta" / f"{clave}.json"
     ex = json.loads(ex_p.read_text()) if ex_p.exists() else {}
+    # lo que no había preguntado (dinero, papeles, riesgos, salud, colegio...), si existe
+    pq_p = INV / "preguntas" / f"{clave}.json"
+    pq = json.loads(pq_p.read_text()) if pq_p.exists() else {}
     vistas = {c.get("url") for c in d.get("casas", [])}
     nuevas = [dict(c, _nueva=True) for c in ex.get("casas", []) if c.get("url") and c.get("url") not in vistas]
     d["casas"] = d.get("casas", []) + nuevas
@@ -98,6 +101,7 @@ for clave, ed in dec["destinos"].items():
                        "contacto": limpio(s.get("contacto_publico"), 140), "verif": bool(s.get("verificado")), "fuente": s.get("fuente"), "nota": limpio(s.get("nota"), 220)}
                       for s in ex.get("servicios", [])],
         "sueldos": [{"c": limpio(x.get("concepto"), 140), "usd": x.get("usd"), "unidad": x.get("unidad"), "fuente": x.get("fuente"), "nota": limpio(x.get("nota"), 200)} for x in ex.get("sueldos", [])],
+        "preguntas": pq.get("preguntas", []), "colegios_fondo": pq.get("colegios", []), "pendiente_preguntas": [limpio(x, 260) for x in (pq.get("lo_que_no_pude_comprobar") or [])][:10],
         "pendiente_servicios": [limpio(x, 260) for x in (ex.get("lo_que_no_pude_comprobar") or [])][:8],
     })
 

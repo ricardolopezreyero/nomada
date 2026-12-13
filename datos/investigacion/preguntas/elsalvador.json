@@ -1,0 +1,1475 @@
+{
+ "fecha": "2026-12-12",
+ "preguntas": [
+  {
+   "id": "mx-sigo-residente-fiscal",
+   "tema": "impuestos",
+   "pregunta": "Si me voy 2–3 años a El Salvador, ¿sigo siendo residente fiscal en México?",
+   "respuesta": "Casi seguro que sí. El art. 9 del CFF dice que si tienes casa en México y en otro país, eres residente mexicano cuando tu centro de intereses vitales está aquí, y eso se cumple, entre otros casos, si más del 50 % de tus ingresos del año salen de México o si aquí está el centro principal de tus actividades profesionales. Además, a los mexicanos se les presume residentes salvo prueba en contrario. Con tu empresa y tus ingresos en México, el SAT te seguirá viendo como residente.",
+   "dato_clave": "Más del 50 % de tus ingresos con fuente en México = centro de intereses vitales en México (art. 9 CFF).",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Sigues declarando en México como hoy; no hay costo nuevo."
+   },
+   "que_hacer": "Seguir como residente mexicano: no presentar aviso de cambio de residencia, conservar domicilio fiscal en México y que tu contador siga con tus declaraciones.",
+   "fuentes": [
+    {
+     "n": "Art. 9 CFF (texto en mley.mx; el sitio advierte que no está cotejado con el DOF)",
+     "url": "https://mley.mx/CFF/articulo/9/"
+    },
+    {
+     "n": "IDC Online · centro de intereses vitales (jul-2025)",
+     "url": "https://idconline.mx/fiscal-contable/2025/07/15/que-se-considera-centro-de-intereses-vitales-para-el-sat"
+    }
+   ],
+   "verificado": true,
+   "destacada": 5
+  },
+  {
+   "id": "mx-aviso-cambio-residencia",
+   "tema": "impuestos",
+   "pregunta": "¿Y si le aviso al SAT que me cambio de residencia? ¿Y si no aviso?",
+   "respuesta": "El aviso se presenta como «suspensión de actividades por cambio de residencia», con e.firma, hasta dos meses antes según la ficha del SAT (el texto del art. 9 CFF habla de a más tardar 15 días antes). Si no lo presentas, no pierdes la residencia mexicana. Si lo presentas pero tus ingresos siguen saliendo de tu empresa mexicana, el SAT puede seguirte considerando residente; y aunque te aceptara como no residente, México sigue cobrando el ISR del sueldo y de los dividendos que te pague una empresa mexicana. Si el nuevo país es un régimen fiscal preferente, sigues siendo residente ese año y los 5 siguientes, salvo que haya un acuerdo amplio de intercambio de información y asistencia en cobro. El Salvador y México están en la Convención Multilateral de Asistencia Administrativa de la OCDE, que podría servir para esa excepción; lo tiene que dictaminar un fiscalista.",
+   "dato_clave": "Si no avisas, sigues siendo residente mexicano. Avisar no te quita el ISR mexicano sobre sueldo y dividendos de tu empresa.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "El aviso no tiene costo; el costo real es una asesoría fiscal (no cotizada)."
+   },
+   "que_hacer": "No avisar sin una opinión escrita de un fiscalista sobre el art. 9 CFF, la regla de régimen fiscal preferente y cómo se gravarían tu sueldo y tus dividendos como no residente.",
+   "fuentes": [
+    {
+     "n": "SAT · ficha 73/CFF aviso de suspensión por cambio de residencia",
+     "url": "https://www.sat.gob.mx/gobmx/Paginas/ficha_73_cff.html"
+    },
+    {
+     "n": "Art. 9 CFF (mley.mx)",
+     "url": "https://mley.mx/CFF/articulo/9/"
+    },
+    {
+     "n": "Forvis Mazars · requisitos fiscales para cambio de residencia",
+     "url": "https://www.forvismazars.com/mx/es/insights/forvis-mazars-en-mexico-lideres-de-opinion/tax-alert/requisitos-fiscales-para-cambios-de-residencia"
+    },
+    {
+     "n": "International Tax Review · El Salvador firma la Convención de Asistencia Mutua (2015)",
+     "url": "https://www.internationaltaxreview.com/article/b1f9jm3d992vqp/and-el-salvador-becomes-86th-to-join-tax-assistance-convention"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "tratado-mx-sv",
+   "tema": "impuestos",
+   "pregunta": "¿Hay tratado para evitar la doble tributación entre México y El Salvador?",
+   "respuesta": "No. México tiene unos 60 tratados (Costa Rica, Panamá, Ecuador, Colombia, etc.) y El Salvador no está en la lista. No pude abrir la lista del propio SAT; lo comprobé en el resumen fiscal de PwC. En la práctica pesa poco, porque El Salvador no cobra ISR sobre ingresos del exterior (ver siguiente punto).",
+   "dato_clave": "Sin tratado MX–SV. El Salvador no aparece entre los ~60 países con tratado.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Que tu contador confirme en la lista del SAT que sigue sin haber tratado, y no generes ingresos con fuente en El Salvador.",
+   "fuentes": [
+    {
+     "n": "PwC Tax Summaries · México, tratados",
+     "url": "https://taxsummaries.pwc.com/Mexico/Individual/Foreign-tax-relief-and-tax-treaties"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "sv-isr-ingresos-exterior",
+   "tema": "impuestos",
+   "pregunta": "¿El Salvador me va a cobrar ISR por lo que gano en México?",
+   "respuesta": "En principio no. La reforma de marzo de 2024 a la Ley de ISR (art. 3, numeral 4) excluye de la renta todos los valores que se reciban en cualquier concepto con fuente en el exterior, incluida remuneración o emolumento. Lo que no queda claro: EY la describe como una exclusión de rentas pasivas (dividendos, ganancias, rendimientos), y la ley salvadoreña grava el sueldo por trabajo hecho en El Salvador sin importar dónde se pague. El trabajo remoto hecho físicamente allá queda en zona gris. Los dividendos de tu empresa mexicana sí son claramente del exterior.",
+   "dato_clave": "Reforma de 2024: los ingresos con fuente en el exterior no son renta gravable en El Salvador.",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Antes de mudarte, pedir a un despacho salvadoreño una opinión breve sobre si tu sueldo por trabajo remoto cuenta como fuente extranjera, y cobrar de preferencia como dividendos o pagos desde México.",
+   "fuentes": [
+    {
+     "n": "EY · El Salvador aprueba reforma a Ley de ISR (2024)",
+     "url": "https://www.ey.com/es_ce/technical/tax/tax-alerts/el-salvador-asamblea-legislativa-aprueba-reforma-a-ley-de-impu"
+    },
+    {
+     "n": "Diario El Mundo · quitan ISR a capitales del exterior",
+     "url": "https://diario.elmundo.sv/politica/aprobado-quitan-impuesto-sobre-la-renta-a-capitales-desde-el-exterior"
+    },
+    {
+     "n": "PwC · El Salvador, determinación de ingresos",
+     "url": "https://taxsummaries.pwc.com/el-salvador/individual/income-determination"
+    }
+   ],
+   "verificado": true,
+   "destacada": 6
+  },
+  {
+   "id": "sv-residente-fiscal-200-dias",
+   "tema": "impuestos",
+   "pregunta": "¿Cuándo me vuelvo residente fiscal en El Salvador?",
+   "respuesta": "Cuando vives allá más de 200 días seguidos en un año calendario, o cuando allá está tu fuente principal de ingresos (art. 53 del Código Tributario). Viviendo ahí 2–3 años vas a ser residente fiscal también en El Salvador, aunque por la reforma de 2024 eso casi no te cuesta impuestos si todo tu ingreso viene de fuera.",
+   "dato_clave": "Más de 200 días consecutivos en un año calendario = residente fiscal en El Salvador.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Sacar NIT salvadoreño cuando tengas carné de residente (también lo piden para la licencia) y guardar pruebas de que tu ingreso viene de México.",
+   "fuentes": [
+    {
+     "n": "PwC Tax Summaries · El Salvador, residencia",
+     "url": "https://taxsummaries.pwc.com/el-salvador/individual/residence"
+    },
+    {
+     "n": "Consortium Legal · domicilio tributario de extranjeros",
+     "url": "https://consortiumlegal.com/2022/08/02/cuando-un-extranjero-adquiere-domicilio-tributario-en-el-salvador/"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "turista-90-mas-90",
+   "tema": "residencia",
+   "pregunta": "¿Cuánto tiempo puedo quedarme como turista?",
+   "respuesta": "Los mexicanos entran sin visa por 90 días, y ese plazo cuenta para toda la región CA-4 (Guatemala, El Salvador, Honduras y Nicaragua). Hay una sola prórroga de hasta 90 días más (formulario F-44), que hay que pedir 5 días hábiles antes de que venza. No da permiso de trabajar y te retienen el pasaporte hasta 5 días hábiles. Como turista llegas a unos 6 meses, no a 2–3 años.",
+   "dato_clave": "90 días CA-4 más una sola prórroga de 90 días, de unos USD 25 según el instructivo F-44.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": 25,
+    "al_mes": null,
+    "nota": "USD 25 por persona por la prórroga, según el instructivo F-44 de la DGME (versión de 2020; no pude abrir el PDF)."
+   },
+   "que_hacer": "Entrar como turista y, en los primeros 90 días, meter la solicitud de residencia temporal (el formulario F8 dice «ingresé al país en calidad de turista»).",
+   "fuentes": [
+    {
+     "n": "DGME · F-44 prórroga de permanencia de no residente (PDF, no abrió)",
+     "url": "https://www.transparencia.gob.sv/system/service_attachments/attachments/000/001/151/original/01_F.44__PRORROGA_DE_PERMANENCIA_DE_NO_RESIDENTE_DE_1_HASTA_90_DIAS_v4.pdf?1595627633"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "residencia-rentista-f8",
+   "tema": "residencia",
+   "pregunta": "¿Qué residencia saco para quedarme 2–3 años con mi familia?",
+   "respuesta": "La vía oficial que encaja es la Residencia Temporal como Rentista (formulario F8 de la DGME): rentas mensuales, permanentes y estables desde el exterior de al menos 4 salarios mínimos de comercio y servicios. El salario mínimo es USD 408.80 desde junio de 2025, así que son unos USD 1,635 al mes; la cifra de USD 1,460 que circula es la vieja (4 × 365). Pareja e hija entran como acompañantes con acta de matrimonio, declaración de unión libre o actas de nacimiento apostilladas. El titular necesita constancia de quien le paga la renta, antecedentes penales apostillados y una declaración jurada ante notario salvadoreño. Respuesta en hasta 45 días hábiles. Desde la reforma de marzo de 2026 basta con estar 90 días al año en el país.",
+   "dato_clave": "Rentista: renta del exterior de 4 salarios mínimos (unos USD 1,635 al mes) y prohibido el trabajo remunerado en El Salvador.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": 420,
+    "al_mes": null,
+    "nota": "USD 140 por persona no centroamericana, por hasta 1 año (3 personas = 420). Sin contar apostillas, traducciones, notario ni carné, que no encontré."
+   },
+   "que_hacer": "Desde Torreón, apostillar actas de nacimiento y matrimonio y sacar antecedentes penales. Preparar una constancia de tu empresa de la renta mensual que te paga (sueldo o dividendos de al menos USD 1,635) y contratar un abogado salvadoreño para la declaración jurada.",
+   "fuentes": [
+    {
+     "n": "DGME · Residencias temporales (lista de formularios)",
+     "url": "https://www.migracion.gob.sv/servicios/residencias-temporales/"
+    },
+    {
+     "n": "DGME · Instructivo F-08 Residencia temporal rentista (PDF)",
+     "url": "https://drive.google.com/file/d/1KlJdk-2Dce6qY7iW7B8z4mMx7KuL66Fu/view?usp=sharing"
+    },
+    {
+     "n": "El Mundo · salario mínimo sube a USD 408.80 (jun-2025)",
+     "url": "https://diario.elmundo.sv/ampArticle/aprueban-aumento-al-salario-minimo-del-12-a-partir-del-1-de-junio?amp=1"
+    },
+    {
+     "n": "El Diario de Hoy · residentes temporales: mínimo 90 días al año (2026)",
+     "url": "https://www.eldiariodehoy.com/noticias/nacionales/comision-avala-reforma-migratoria-para-extranjeros-residentes-en-el-pais/66108/2026/"
+    },
+    {
+     "n": "Infobae · residencias en El Salvador (mar-2026)",
+     "url": "https://www.infobae.com/el-salvador/2026/03/07/extranjeros-celebran-la-obtencion-de-sus-residencias-en-el-salvador-eficientes-acogedores-y-con-vision-de-futuro/"
+    }
+   ],
+   "verificado": true,
+   "destacada": 4
+  },
+  {
+   "id": "f8-260-usd-corregido",
+   "tema": "residencia",
+   "pregunta": "Me dijeron «F8 por 2 años: USD 260 por persona». ¿Es cierto?",
+   "respuesta": "No coincide con el instructivo oficial. El F8 (rentista) cobra USD 140 por persona por hasta un año. La prórroga del rentista (F23) cuesta USD 125 por un año o USD 240 por dos. Lo más cercano a «2 años» sería 140 el primer año más 125 de una prórroga anual = USD 265 por persona; o 140 más 240 = USD 380 si cubres tres años. Los instructivos son versión 6 de 2022; las tarifas podrían haber cambiado.",
+   "dato_clave": "USD 140 la primera vez (hasta 1 año) y USD 125 o 240 la prórroga (1 o 2 años), por persona.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": 265,
+    "al_mes": null,
+    "nota": "Por persona para unos 2 años (140 + 125); por 3 personas, unos USD 795. Para 3 años, 140 + 240 = 380 por persona."
+   },
+   "que_hacer": "Confirmar la tarifa vigente con el call center de la DGME (+503 2535-6212) antes de presupuestar.",
+   "fuentes": [
+    {
+     "n": "DGME · Instructivo F-08 (PDF)",
+     "url": "https://drive.google.com/file/d/1KlJdk-2Dce6qY7iW7B8z4mMx7KuL66Fu/view?usp=sharing"
+    },
+    {
+     "n": "DGME · Instructivo F-23 prórroga rentista (PDF)",
+     "url": "https://www.migracion.gob.sv/wp-content/uploads/2022/01/F.23-PRORROGA-RESIDENCIA-TEMPORAL-PARA-RENTISTA-V6.pdf"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "visa-nomada-digital",
+   "tema": "residencia",
+   "pregunta": "¿Existe una visa de nómada digital en El Salvador?",
+   "respuesta": "En la lista oficial de residencias temporales de la DGME no aparece ninguna categoría de nómada digital ni de trabajo remoto. Las páginas que la venden la montan sobre la residencia de rentista. El detalle: el rentista «no podrá dedicarse a ninguna clase de trabajo remunerado» en el país. Trabajar por videollamada para tu empresa mexicana, cobrando en México, es la zona gris de siempre; conviene presentar tu ingreso como renta del exterior.",
+   "dato_clave": "No hay visa de nómada digital oficial; la vía es la de rentista.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Preguntar a un abogado migratorio salvadoreño cómo presentar tu ingreso (dividendos o sueldo de tu empresa mexicana) para no contradecir la prohibición de trabajo remunerado.",
+   "fuentes": [
+    {
+     "n": "DGME · Residencias temporales",
+     "url": "https://www.migracion.gob.sv/servicios/residencias-temporales/"
+    },
+    {
+     "n": "DGME · Instructivo F-08",
+     "url": "https://drive.google.com/file/d/1KlJdk-2Dce6qY7iW7B8z4mMx7KuL66Fu/view?usp=sharing"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "colegio-hija",
+   "tema": "residencia",
+   "pregunta": "¿Puedo inscribir a mi hija de 5 años en un colegio si soy turista?",
+   "respuesta": "No encontré una regla oficial del MINEDUCYT sobre inscribir a niños extranjeros con estatus de turista. Lo único que encontré es que el Ministerio ofrece equivalencias para estudios hechos en el extranjero, con pasaporte o acta de nacimiento. Lo seguro es que ella entre como acompañante en tu residencia de rentista: el F8 tiene una solicitud especial para menores firmada por ambos padres.",
+   "dato_clave": "Sin regla oficial encontrada; la residencia de acompañante resuelve el estatus de la niña.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Colegiaturas no investigadas."
+   },
+   "que_hacer": "Escribir a 2 o 3 colegios de La Libertad o Santa Tecla y preguntar qué piden a un niño mexicano (estatus migratorio, apostillas, cartilla de vacunación).",
+   "fuentes": [
+    {
+     "n": "elsalvador.com · equivalencias de estudios del extranjero",
+     "url": "https://www.elsalvador.com/?p=1276826"
+    },
+    {
+     "n": "DGME · Instructivo F-08 (solicitud para menores)",
+     "url": "https://drive.google.com/file/d/1KlJdk-2Dce6qY7iW7B8z4mMx7KuL66Fu/view?usp=sharing"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "riesgo-peso-dolar",
+   "tema": "dinero",
+   "pregunta": "Si gano en pesos y allá todo es en dólares, ¿cuánto me puede pegar el tipo de cambio?",
+   "respuesta": "Todo tu gasto será en dólares, así que cada vez que el peso se debilita tu vida allá sube de precio. Ejemplo real: el dólar cerró 2025 en 18.00 pesos (FIX Banxico) y el 11 de diciembre de 2026 está en 19.92. Son 10.7 % más pesos por cada dólar en menos de un año, y en ventanilla bancaria ya se vendía arriba de 20. Un presupuesto de USD 4,000 al mes pasó de unos 72,000 a unos 79,700 pesos.",
+   "dato_clave": "FIX 18.0012 (cierre 2025) contra 19.9222 (11-dic-2026): el peso cayó 10.7 % en 2026.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Cada 10 % de caída del peso encarece 10 % tu gasto en El Salvador."
+   },
+   "que_hacer": "Presupuestar con un tipo de cambio pesimista (por ejemplo 22), tener un colchón de varios meses en dólares antes de irte y, si la empresa puede, facturar parte en dólares.",
+   "fuentes": [
+    {
+     "n": "Banxico · Tipo de cambio FIX",
+     "url": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html"
+    },
+    {
+     "n": "Bloomberg Línea · dólar cierra 2025 en 18.0012",
+     "url": "https://www.bloomberglinea.com/latinoamerica/mexico/dolar-en-mexico-cierra-2025-en-mxn18-mientras-el-peso-se-fortalece/"
+    }
+   ],
+   "verificado": true,
+   "destacada": 7
+  },
+  {
+   "id": "cuenta-bancaria-sv",
+   "tema": "dinero",
+   "pregunta": "¿Puedo abrir cuenta en un banco salvadoreño siendo extranjero?",
+   "respuesta": "Sí se puede. BAC El Salvador pide para persona natural DUI, carné de residente o pasaporte vigente, y la Superintendencia (SSF) dice que se puede abrir cuenta aun sin vivir en el país. No encontré los requisitos publicados de Banco Agrícola, Cuscatlán ni Davivienda. En la práctica los bancos suelen pedir carné de residente, comprobante de domicilio y de ingresos, pero eso no lo pude comprobar. Tampoco verifiqué comisiones por usar tarjetas mexicanas ni el costo de transferir de México a El Salvador.",
+   "dato_clave": "BAC acepta pasaporte o carné de residente como identificación para cuenta de persona natural.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Comisiones de transferencia MX→SV y de tarjetas mexicanas: no comprobadas."
+   },
+   "que_hacer": "Llevar 2 tarjetas mexicanas sin comisión por uso en el extranjero y una cuenta en dólares (en México o EE. UU.). Abrir la cuenta salvadoreña (BAC primero) en cuanto tengas el carné de residente.",
+   "fuentes": [
+    {
+     "n": "BAC El Salvador · Cuenta Elite (requisitos)",
+     "url": "https://www.baccredomatic.com/es-sv/personas/cuentas/ahorro/elite"
+    },
+    {
+     "n": "SSF · Remesas con propósito (PDF)",
+     "url": "https://edufinanciera.ssf.gob.sv/wp-content/uploads/2022/05/REMESAS-CON-PROPOSITO-1.pdf"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "bitcoin-estado-2026",
+   "tema": "dinero",
+   "pregunta": "¿Tengo que usar bitcoin allá? ¿Qué pasó con Chivo?",
+   "respuesta": "No. Desde la reforma de enero de 2025, pactada con el FMI, aceptar bitcoin es voluntario para los negocios y los impuestos se pagan solo en dólares. La ley sigue vigente pero sin la obligación. El gobierno vendió la mayoría de Chivo a un operador privado (Linguard Labs, anunciado en octubre de 2026). El uso es marginal: en julio de 2026 solo el 0.66 % de las remesas llegó por billeteras digitales. En El Zonte todavía hay comercios y cajeros que lo aceptan, pero la evidencia de uso en 2026 es anecdótica y a la baja. Esto es información, no consejo de inversión.",
+   "dato_clave": "Bitcoin ya no es obligatorio; todo se paga en dólares.",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Nada: planear tu vida 100 % en dólares.",
+   "fuentes": [
+    {
+     "n": "FMI · Comunicado 25/043 (feb-2025)",
+     "url": "https://www.imf.org/en/news/articles/2025/02/26/pr25043-el-salvador-imf-approves-new-40-month-us1-bn-eff-arr"
+    },
+    {
+     "n": "Tico Times · FMI y reformas al bitcoin (sep-2026)",
+     "url": "https://ticotimes.net/2026/09/04/imf-el-salvador-loan-bitcoin-reforms"
+    },
+    {
+     "n": "El Diario de Hoy · el bitcoin pierde protagonismo (2026)",
+     "url": "https://www.eldiariodehoy.com/negocios/cinco-anos-despues-el-bitcoin-pierde-aun-mas-protagonismo-en-el-salvador/92205/2026/"
+    },
+    {
+     "n": "CoinMarketCap · Linguard Labs toma la mayoría de Chivo (oct-2026)",
+     "url": "https://coinmarketcap.com/academy/article/el-salvador-chivo-wallet-linguard-labs-majority-stake"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "chow-chow-en-avion",
+   "tema": "mascota",
+   "pregunta": "¿Puedo llevar a mi perro en avión?",
+   "respuesta": "Depende de la raza y el tamaño. Avianca, la aerolínea con más vuelos desde San Salvador, no lleva en bodega a las razas de nariz chata; su lista incluye al Chow Chow. Volaris también lo prohíbe en cabina y en bodega. En cabina el límite es de 10 kg con todo y jaula, así que un perro grande no cabe ahí. De American, United y Copa no encontré la política oficial para esas razas.",
+   "dato_clave": "Avianca y Volaris no llevan razas de nariz chata como el Chow Chow; en cabina, máximo 10 kg con jaula.",
+   "tono": "mal",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Transportista de mascotas especializado o llevarlo por tierra: no cotizado."
+   },
+   "que_hacer": "Si llevas perro grande o de nariz chata, decide pronto: llevarlo por tierra (Torreón–Guatemala–El Salvador) o con un transportista de mascotas. Confirma por escrito con American y Copa.",
+   "fuentes": [
+    {
+     "n": "Avianca · Formulario de transporte de mascotas en bodega y cabina (PDF)",
+     "url": "https://ayuda.avianca.com/hc/es/article_attachments/27489477225499"
+    },
+    {
+     "n": "Volaris · Términos y condiciones de mascotas (PDF)",
+     "url": "https://cms.Volaris.com/globalassets/pdfs/esp/terminos-y-condiciones-mascotas.pdf"
+    }
+   ],
+   "verificado": true,
+   "destacada": 10
+  },
+  {
+   "id": "perro-requisitos-entrada",
+   "tema": "mascota",
+   "pregunta": "¿Qué papeles necesita el perro para entrar a El Salvador?",
+   "respuesta": "El MAG pide un permiso de importación (Cuarentena Animal) que se tramita antes o al llegar, en el aeropuerto o la frontera, con la cartilla de vacunación, incluida la rabia, y un certificado zoosanitario oficial del país de origen. De salida de México hace falta el Certificado Zoosanitario de Exportación de SENASICA. No encontré si piden microchip ni el plazo de vigencia de la vacuna.",
+   "dato_clave": "Permiso de importación del MAG de USD 9.04, válido 30 días y de un solo uso.",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": 9.04,
+    "al_mes": null,
+    "nota": "Costo según elsalvador.com citando al MAG; más el certificado de SENASICA y el veterinario en México (no cotizados)."
+   },
+   "que_hacer": "Vacuna antirrábica vigente y certificado de salud del veterinario, y luego el certificado de exportación de SENASICA días antes de salir.",
+   "fuentes": [
+    {
+     "n": "elsalvador.com · requisitos para viajar con mascotas (2026)",
+     "url": "https://www.elsalvador.com/turismo/rutas-y-aventuras/requisitos-para-viajar-con-mascotas-desde-el-salvador/1277520/2026/"
+    },
+    {
+     "n": "USDA APHIS · Pet travel to El Salvador",
+     "url": "https://www.aphis.usda.gov/pet-travel/us-to-another-country-export/pet-travel-us-el-salvador"
+    },
+    {
+     "n": "Volaris · Términos de mascotas (pide certificado SENASICA hacia Centroamérica)",
+     "url": "https://cms.Volaris.com/globalassets/pdfs/esp/terminos-y-condiciones-mascotas.pdf"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "licencia-manejo",
+   "tema": "coche",
+   "pregunta": "¿Puedo manejar con mi licencia mexicana?",
+   "respuesta": "Sí, pero solo mientras lleves menos de 90 días seguidos en el país (art. 157 del Reglamento de Tránsito). Después necesitas licencia salvadoreña. Para homologarla en SERTRACEN piden NIT, carné de residente (con más de 3 meses de vigencia), la licencia mexicana vigente apostillada, comprobante de tipo de sangre y examen de la vista. La consecuencia: sin residencia no hay licencia local.",
+   "dato_clave": "Licencia mexicana válida menos de 90 días; la homologación cuesta USD 57.82.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": 57.82,
+    "al_mes": null,
+    "nota": "Por conductor, según elsalvador.com citando a SERTRACEN."
+   },
+   "que_hacer": "Antes de salir de México, renovar la licencia (que tenga años de vigencia) y apostillarla.",
+   "fuentes": [
+    {
+     "n": "elsalvador.com · licencia extranjera y homologación",
+     "url": "https://www.elsalvador.com/?p=1276364"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "coche-traer-o-comprar",
+   "tema": "coche",
+   "pregunta": "¿Me llevo mi camioneta desde Torreón o compro allá?",
+   "respuesta": "Para importarla en definitiva, un auto o pickup de gasolina o diésel no puede tener más de 8 años de antigüedad (7 si es híbrido o eléctrico), y paga aranceles e IVA (no encontré las tasas). Como turista existe el permiso temporal «Declara-Tu-Auto» de Aduanas, pero no encontré cuánto dura para placas mexicanas; un documento viejo habla de 15 días. Como referencia de anuncios en Encuentra24: un Nissan Kicks 2025 en USD 17,000 y una Chevrolet Trax 2019 en USD 7,900. No encontré precios de renta mensual ni de seguro de auto.",
+   "dato_clave": "Importación definitiva: máximo 8 años de antigüedad para autos y pickups.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "SUV usada de referencia: USD 8,000–17,000 según dos anuncios; no es un promedio de mercado."
+   },
+   "que_hacer": "Llamar a Aduanas (2244-5000) para preguntar el plazo del permiso temporal con placas mexicanas, y comparar contra comprar allá un usado de menos de 8 años.",
+   "fuentes": [
+    {
+     "n": "elsalvador.com · antigüedad máxima de importación (2026)",
+     "url": "https://www.elsalvador.com/?p=1304426"
+    },
+    {
+     "n": "Diario El Mundo · facilitarán ingreso de vehículos de EE. UU.",
+     "url": "https://diario.elmundo.sv/economia/el-salvador-facilitara-el-ingreso-de-vehiculos-nuevos-usados-o-reacondicionados-de-ee-uu"
+    },
+    {
+     "n": "Encuentra24 · Nissan Kicks SV 2025",
+     "url": "https://www.encuentra24.com/el-salvador-en/cars-auto-trucks-used-car/nissan-kicks-sv-2025/32146447"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "mudanza-menaje",
+   "tema": "mudanza",
+   "pregunta": "¿Pago impuestos por llevar mis cosas, laptops y equipo?",
+   "respuesta": "En la maleta, la Ley de Equipajes exenta bienes nuevos hasta USD 1,000 por viajero; una nota de prensa dice que la Asamblea lo subió a USD 2,500 (3,500 en diciembre y enero), pero no confirmé que ya esté publicado. La franquicia de menaje de casa (hasta USD 100,000, DGA 016-2025) es para salvadoreños que regresan, no para extranjeros. Laptops y celulares de uso personal normalmente pasan como equipaje, pero eso no lo comprobé. Starlink se vende legalmente en El Salvador desde 2023 (salió a USD 49 al mes), así que conviene contratarlo allá en vez de importar el kit. No encontré el costo de mandar cajas.",
+   "dato_clave": "Franquicia de equipaje: bienes nuevos hasta USD 1,000 por viajero (posible aumento a 2,500 sin confirmar).",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Llevar el equipo usado y con factura en maleta, repartido entre los 3 viajeros, y rentar amueblado. Preguntar a Aduanas (usuario@aduana.gob.sv) si hay régimen para extranjeros residentes.",
+   "fuentes": [
+    {
+     "n": "Ley de Equipajes de Viajeros (Justia)",
+     "url": "https://el-salvador.justia.com/nacionales/leyes/ley-de-equipajes-de-viajeros-procedentes-del-exterior/gdoc"
+    },
+    {
+     "n": "elsalvador.com · equipaje y aduanas (2026)",
+     "url": "https://www.elsalvador.com/noticias/nacional/equipaje-y-dinero-el-salvador-aduanas-reglas/1267914/2026/"
+    },
+    {
+     "n": "Bloomberg Línea · Starlink en El Salvador (2023)",
+     "url": "https://www.bloomberglinea.com/2023/04/13/starlink-en-el-salvador-cuanto-cuesta-y-como-funciona/"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "vuelos-sal-torreon",
+   "tema": "vuelos",
+   "pregunta": "¿Cómo vuelo de San Salvador a Torreón y cuánto tardo?",
+   "respuesta": "No hay vuelo directo SAL–TRC ni SAL–Monterrey. Sí hay directo San Salvador–CDMX con Avianca (diario), Aeroméxico (diario) y Volaris (semanal), de unas 2 h 10 a 2 h 30. Desde la CDMX a Torreón vuelan Aeroméxico (5 al día entre semana) y Viva (1 al día, más AIFA). La otra vía es Dallas: American vuela 2 veces al día DFW–TRC. Un buscador estima unas 7 h de SAL a TRC con escala; puerta a puerta, cuenta 9–10 h. Volaris publica SAL–MEX desde USD 131–196 por tramo; no encontré un precio redondo SAL–TRC confiable.",
+   "dato_clave": "No hay directo; la ruta práctica es SAL–MEX (directo diario) + MEX–TRC.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Solo el tramo SAL–MEX en Volaris arranca en USD 131–196 sencillo; el redondo completo a TRC no está comprobado."
+   },
+   "que_hacer": "Buscar SAL–TRC con Aeroméxico en un solo boleto (si pierdes la conexión te protegen) y comparar contra Avianca + Viva.",
+   "fuentes": [
+    {
+     "n": "elsalvador.com · Avianca amplía SAL–MEX (2025–2026)",
+     "url": "https://www.elsalvador.com/?p=1243750"
+    },
+    {
+     "n": "Players of Life · rutas del aeropuerto de Torreón, dic-2026",
+     "url": "https://playersoflife.com/torreon/vuelos-aeropuerto-torreon-destinos-diciembre-2026/"
+    },
+    {
+     "n": "Volaris · San Salvador a Ciudad de México",
+     "url": "https://www.volaris.com/es-sv/vuelos-desde-san-salvador-a-mexico-df"
+    }
+   ],
+   "verificado": true,
+   "destacada": 15
+  },
+  {
+   "id": "consulado-pasaporte",
+   "tema": "tramites",
+   "pregunta": "¿Qué trámites mexicanos puedo hacer desde San Salvador?",
+   "respuesta": "La Embajada de México en San Salvador tiene sección consular con cita obligatoria (citas.sre.gob.mx). Según su sitio, el pasaporte tarda unas 6 semanas desde la solicitud hasta la entrega y el pasaporte de emergencia cuesta USD 55. No pude abrir su página (bloqueo anti-bots) para confirmar registro de nacimiento, poderes ni costos actuales.",
+   "dato_clave": "Pasaporte en la embajada: unas 6 semanas; de emergencia, USD 55.",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Pasaporte ordinario: costo no comprobado."
+   },
+   "que_hacer": "Renovar en México, antes de irte, los pasaportes que venzan en los próximos 3 años (sobre todo el de la niña, que dura menos).",
+   "fuentes": [
+    {
+     "n": "Embajada de México en El Salvador · pasaportes (no abrió)",
+     "url": "https://embamex.sre.gob.mx/elsalvador/index.php/pasaportes-mexicanos"
+    },
+    {
+     "n": "Embajada · pasaporte de emergencia (no abrió)",
+     "url": "https://embamex.sre.gob.mx/elsalvador/index.php/seccion-consular/documentacion-a-mexicanos/47-uncategorised/inicio/consulado/291-pasaporte-de-emergencia"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "efirma-desde-fuera",
+   "tema": "tramites",
+   "pregunta": "¿Puedo renovar mi e.firma del SAT desde El Salvador?",
+   "respuesta": "Solo en línea: con SAT ID (web o app) o con el programa Certifica, siempre que tu e.firma esté vigente o tenga menos de 12 meses vencida. Si se te pasa, necesitas cita presencial en el SAT. No encontré que la embajada en San Salvador tramite e.firma. La e.firma dura 4 años.",
+   "dato_clave": "Si la e.firma lleva más de 1 año vencida, solo se renueva en persona en México.",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Renovar tu e.firma y la de tu pareja justo antes de irte (que cubra los 3 años), y dar poder notarial a tu contador para trámites en México.",
+   "fuentes": [
+    {
+     "n": "Crónica · se puede renovar la e.firma en línea (mar-2026)",
+     "url": "https://www.cronica.com.mx/nacional/2026/03/10/sat-2026-se-puede-renovar-la-efirma-en-linea/"
+    },
+    {
+     "n": "Infobae · guía SAT ID (abr-2026)",
+     "url": "https://www.infobae.com/mexico/2026/04/13/guia-completa-para-entender-el-sat-id-como-funciona-y-que-se-necesita/"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "seguro-medico-internacional",
+   "tema": "seguro",
+   "pregunta": "¿Cuánto cuesta un seguro médico para los tres?",
+   "respuesta": "SafetyWing publica en su sitio el plan Essential en USD 62.72 por 4 semanas (10 a 39 años) y el Complete en USD 177.50 al mes (18 a 39 años). Para 40 años en adelante cuesta más, pero la cifra no está en su página. Es un seguro de viaje con tope de USD 250,000 en Essential y sin preexistencias, no un seguro de gastos mayores de verdad. De Cigna Global, Bupa, GeoBlue e IMG no hay tarifas públicas, solo cotización; un sitio de terceros estima unos USD 4,800 al año para una familia de 4 sin EE. UU. y más de 11,000 con EE. UU., sin verificar. De ASESUISA, MAPFRE y Pan-American Life no encontré primas familiares publicadas.",
+   "dato_clave": "SafetyWing Essential: USD 62.72 por 4 semanas (menores de 40); internacional serio para familia: cotizar (estimado de terceros ~USD 400/mes sin EE. UU.).",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "No hay cifra comprobada para tu familia; ~USD 400 al mes sin EE. UU. es un estimado de terceros no verificado."
+   },
+   "que_hacer": "Pedir cotización a Cigna Global y a Bupa con las 3 edades, zona «mundial sin EE. UU.» y deducible alto. Revisar si tu seguro de gastos mayores mexicano cubre en el extranjero.",
+   "fuentes": [
+    {
+     "n": "SafetyWing · Nomad Insurance",
+     "url": "https://safetywing.com/nomad-insurance"
+    },
+    {
+     "n": "EveryCity guide · Cigna Global review (abr-2026, terceros)",
+     "url": "https://everycity-guide.pages.dev/journal/cigna-global-review"
+    }
+   ],
+   "verificado": false,
+   "destacada": 12
+  },
+  {
+   "id": "temblores-frecuencia",
+   "tema": "temblores",
+   "pregunta": "¿Qué tan seguido tiembla en la costa de La Libertad y qué tan fuerte ha sido?",
+   "respuesta": "Tiembla casi a diario: el MARN contó 2,397 sismos en el país del 1 de enero al 15 de septiembre de 2026 (unos 9 por día), y 225 los sintió la gente. Frente a la costa de La Libertad hubo uno de magnitud 5.3 el 5 de junio de 2026 (47 km al suroeste de playa Las Hojas, 36 km de profundidad, sin daños) y otro de 4.1 el 15 de octubre frente a Mizata. El gran antecedente es el terremoto del 13 de enero de 2001 (7.6): 944 muertos en el país y más de 600 en Las Colinas, Santa Tecla, por un deslave del cerro.",
+   "dato_clave": "2,397 sismos en 2026 hasta el 15-sep (225 sentidos); 2001: 944 muertos, la mayoría por un deslave",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Kit de emergencia y anclaje de muebles: costo bajo, no cotizado."
+   },
+   "que_hacer": "Al llegar: anclar libreros y TV a la pared, mochila de emergencia (agua, linterna, botiquín, copias de pasaportes) y practicar con la niña 'agáchate, cúbrete y agárrate'. Seguir al MARN en X para los reportes.",
+   "fuentes": [
+    {
+     "n": "Latin Times (cita al MARN), 24-oct-2026",
+     "url": "https://www.latintimes.com/espanol/mercedes-umana-registro-63-temblores-en-una-sola-tarde-esto-es-lo-que-dice-la-ciencia-545482"
+    },
+    {
+     "n": "El Diario de Hoy, sismo 5.3 frente a La Libertad, 5-jun-2026",
+     "url": "https://www.eldiariodehoy.com/noticias/nacionales/fuerte-temblor-sacude-la-libertad/78709/2026/"
+    },
+    {
+     "n": "Diario El Mundo, 25 años del terremoto de 2001",
+     "url": "https://diario.elmundo.sv/nacionales/el-terremoto-que-enluto-a-las-colinas-cumple-25-anos"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "casa-construccion",
+   "tema": "temblores",
+   "pregunta": "¿Qué le pregunto al dueño sobre cómo está construida la casa?",
+   "respuesta": "En 2001 la mayoría de las muertes no fueron por casas caídas en sí, sino por un deslave de cerro que sepultó unas 200 casas en Las Colinas. Por eso importa tanto el terreno como la estructura: pregunta el año de construcción, si es de concreto o bloque reforzado con columnas y vigas (no adobe ni bahareque), si tiene planos y permiso de la alcaldía, y si la casa está al pie o al borde de un talud. Revisa grietas diagonales en paredes y que el tanque de agua elevado esté bien anclado.",
+   "dato_clave": "Las Colinas 2001: un deslave sepultó unas 200 casas y mató a más de 600 personas",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Una revisión de un ingeniero estructural antes de firmar costaría poco frente a 2–3 años de renta; no cotizado."
+   },
+   "que_hacer": "Antes de firmar: pedir el año y los planos, recorrer el terreno buscando taludes sin muro de contención y, si hay dudas, pagar una visita de un ingeniero civil local.",
+   "fuentes": [
+    {
+     "n": "Diario El Mundo, 25 años del terremoto de 2001",
+     "url": "https://diario.elmundo.sv/nacionales/el-terremoto-que-enluto-a-las-colinas-cumple-25-anos"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "tsunami-zona",
+   "tema": "tsunami",
+   "pregunta": "¿El Tunco y San Blas se inundan si viene un tsunami?",
+   "respuesta": "Sí, la parte baja frente al mar está expuesta. ThinkHazard (Banco Mundial/GFDRR) califica la amenaza de tsunami en La Libertad como ALTA: más de 40 % de probabilidad de un tsunami dañino en los próximos 50 años. Un estudio científico de 2013 sobre los mapas de tsunami del MARN calcula que en La Libertad el agua puede subir de 2 a 4 metros en tierra, con riesgo alto a muy alto para las personas. Canadá advierte que un tsunami puede llegar minutos después de un sismo cercano.",
+   "dato_clave": "Amenaza ALTA (>40 % en 50 años); inundación modelada de 2 a 4 m en La Libertad",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Regla para la familia: si tiembla fuerte o largo estando en la playa, no esperen sirena ni aviso: suban caminando a terreno alto de inmediato. Antes de rentar, caminar con la niña la ruta de la playa a la casa y cronometrarla.",
+   "fuentes": [
+    {
+     "n": "ThinkHazard – La Libertad, tsunami",
+     "url": "https://thinkhazard.org/en/report/1188-el-salvador-la-libertad/TS"
+    },
+    {
+     "n": "Álvarez-Gómez et al., NHESS 2013, amenaza de tsunami en El Salvador",
+     "url": "https://nhess.copernicus.org/articles/13/2927/2013/"
+    },
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    }
+   ],
+   "verificado": true,
+   "destacada": 3
+  },
+  {
+   "id": "loma-vs-mar",
+   "tema": "tsunami",
+   "pregunta": "¿Me conviene una casa en la loma o frente al mar?",
+   "respuesta": "En la loma (por ejemplo Lomas de San Blas). Frente al mar se suman tres cosas: el tsunami (2 a 4 m modelados en La Libertad), el oleaje fuerte de temporada y el salitre que se come los equipos. En la loma el riesgo que hay que vigilar es otro: taludes y derrumbes en temporada de lluvias, así que revisa que el terreno tenga muros de contención y buen drenaje.",
+   "dato_clave": "Loma = fuera de la zona de inundación modelada; revisar taludes",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "No encontré comparativo de rentas loma vs. frente de playa."
+   },
+   "que_hacer": "Filtrar casas por altura sobre el mar y cercanía a la playa caminando; descartar las que estén al pie de un cerro sin muro.",
+   "fuentes": [
+    {
+     "n": "Álvarez-Gómez et al., NHESS 2013",
+     "url": "https://nhess.copernicus.org/articles/13/2927/2013/"
+    },
+    {
+     "n": "ThinkHazard – La Libertad, tsunami",
+     "url": "https://thinkhazard.org/en/report/1188-el-salvador-la-libertad/TS"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "tsunami-avisos",
+   "tema": "tsunami",
+   "pregunta": "¿Hay sirenas y rutas de evacuación marcadas? ¿Cómo me entero?",
+   "respuesta": "No pude confirmar una red de sirenas funcionando en El Tunco o San Blas, ni encontrar el mapa oficial de evacuación de esas playas en línea. Lo que sí funciona es el aviso del MARN: el 17 de julio de 2026, tras un sismo de 7.4 en Chiapas, informó que no había tsunami pero sí cambios del mar de menos de 30 cm y pidió no nadar por unas horas. El MARN hizo mapas de amenaza de tsunami de toda la costa con la Universidad de Cantabria (2009–2012).",
+   "dato_clave": "Aviso oficial por el MARN (X y boletines); sirenas en la costa de La Libertad no confirmadas",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Al llegar: ir a la alcaldía de La Libertad Costa / Protección Civil y pedir la ruta de evacuación de la colonia. Activar alertas del MARN en el teléfono de ambos adultos.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, sismo 7.4 Chiapas y aviso del MARN, 17-jul-2026",
+     "url": "https://www.elsalvador.com/noticias/nacional/sismo-el-salvador-zona-costera/1283803/2026/"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "lluvias-temporada",
+   "tema": "lluvias",
+   "pregunta": "¿Qué meses llueve fuerte y cuándo hay tormentas?",
+   "respuesta": "La temporada de lluvias va de mayo a noviembre y la de huracanes del Pacífico de mediados de mayo a fin de noviembre; las inundaciones pueden dejar caminos intransitables. En 2026 fue más corta y seca por El Niño: el MARN esperaba que la época seca quedara instalada a fines de octubre o primeros días de noviembre. Diciembre a abril es seco.",
+   "dato_clave": "Lluvias: mayo–noviembre; seco: diciembre–abril",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Llegar en la época seca (dic–abr) para instalarse sin lluvias. En temporada, tener despensa para 3–4 días y no manejar de noche con tormenta.",
+   "fuentes": [
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    },
+    {
+     "n": "Diario El Mundo, MARN: época seca a finales de octubre (16-ago-2026)",
+     "url": "https://diario.elmundo.sv/nacionales/la-epoca-seca-se-instalara-por-completo-a-finales-de-octubre-dice-el-marn"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "carreteras-cortes",
+   "tema": "lluvias",
+   "pregunta": "¿Se corta el camino a San Salvador o al colegio cuando llueve?",
+   "respuesta": "En lo que encontré, los cortes por lluvia en la costa duran horas, no días: derrumbes pequeños en la Carretera al Puerto (curva El Papaturro) y árboles caídos en el Litoral, que FOVIAL limpia el mismo día. El tramo del Litoral El Zonte–Mizata es el más señalado por derrumbes. El peor caso nacional reciente fue junio de 2024, con emergencia nacional por 15 días. Más seguido que la lluvia, lo que frena es un tráiler varado en la Carretera al Puerto.",
+   "dato_clave": "Cortes por lluvia en la costa: de horas, despejados el mismo día (casos 2023)",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Usar Waze y seguir a FOVIAL y al VMT en X; en tormenta fuerte, no salir hacia San Salvador hasta que FOVIAL reporte paso habilitado.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, derrumbes en Carretera al Puerto y Litoral (7-jun-2023)",
+     "url": "https://www.elsalvador.com/?p=1066531"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "cortes-de-luz",
+   "tema": "luz-internet",
+   "pregunta": "¿Se va mucho la luz en la costa y por cuánto tiempo?",
+   "respuesta": "La distribuidora en la costa de La Libertad es DELSUR y programa cortes de mantenimiento largos, de 6 a 9 horas en horario de trabajo. Ejemplos de noviembre de 2026: El Zonte (calle El Litoral) el 9-nov de 8:00 a 17:00; Tamanique el 9-nov de 9:00 a 17:00; caserío El Cordoncillo, sobre el Litoral, el 12-nov de 9:00 a 15:00. Se anuncian con días de anticipación. Starlink sin luz no funciona.",
+   "dato_clave": "Cortes programados de DELSUR de 6 a 9 h en jornada laboral",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Necesitan UPS para módem/Starlink/laptop y, para jornadas completas, planta o batería grande; no cotizado."
+   },
+   "que_hacer": "Preguntar al casero si la casa tiene planta o paneles con batería. Instalar UPS para Starlink y router. Revisar cada semana los avisos de DELSUR para no agendar llamadas importantes en esas horas.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, cortes DELSUR 9 al 13-nov-2026",
+     "url": "https://www.elsalvador.com/?p=1303419"
+    }
+   ],
+   "verificado": true,
+   "destacada": 1
+  },
+  {
+   "id": "fibra-respaldo",
+   "tema": "luz-internet",
+   "pregunta": "¿Hay fibra óptica en San Blas o Surf City para tener respaldo además de Starlink?",
+   "respuesta": "No pude confirmar fibra residencial de Tigo o Claro en El Tunco, San Blas o Surf City. Las guías de 2026 reportan WiFi de 10 a 30 Mbps en La Libertad/El Tunco y 4G de 8 a 25 Mbps; Tigo es la red con mejor cobertura en la costa. Para videollamadas, el respaldo realista hoy son datos móviles de dos compañías distintas.",
+   "dato_clave": "Costa: 4G de 8 a 25 Mbps; fibra en la dirección exacta sin confirmar",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": 15,
+    "nota": "Prepago Tigo 10 GB por 30 días = $15 (precio publicado en guía, jul-2026). Plan de fibra con precio no confirmado."
+   },
+   "que_hacer": "Antes de firmar: pedir al casero una prueba de velocidad en la casa, preguntar si hay fibra en el poste y llamar a Tigo y Claro con las coordenadas. Tener un chip Tigo y uno Claro como respaldo.",
+   "fuentes": [
+    {
+     "n": "ia.sv, guía de internet El Salvador 2026 (24-jul-2026)",
+     "url": "https://ia.sv/blog/el-salvador-esim-internet-guide"
+    },
+    {
+     "n": "visitelsalvador.ai, guía nómada (20-ene-2026)",
+     "url": "https://www.visitelsalvador.ai/blog/digital-nomad-el-salvador-guide-complet-2025"
+    }
+   ],
+   "verificado": true,
+   "destacada": 16
+  },
+  {
+   "id": "coworking",
+   "tema": "luz-internet",
+   "pregunta": "¿Hay coworking cerca para trabajar si falla la casa?",
+   "respuesta": "Hay pocos y con internet modesto. Una guía de 2026 nombra 'Tunco Work' en El Tunco (sin precio); un agregador calcula unos 3 espacios en El Tunco con pase de día promedio de $6, mensualidad de $47 y 18 Mbps, aunque no da fecha ni nombres. Regus y Spaces solo están en San Salvador y Santa Tecla.",
+   "dato_clave": "El Tunco: ~3 espacios, ~$6/día, ~$47/mes, ~18 Mbps (agregador sin fecha)",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": 47,
+    "nota": "Promedio de agregador, sin fecha; confirmar en persona."
+   },
+   "que_hacer": "La primera semana, probar en persona Tunco Work y 2 cafés con una videollamada real antes de contar con ellos.",
+   "fuentes": [
+    {
+     "n": "Nomad Ranker – El Tunco coworking",
+     "url": "https://nomadranker.pages.dev/cities/el-tunco/coworking"
+    },
+    {
+     "n": "visitelsalvador.ai, guía nómada (20-ene-2026)",
+     "url": "https://www.visitelsalvador.ai/blog/digital-nomad-el-salvador-guide-complet-2025"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "agua-anda",
+   "tema": "agua",
+   "pregunta": "¿Hay agua todos los días o se va?",
+   "respuesta": "El Tunco depende de un pozo de ANDA, y cuando le dan mantenimiento falta el agua: del 28 al 30 de enero de 2026 hubo baja presión o falta de agua en El Bosque y playa El Tunco. En el Puerto de La Libertad hubo cortes por obras en octubre y noviembre de 2025. En esos casos ANDA manda pipas si las pides al 915 o por WhatsApp al 7838-1462.",
+   "dato_clave": "Cortes de ANDA de hasta 3 días en El Tunco (ene-2026); pipas al 915",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Tarifa de ANDA y costo de una pipa privada: no comprobados."
+   },
+   "que_hacer": "Exigir casa con cisterna, bomba y tanque elevado. Guardar el 915 y el WhatsApp de ANDA.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, mantenimiento pozo El Tunco (28–30 ene 2026)",
+     "url": "https://www.elsalvador.com/noticias/nacional/anda-mantenimiento-pozo-la-libertad-corte-agua/1260390/2026/"
+    }
+   ],
+   "verificado": true,
+   "destacada": 11
+  },
+  {
+   "id": "agua-tomar",
+   "tema": "agua",
+   "pregunta": "¿Podemos tomar agua de la llave? ¿Cuánto cuesta el garrafón?",
+   "respuesta": "No: Canadá aconseja 'hiérvela, cocínala, pélala o déjala' y el CDC pide evitar agua y alimentos contaminados (por eso recomienda vacuna de tifoidea). Lo normal es garrafón de 5 galones: una marca municipal lo vende a $1.75 el rellenado y dice que es hasta $1 más barato que otras marcas, o sea que el mercado anda entre $1.75 y $2.75.",
+   "dato_clave": "Garrafón de 5 gal: $1.75–$2.75 el rellenado",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": 30,
+    "nota": "Estimación propia: unos 12 garrafones al mes para 3 personas (beber y cocinar) a $1.75–2.75 = $21–33. El precio de un filtro no se comprobó."
+   },
+   "que_hacer": "Contratar entrega de garrafones desde la primera semana; usar agua de garrafón también para lavar los dientes de la niña.",
+   "fuentes": [
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    },
+    {
+     "n": "CDC Travelers' Health – El Salvador",
+     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/el-salvador"
+    },
+    {
+     "n": "El Salvador.com, Agua SAO $1.75 (6-ene-2026)",
+     "url": "https://www.elsalvador.com/noticias/nacional/agua-sao-santa-ana-oeste/1257604/2026/"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "urgencias-pediatricas",
+   "tema": "salud",
+   "pregunta": "Si la niña se pone mal de noche, ¿a dónde la llevo y cuánto tardo?",
+   "respuesta": "En la costa no encontré hospital privado con urgencias pediátricas 24 h. La opción privada confirmada es el Hospital de Diagnóstico, con pediatras de guardia 24/7 en Escalón y en Colonia Médica, en San Salvador, a unos 40 km de El Tunco (45 min a 1.5 h según el tráfico). El hospital público más cercano con emergencia 24 h es el San Rafael de Santa Tecla (tel. 2594-4000). En las playas responden Comandos de Salvamento y Cruz Verde.",
+   "dato_clave": "Urgencias pediátricas 24/7 confirmadas: Hospital de Diagnóstico (San Salvador), ~1 h desde la costa",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Seguro médico internacional con evacuación: lo recomienda Canadá; no cotizado."
+   },
+   "que_hacer": "Antes de mudarse: contratar seguro con cobertura en El Salvador y evacuación. Al llegar: hacer una vez de día el trayecto a Diagnóstico Escalón, guardar sus teléfonos y elegir pediatra de cabecera allí.",
+   "fuentes": [
+    {
+     "n": "Dinero.com.sv, emergencia pediátrica Hospital de Diagnóstico (3-oct-2024)",
+     "url": "https://dinero.com.sv/?p=14821"
+    },
+    {
+     "n": "Transparencia – Hospital San Rafael, emergencia 24 h",
+     "url": "https://www.transparencia.gob.sv/institutions/h-san-rafael/services/6506.pdf"
+    },
+    {
+     "n": "Diario El Mundo, rescate en El Zonte (6-jun-2026)",
+     "url": "https://diario.elmundo.sv/ampArticle/un-periodista-hondureno-es-el-fallecido-en-la-playa-el-zonte?amp=1"
+    }
+   ],
+   "verificado": true,
+   "destacada": 8
+  },
+  {
+   "id": "dengue",
+   "tema": "salud",
+   "pregunta": "¿Hay dengue o chikungunya y qué hago para cuidar a la niña?",
+   "respuesta": "Sí hay dengue y viene subiendo: a la semana 37 de 2026 iban 48 casos confirmados y 3 muertes, y las sospechas pasaron de 66 a 329 por semana; circula el serotipo DENV3 y los niños de 5 a 9 años son el segundo grupo con más casos sospechosos. Chikungunya: 3 casos confirmados en 2026. Canadá agregó aviso de dengue el 2-nov-2026. No hay vacuna ni medicina específica; lo que sirve es evitar piquetes.",
+   "dato_clave": "Dengue 2026: 48 confirmados y 3 muertes a la semana 37; niños 5–9 años, segundo grupo más afectado",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Mosquiteros, malla en ventanas y repelente: no cotizados."
+   },
+   "que_hacer": "Casa con malla en ventanas, mosquitero en la cama de la niña, repelente apto para niños al amanecer y al atardecer, vaciar cualquier agua estancada. Si hay fiebre, llevarla al médico ese día y no darle aspirina ni ibuprofeno sin indicación médica.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, tercera muerte por dengue (27-sep-2026)",
+     "url": "https://www.elsalvador.com/noticias/nacional/tercera-muerte-dengue-minsal/1295478/2026/"
+    },
+    {
+     "n": "El Salvador.com, chikungunya 2026 (16-nov-2026)",
+     "url": "https://www.elsalvador.com/?p=1304279"
+    },
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    }
+   ],
+   "verificado": true,
+   "destacada": 13
+  },
+  {
+   "id": "vacunas",
+   "tema": "salud",
+   "pregunta": "¿Qué vacunas necesitamos antes de irnos?",
+   "respuesta": "El CDC recomienda tener al día las de rutina (sarampión-paperas-rubéola, varicela, tétanos-difteria-tos ferina, polio, influenza), más hepatitis A (desde 1 año), hepatitis B (menores de 60), tifoidea para la mayoría, y platicar con el médico la de rabia, porque hay perros y murciélagos con rabia. Fiebre amarilla no se recomienda ni se exige si llegan directo desde México.",
+   "dato_clave": "Hepatitis A + tifoidea + rutina al día (sarampión); rabia a valorar",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Costo de vacunas en México no cotizado."
+   },
+   "que_hacer": "Cita en clínica del viajero 4–6 semanas antes; llevar la cartilla de vacunación de la niña (la pedirá el colegio).",
+   "fuentes": [
+    {
+     "n": "CDC Travelers' Health – El Salvador",
+     "url": "https://wwwnc.cdc.gov/travel/destinations/traveler/none/el-salvador"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "mar-nina",
+   "tema": "mar",
+   "pregunta": "¿La niña puede nadar en El Tunco o San Blas?",
+   "respuesta": "No para nadar suelta. Son playas de surf con corrientes de retorno, y en 2026 se ahogaron adultos en playas cercanas: tres estudiantes en abril, un periodista en El Zonte el 6 de junio y un turista en Toluca el 12 de agosto. Canadá advierte que las corrientes son comunes, que hay varias muertes cada año y que muchas playas no tienen salvavidas o los tienen con estándares bajos. Sirven para jugar en la orilla con un adulto al lado, con mar chico.",
+   "dato_clave": "Al menos 5 ahogados en playas de La Libertad en 2026 (abril, junio y agosto)",
+   "tono": "mal",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Regla de casa: la niña solo entra al mar hasta las rodillas, con un adulto a un brazo de distancia y chaleco; nadar de verdad, en alberca. Enseñarle a reconocer la corriente (agua más oscura y sin olas que sale hacia adentro).",
+   "fuentes": [
+    {
+     "n": "El Diario de Hoy, ahogado en playa Toluca (12-ago-2026)",
+     "url": "https://www.eldiariodehoy.com/noticias/nacionales/turista-colombiano-muere-ahogado/89212/2026/"
+    },
+    {
+     "n": "Diario El Mundo, fallecido en El Zonte (6-jun-2026)",
+     "url": "https://diario.elmundo.sv/ampArticle/un-periodista-hondureno-es-el-fallecido-en-la-playa-el-zonte?amp=1"
+    },
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    }
+   ],
+   "verificado": true,
+   "destacada": 2
+  },
+  {
+   "id": "playas-tranquilas",
+   "tema": "mar",
+   "pregunta": "¿Hay alguna playa tranquila cerca para niños?",
+   "respuesta": "La más citada para niños es Los Cóbanos (Sonsonate), la única con arrecife en el país, con pozas naturales y agua calmada; queda lejos, en otro departamento. Más cerca, El Palmarcito es una ensenada entre acantilados con olas de cerca de un metro, pero no encontré confirmación de que sea segura para niños pequeños. Para el día a día, lo práctico es alberca (club, hotel o la de la casa).",
+   "dato_clave": "Agua calmada confirmada solo en Los Cóbanos (Sonsonate)",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Membresía de club con alberca: no cotizada."
+   },
+   "que_hacer": "Buscar casa con alberca o cerca de un club; probar Los Cóbanos un fin de semana.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, Los Cóbanos (2025)",
+     "url": "https://www.elsalvador.com/turismo/playas-y-sol/los-cobanos-sonsonate/1252941/2025/"
+    },
+    {
+     "n": "MITUR – El Palmarcito",
+     "url": "https://elsalvador.travel/esp/en/el-palmarcito/"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "surf-ninos",
+   "tema": "mar",
+   "pregunta": "¿Hay clases de surf o natación para una niña de 5?",
+   "respuesta": "Casi todas las escuelas de surf de El Tunco y El Sunzal piden 8 años mínimo (Casa Sunzal desde 8; Maya Surf School de 8 a 14). LAOLA Surf Camp en El Sunzal da clases privadas para niños de cualquier edad, y Surf & Trips cobra $50 por un día de grupo infantil. No encontré escuela de natación infantil en la costa.",
+   "dato_clave": "Edad mínima típica para surf: 8 años",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Grupo infantil Surf & Trips: $50/día, solo efectivo (listado de terceros)."
+   },
+   "que_hacer": "Este primer año: natación en alberca. Preguntar a LAOLA por clase privada en espuma con mar chico.",
+   "fuentes": [
+    {
+     "n": "Surf Holidays – Surf & Trips El Salvador",
+     "url": "https://surfholidays.com/surfschool/el-salvador/el-tunco/surf-trips-el-salvador-surf-school"
+    },
+    {
+     "n": "Surf Holidays – Maya Surf School",
+     "url": "https://surfholidays.com/surf-camp/el-salvador/el-tunco/maya-surf-school-tours-el-salvador/learn-to-surf-package/16218"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "colegio-maya-costo",
+   "tema": "colegio",
+   "pregunta": "¿Cuánto cuesta el Colegio Maya para mi hija?",
+   "respuesta": "El colegio no publica colegiaturas: dice que dependen del nivel y que hay que pedirlas a admisiones. Para 2026-27 y 2027-28 ofrece matrícula inicial gratis (100 %) para nuevo ingreso en Pre-Kínder 3, Kínder y Preparatoria; con 5 años la niña entraría a Preparatoria si los cumple antes del 31 de diciembre. El único dato de colegiatura que encontré es de 2021: $5,943 al año en bachillerato, que no sirve para preescolar en 2026.",
+   "dato_clave": "Matrícula inicial gratis en Preparatoria (promoción); colegiatura 2026-27 no publicada",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": 0,
+    "al_mes": null,
+    "nota": "Matrícula $0 por promoción vigente; colegiatura: pedirla a admisiones (WhatsApp +503 7207-5213)."
+   },
+   "que_hacer": "Escribir ya a admisiones@colegiomaya.edu.sv o al WhatsApp +503 7207-5213 pidiendo el desglose de Preparatoria 2026-27 (mensualidad, número de pagos, cuotas extra, transporte) y si la promoción de matrícula aplica a ingreso a mitad de año.",
+   "fuentes": [
+    {
+     "n": "Colegio Maya – Admisiones 2027-2028",
+     "url": "https://colegiomaya.edu.sv/en/lp-admisiones-2027-2028/"
+    },
+    {
+     "n": "Colegio Maya – página principal",
+     "url": "https://colegiomaya.edu.sv/en/"
+    },
+    {
+     "n": "El Salvador es Hermoso, colegios más caros (datos 2021)",
+     "url": "https://elsalvadoreshermoso.com/colegios-mas-caros-de-el-salvador/"
+    }
+   ],
+   "verificado": true,
+   "destacada": 9
+  },
+  {
+   "id": "colegio-maya-admision",
+   "tema": "colegio",
+   "pregunta": "¿Cómo es la admisión del Colegio Maya y si puede entrar a mitad de año?",
+   "respuesta": "La admisión está abierta todo el año, según cupo por grado, y para preescolar mencionan un ingreso extemporáneo en enero de 2027. El año escolar empieza en agosto. El proceso tiene 4 pasos: recorrido, prueba diagnóstica presencial, entrevista con documentos y resolución. Piden acta de nacimiento y, si ya estudió, boletas y constancia de conducta; los estudios del extranjero se revalidan ante el MINEDUCYT. Está acreditado por NEASC (EE. UU.), da doble diploma y tiene AP, no IB.",
+   "dato_clave": "Admisión todo el año; ciclo inicia en agosto; ingreso en enero posible en preescolar",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Avisar al colegio las fechas de llegada para agendar la prueba presencial; llevar acta de nacimiento apostillada y constancias del kínder actual.",
+   "fuentes": [
+    {
+     "n": "Colegio Maya – Admisiones 2027-2028",
+     "url": "https://colegiomaya.edu.sv/en/lp-admisiones-2027-2028/"
+    },
+    {
+     "n": "Colegio Maya – familias internacionales",
+     "url": "https://colegiomaya.edu.sv/en/lp-international-families/"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "colegio-trayecto",
+   "tema": "colegio",
+   "pregunta": "¿Cuánto se hace de San Blas al Colegio Maya en hora pico y hay transporte escolar?",
+   "respuesta": "El colegio está en el km 16.5 de la Carretera al Puerto (Complejo Tuscania, Zaragoza), sobre la misma carretera que baja a la costa. No encontré que tenga ruta de transporte a la playa ni un tiempo medido en hora pico. Un tráiler varado en Zaragoza convirtió un tramo de 10 minutos en más de hora y media; desde abril de 2026 hay un acceso nuevo en Nuevo Cuscatlán que ahorra hasta 20 minutos para evitar el redondel Útila.",
+   "dato_clave": "Sin transporte escolar confirmado a la costa; un tráiler varado puede sumar más de 1 h",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Transporte escolar privado: no cotizado."
+   },
+   "que_hacer": "En la visita, hacer el trayecto real un día de clases saliendo de San Blas a las 6:30 con Waze, y preguntar a admisiones si hay familias de la costa que compartan carro o un transportista.",
+   "fuentes": [
+    {
+     "n": "Colegio Maya – página principal",
+     "url": "https://colegiomaya.edu.sv/en/"
+    },
+    {
+     "n": "El Salvador.com, nuevo acceso Nuevo Cuscatlán (20-abr-2026)",
+     "url": "https://www.elsalvador.com/noticias/nacional/nuevo-acceso-cuscatlan-trafico/1270753/2026/"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "colegios-alternativas",
+   "tema": "colegio",
+   "pregunta": "¿Qué otros colegios hay y cuánto cuestan?",
+   "respuesta": "Los colegios internacionales grandes están en San Salvador y Santa Tecla, más lejos que el Maya. Precios de 2021 (bachillerato, los únicos publicados): Escuela Americana $760 al mes por 12 pagos más $4,300 de inscripción; Academia Británica Cuscatleca (IB) $7,287 al año más $4,500 de inscripción; Colegio Internacional de San Salvador 10 pagos de $660. La Montessori Casa de los Niños (San Salvador) cobraba unos $4,500 al año en 2025. En la costa no encontré ningún preescolar bilingüe confirmado.",
+   "dato_clave": "Internacionales: $6,600 a $13,400 al año (precios 2021); ninguno en la costa",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Ver lista de colegios; todas las cifras son de 2021 salvo Casa de los Niños (2025)."
+   },
+   "que_hacer": "Pedir cuotas 2026-27 de Preparatoria/Kínder a Escuela Americana (admissions@amschool.edu.sv) y ABC como comparación, aunque el trayecto diario desde la costa sea mayor.",
+   "fuentes": [
+    {
+     "n": "El Salvador es Hermoso, colegios más caros (datos 2021)",
+     "url": "https://elsalvadoreshermoso.com/colegios-mas-caros-de-el-salvador/"
+    },
+    {
+     "n": "Tales Mag, reporte Casa de los Niños (10-sep-2025)",
+     "url": "https://www.talesmag.com/real-school-report/el-salvador/san-salvador/476"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "supermercado",
+   "tema": "vida",
+   "pregunta": "¿Dónde está el súper grande más cercano?",
+   "respuesta": "Súper Selectos abrió su sucursal 116 en el centro comercial El Encuentro, a 500 metros del redondel de Surf City (septiembre de 2024): es el súper más cercano a El Tunco, San Blas y El Sunzal. Para Walmart y PriceSmart hay que subir a Santa Tecla o San Salvador; no confirmé tiempos.",
+   "dato_clave": "Súper Selectos El Encuentro, a 500 m del redondel Surf City",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Súper diario en El Encuentro; una compra grande al mes en Santa Tecla aprovechando visitas al médico o al colegio.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, Súper Selectos llega a Surf City (5-sep-2024)",
+     "url": "https://www.elsalvador.com/?p=1166553"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "ruido-y-familias",
+   "tema": "vida",
+   "pregunta": "¿El Tunco es muy ruidoso y hay otras familias con niños?",
+   "respuesta": "Las guías describen El Tunco frente al mar como la zona de bares, música en vivo y vida nocturna, y la parte residencial como más tranquila. No encontré datos medidos de ruido ni información confiable sobre la comunidad de familias extranjeras con niños en Surf City; solo menciones sueltas.",
+   "dato_clave": "Vivir fuera del centro de El Tunco (San Blas/lomas) para evitar el ruido de fin de semana",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Visitar la casa candidata un sábado a las 23:00. Unirse antes de mudarse a grupos de Facebook/WhatsApp de padres de El Tunco/El Zonte y del Colegio Maya.",
+   "fuentes": [
+    {
+     "n": "Expat Exchange – Living in El Tunco: pros y contras",
+     "url": "https://www.expatexchange.com/article/13889/Living-in-El-Tunco-Pros--Cons-of-Living-in-El-Tunco"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  },
+  {
+   "id": "regimen-excepcion",
+   "tema": "seguridad",
+   "pregunta": "¿Sigue el régimen de excepción y qué significa para nosotros?",
+   "respuesta": "Sí: la Asamblea aprobó el 24-nov-2026 la prórroga número 57, vigente del 27 de noviembre al 26 de diciembre de 2026, con 93,694 capturados. Suspende el plazo máximo de 72 horas de detención administrativa, el derecho de defensa y la privacidad de las telecomunicaciones; se prorroga cada 30 días desde marzo de 2022. Canadá avisa que la policía puede detener también a extranjeros, que puede faltar debido proceso y que la ayuda consular puede tardar.",
+   "dato_clave": "Prórroga 57: vigente hasta el 26-dic-2026; sin límite de 72 h para detención",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Registrarse en el consulado de México en San Salvador al llegar y guardar su teléfono de emergencia en ambos celulares.",
+   "fuentes": [
+    {
+     "n": "Diario El Mundo, prórroga 57 (24-nov-2026)",
+     "url": "https://diario.elmundo.sv/politica/asamblea-prorroga-por-57-vez-el-regimen-de-excepcion-que-suma-93694-capturados"
+    },
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    }
+   ],
+   "verificado": true,
+   "destacada": 14
+  },
+  {
+   "id": "retenes-que-llevar",
+   "tema": "seguridad",
+   "pregunta": "¿Qué tengo que llevar siempre y cómo me porto en un retén?",
+   "respuesta": "Los retenes de policía y ejército son comunes: revisan documentos, si manejas tomado y si hay señales de pandillas; los tatuajes pueden tomarse como señal. Hay que traer identificación válida y cooperar. Al volante la tolerancia al alcohol es cero: cualquier cantidad detectable es arresto inmediato y posible cárcel.",
+   "dato_clave": "Cero alcohol al manejar: arresto inmediato",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Traer siempre pasaporte o copia a color más documento migratorio vigente, licencia y tarjeta del carro; jamás manejar después de una cerveza; no grabar ni discutir en un retén.",
+   "fuentes": [
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "nivel-alerta-robos",
+   "tema": "seguridad",
+   "pregunta": "¿Qué tan segura está la costa hoy y hay robos en las zonas turísticas?",
+   "respuesta": "EE. UU. tiene a El Salvador en Nivel 1 (precauciones normales, el más bajo) desde junio de 2026, por la caída de pandillas y homicidios. Canadá es más cauto: 'alto grado de precaución' por la aplicación arbitraria de la ley y el crimen; dice que los hurtos son frecuentes, que se busca a turistas y que ha habido agresiones sexuales en playas. Ninguno de los dos menciona El Tunco por nombre.",
+   "dato_clave": "EE. UU.: Nivel 1 (jun-2026); Canadá: alto grado de precaución (nov-2026)",
+   "tono": "bien",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "No dejar cosas en la arena ni en el carro a la vista; casa con rejas o caseta; cuidar a la niña en zonas de bares de noche.",
+   "fuentes": [
+    {
+     "n": "El Salvador in English, Nivel 1 de EE. UU. (2-sep-2026)",
+     "url": "https://elsalvadorinenglish.com/2026/09/02/el-salvador-rated-safer-than-sweden-as-u-s-gives-it-level-1-travel-advisory/"
+    },
+    {
+     "n": "Gobierno de Canadá, consejo de viaje (2-nov-2026)",
+     "url": "https://travel.gc.ca/destinations/el-salvador"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "calor-humedad",
+   "tema": "clima",
+   "pregunta": "¿Qué tanto calor y humedad hace cada mes?",
+   "respuesta": "La temperatura media en la región de La Libertad es de 28 °C todo el año; abril es el mes más caliente (media de 30 °C) y enero el más fresco. La humedad llega a su máximo en septiembre (83 %) y agosto es el mes con más días de lluvia (19). En la temporada de lluvias el calor se siente más por la humedad.",
+   "dato_clave": "Media 28 °C; abril 30 °C; humedad máxima 83 % en septiembre",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": ""
+   },
+   "que_hacer": "Elegir casa con ventilación cruzada, techo alto y aire acondicionado al menos en las recámaras y la oficina.",
+   "fuentes": [
+    {
+     "n": "WorldData – clima de La Libertad",
+     "url": "https://www.worlddata.info/america/el-salvador/climate-la-libertad.php"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "costo-aire",
+   "tema": "clima",
+   "pregunta": "¿Cuánto me va a costar la luz con aire acondicionado?",
+   "respuesta": "El cargo de energía de DELSUR estaba en unos $0.18 por kWh en 2024 (sin contar cargos de distribución) y las distribuidoras dicen que las tarifas no han subido en 2026. Cálculo propio: un minisplit inverter de 12,000 BTU prendido unas 8 horas cada noche gasta cerca de 240 kWh al mes, o sea unos $45 al mes por cuarto solo en energía; con oficina y dos recámaras puede pasar de $100.",
+   "dato_clave": "~$0.18/kWh (cargo de energía DELSUR); ~$45/mes por cuarto con AC de noche (estimación)",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": 100,
+    "nota": "Estimación propia para 2–3 equipos; el recibo real incluye cargos fijos y de distribución no comprobados."
+   },
+   "que_hacer": "Pedir al casero 3 recibos recientes de DELSUR y fijarse que los equipos sean inverter.",
+   "fuentes": [
+    {
+     "n": "El Salvador.com, tarifas DELSUR por bloque (2025)",
+     "url": "https://www.elsalvador.com/noticias/negocios/energia-precio-de-la-subsidio-/1191397/2025/"
+    },
+    {
+     "n": "El Salvador.com, tarifas sin cambios 2026 (12-may-2026)",
+     "url": "https://www.elsalvador.com/dinero-y-negocios/entorno-economico/calor-sube-consumo-electrico-pero-no-las-tarifas-/1273806/2026/"
+    }
+   ],
+   "verificado": true,
+   "destacada": null
+  },
+  {
+   "id": "salitre-equipos",
+   "tema": "clima",
+   "pregunta": "¿El salitre y la humedad me van a echar a perder la laptop y el Starlink?",
+   "respuesta": "Es un desgaste real en la costa: la brisa con sal corroe conectores, bisagras y tarjetas, y la humedad de agosto a octubre (más de 80 %) favorece el moho en mochilas, fundas y closets. No encontré un estudio local con cifras; es experiencia común de vivir junto al mar. Una casa en la loma, un poco lejos de la rompiente, sufre menos.",
+   "dato_clave": "Humedad >80 % de agosto a octubre (septiembre 83 %)",
+   "tono": "ojo",
+   "costo_usd": {
+    "una_vez": null,
+    "al_mes": null,
+    "nota": "Deshumidificador y estuches: no cotizados."
+   },
+   "que_hacer": "Trabajar y guardar equipos en el cuarto con AC o deshumidificador; laptops cerradas en estuche con sílica; revisar cada mes el cable y conector del Starlink; tener una laptop de respaldo con todo en la nube.",
+   "fuentes": [
+    {
+     "n": "WorldData – clima de La Libertad",
+     "url": "https://www.worlddata.info/america/el-salvador/climate-la-libertad.php"
+    }
+   ],
+   "verificado": false,
+   "destacada": null
+  }
+ ],
+ "colegios": [
+  {
+   "n": "Colegio Maya",
+   "zona": "Zaragoza, km 16.5 Carretera al Puerto de La Libertad (Complejo Tuscania)",
+   "edades": "Pre-Kínder 3 (3 años) a 12.º grado; Preparatoria = 5 años al 31-dic",
+   "colegiatura_anual_usd": null,
+   "inscripcion_usd": 0,
+   "minutos_desde_san_blas": null,
+   "acreditacion": "NEASC (EE. UU.), MINEDUCYT; doble diploma; AP (no IB); AASCA",
+   "url": "https://colegiomaya.edu.sv/en/lp-admisiones-2027-2028/",
+   "nota": "Matrícula inicial gratis (promoción) para nuevo ingreso en PK3, Kínder y Preparatoria. Colegiatura no publicada: único dato es de 2021, $5,943/año en bachillerato. Ciclo inicia en agosto; admisión todo el año; ingreso extemporáneo en enero en preescolar. Sin transporte a la costa confirmado. Es el internacional más cercano a la costa. Admisiones: +503 7207-5213, admisiones@colegiomaya.edu.sv.",
+   "verificado": true
+  },
+  {
+   "n": "Escuela Americana",
+   "zona": "San Salvador",
+   "edades": "Pre-Kínder (3 años) a 12.º grado",
+   "colegiatura_anual_usd": 9120,
+   "inscripcion_usd": 4300,
+   "minutos_desde_san_blas": null,
+   "acreditacion": "No comprobada en esta búsqueda",
+   "url": "https://www.amschool.edu.sv",
+   "nota": "Cifras de 2021 para bachillerato ($760 x 12 + $4,300 = $13,420). Preescolar 2026-27 no publicado; pedirlo a admissions@amschool.edu.sv / (503) 2528-8244.",
+   "verificado": true
+  },
+  {
+   "n": "Academia Británica Cuscatleca (ABC)",
+   "zona": "Santa Tecla",
+   "edades": "Pre-Kínder a bachillerato (IB)",
+   "colegiatura_anual_usd": 7287,
+   "inscripcion_usd": 4500,
+   "minutos_desde_san_blas": null,
+   "acreditacion": "Colegio IB (listado en ibo.org, no abierto)",
+   "url": "https://www.abc.edu.sv",
+   "nota": "Cifras de 2021 para bachillerato (pago anual $7,287.40 + $4,500 inscripción = $11,787.40). Preescolar 2026-27 no publicado.",
+   "verificado": true
+  },
+  {
+   "n": "Colegio Internacional de San Salvador",
+   "zona": "San Salvador",
+   "edades": "No comprobado",
+   "colegiatura_anual_usd": 6600,
+   "inscripcion_usd": null,
+   "minutos_desde_san_blas": null,
+   "acreditacion": "No comprobada",
+   "url": "",
+   "nota": "Cifra de 2021 para bachillerato: 10 pagos de $660, sin inscripción conocida.",
+   "verificado": true
+  },
+  {
+   "n": "Casa de los Niños (Montessori)",
+   "zona": "San Salvador",
+   "edades": "Preescolar y kínder (Montessori), ~50 alumnos",
+   "colegiatura_anual_usd": 4500,
+   "inscripcion_usd": null,
+   "minutos_desde_san_blas": null,
+   "acreditacion": "Montessori local; no es colegio internacional",
+   "url": "https://www.talesmag.com/real-school-report/el-salvador/san-salvador/476",
+   "nota": "Reporte de un padre (sep-2025): ~$4,500/año; lunes extendido opcional ~$880; sin guardería antes o después de clases.",
+   "verificado": true
+  },
+  {
+   "n": "Acton Academy & Montessori El Salvador",
+   "zona": "Ciudad Merliot (Antiguo Cuscatlán/Santa Tecla)",
+   "edades": "No comprobado",
+   "colegiatura_anual_usd": null,
+   "inscripcion_usd": null,
+   "minutos_desde_san_blas": null,
+   "acreditacion": "No comprobada",
+   "url": "https://expatexchange.com/rgnet/21777/41/acton-academy--montessori-el-salvador",
+   "nota": "Solo listado en directorio; precio y edades no comprobados.",
+   "verificado": false
+  },
+  {
+   "n": "Preescolar bilingüe en la costa (El Tunco / El Zonte / Surf City)",
+   "zona": "Costa de La Libertad",
+   "edades": "",
+   "colegiatura_anual_usd": null,
+   "inscripcion_usd": null,
+   "minutos_desde_san_blas": null,
+   "acreditacion": "",
+   "url": "",
+   "nota": "No encontré ninguno confirmado. Expat Exchange lista 'Cefas School' y 'Panamerican School' bajo El Zonte, pero sin dirección; preguntar en grupos de padres locales.",
+   "verificado": false
+  }
+ ],
+ "lo_que_no_pude_comprobar": [
+  "La lista oficial de tratados del SAT (usé la de PwC): confirmar en sat.gob.mx que no hay tratado con El Salvador.",
+  "Si el sueldo por trabajo remoto hecho físicamente en El Salvador cuenta como «fuente extranjera» exenta tras la reforma de 2024 o como ingreso local.",
+  "Si la Convención Multilateral de la OCDE basta para librar a El Salvador de la regla de 5 años del régimen fiscal preferente (art. 9 CFF).",
+  "Las tarifas de la DGME vigentes en 2026 (los instructivos F-08 y F-23 son de 2022) y el costo del carné de residente.",
+  "El costo de la prórroga de turista (USD 25): el PDF oficial F-44 no abrió.",
+  "Colegiatura 2026-27 del Colegio Maya (no la publica; solo hay un dato de 2021 de bachillerato: $5,943/año) y si tiene transporte desde la costa.",
+  "Cuotas 2026-27 de preescolar en Escuela Americana, ABC y Colegio Internacional de San Salvador (solo hay cifras de bachillerato de 2021).",
+  "Tiempo real de San Blas al Colegio Maya, a Diagnóstico Escalón, a Walmart Santa Tecla o PriceSmart en hora pico (no pude medir en mapas; las guías dan 45 min a 1.5 h de El Tunco a San Salvador).",
+  "Algún preescolar o kínder bilingüe en El Tunco, El Zonte o Surf City con dirección y precio.",
+  "Mapa oficial de evacuación por tsunami de El Tunco/San Blas y si hay sirenas funcionando en esa costa."
+ ]
+}

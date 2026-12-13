@@ -43,10 +43,10 @@ Arriba de la página hay un selector **Solo · Pareja · Familia**. Al cambiarlo
 
 | | 🧍 [Solo](https://nomada.capitaltorreon.com/?para=solo) | 👫 [Pareja](https://nomada.capitaltorreon.com/?para=pareja) | 👨‍👩‍👧 [Familia con niña de 5](https://nomada.capitaltorreon.com/?para=familia) |
 |---|---|---|---|
-| **Roatán**, al mes | USD 2,799 | USD 3,305 | USD 4,847 |
-| **El Salvador**, al mes | USD 3,413 | USD 3,745 | USD 5,009 |
+| **Roatán**, al mes | USD 2,899 | USD 3,505 | USD 5,147 |
+| **El Salvador**, al mes | USD 3,513 | USD 3,945 | USD 5,309 |
 
-Cada total incluye casa, luz, súper, coche, Starlink, limpieza (o empleada de planta en el caso de la familia) y dos viajes al año a Torreón. El colegio solo se suma con la niña; en El Salvador no está incluido porque el Colegio Maya no publica su colegiatura. En la página cada cifra viene desglosada y se puede ver en pesos.
+Cada total incluye casa, luz, súper, coche, Starlink, limpieza (o empleada de planta en el caso de la familia), seguro médico y dos viajes al año a Torreón. El colegio solo se suma con la niña; en El Salvador no está incluido porque el Colegio Maya no publica su colegiatura. En la página cada cifra viene desglosada y se puede ver en pesos.
 
 ---
 
@@ -75,6 +75,7 @@ San Juan del Sur y Popoyo (Nicaragua) quedaron fuera porque la aduana decomisa e
 - 🏆 **[Ranking ajustable](https://nomada.capitaltorreon.com/#ranking)**: siete criterios con su porqué. Mueve los pesos o elige *Equilibrado*, *Manda el paraíso* o *Familia primero*.
 - 🗺️ **[Mapa con satélite](https://nomada.capitaltorreon.com/#mapa)**: cada destino y cada casa, para ver la vista antes de pedir informes.
 - 🌴 **[Destino por destino](https://nomada.capitaltorreon.com/#destinos)**: luz, seguridad, salud, residencia, colegios, buceo y agencias de renta.
+- 🔍 **[Lo que no habías preguntado](https://nomada.capitaltorreon.com/#faltaba)**: 52 preguntas sobre El Tunco · San Blas con respuesta y fuente: cortes de luz, tsunami, el mar y la niña, residencia, impuestos en México, el peso contra el dólar, hospitales, dengue, colegio, el perro en avión y más.
 - 🧮 **[Cotización](https://nomada.capitaltorreon.com/#cotizacion)**: el mes, la llegada, el primer año y del segundo año en adelante, en dólares o en pesos.
 - 🧑‍🍳 **[Servicios de la casa](https://nomada.capitaltorreon.com/#servicios)**: chef, limpieza, chofer, súper y alberca en Roatán y El Tunco · San Blas: 44 opciones con su precio y liga. Lo que marques se suma a la cotización.
 - 🔎 **[Todas las casas](https://nomada.capitaltorreon.com/#todas)**: filtra por precio, renta larga, respaldo de luz o «me caben».

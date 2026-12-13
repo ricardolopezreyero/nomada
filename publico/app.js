@@ -80,6 +80,7 @@
       q.paquetes
         ? (() => { const sel = q.paquetes.filter((x) => seleccion(id, e).includes(x.id)); return { id: "ayuda", v: sel.reduce((s, x) => s + precioPaq(x, e), 0), est: true, nota: sel.length ? sel.map((x) => x.corto || x.n).join(", ") : "ninguno elegido", srv: true }; })()
         : { id: "ayuda", v: escala(q.ayuda, "ayuda"), est: est(q.ayuda) || e.id !== "familia", nota: F.ayuda_txt[e.id] },
+      { id: "seguro", v: D.cotizacion.seguro ? D.cotizacion.seguro[e.id] : null, est: true, nota: D.cotizacion.seguro?.nota },
       { id: "viajes", v: n(q.vuelo_pp) * p * 2 / 12, est: true },
     ];
     const mes = filas.reduce((s, x) => s + (x.v || 0), 0);
@@ -298,7 +299,7 @@
     const nombre = nombreRenglon();
     const etiquetaRenta = `Renta · ${c.casa ? `<a href="${esc(c.casa.url)}" target="_blank" rel="noopener">${esc(c.casa.n)}</a> (${c.casa.rec} rec.)` : "casa"}`;
     $("[data-cot-tabla]").innerHTML = `<table class="tabla"><tbody>
-      ${c.filas.map((x) => `<tr><td>${x.id === "renta" ? etiquetaRenta : x.srv ? '<a href="#servicios" data-ir-servicios="' + esc(aj.cotDestino) + '">Servicios de la casa</a>' : esc(nombre[x.id])}${x.id === "ayuda" && x.v != null ? `<span class="est">${esc(x.nota)}</span>` : ""}${x.id === "viajes" ? `<span class="est">${e.personas} ${e.personas === 1 ? "boleto" : "boletos"} redondos × 2</span>` : ""}${x.est && x.v != null && !x.cero ? '<span class="est">estimación</span>' : ""}${x.cero ? '<span class="est">no aplica</span>' : ""}</td><td>${x.v == null ? '<span class="falta">sin dato publicado</span>' : dinero(x.v)}</td></tr>`).join("")}
+      ${c.filas.map((x) => `<tr><td>${x.id === "renta" ? etiquetaRenta : x.srv ? '<a href="#servicios" data-ir-servicios="' + esc(aj.cotDestino) + '">Servicios de la casa</a>' : esc(nombre[x.id])}${x.id === "ayuda" && x.v != null ? `<span class="est">${esc(x.nota)}</span>` : ""}${x.id === "seguro" && x.nota ? `<span class="est">${esc(x.nota)}</span>` : ""}${x.id === "viajes" ? `<span class="est">${e.personas} ${e.personas === 1 ? "boleto" : "boletos"} redondos × 2</span>` : ""}${x.est && x.v != null && !x.cero && x.id !== "seguro" ? '<span class="est">estimación</span>' : ""}${x.cero ? '<span class="est">no aplica</span>' : ""}</td><td>${x.v == null ? '<span class="falta">sin dato publicado</span>' : dinero(x.v)}</td></tr>`).join("")}
       <tr class="total"><td>Al mes</td><td>${dinero(c.mes)}</td></tr>
       <tr class="sub"><td>Al llegar: depósito (${n(c.q.deposito_meses)} ${n(c.q.deposito_meses) === 1 ? "mes" : "meses"}${est(c.q.deposito_meses) ? ", supuesto" : ""}) ${dinero(c.dep)}, batería ${dinero(c.bat)}, trámite ${c.tram == null ? "por cotizar" : dinero(c.tram)} y vuelo de ida ${dinero(c.ida)}</td><td>${dinero(c.unica)}</td></tr>
       <tr class="sub"><td>Primer año completo</td><td>${dinero(c.anio)}</td></tr>
@@ -352,6 +353,42 @@
     </tbody></table>`;
   }
 
+  // ---------- lo que no habías preguntado ----------
+  const TONOS = { mal: "Puede tumbar el plan", ojo: "Cuesta o complica", bien: "A favor" };
+  const TEMAS = { impuestos: "Impuestos", residencia: "Residencia", dinero: "Dinero", mascota: "Mascota", coche: "Coche", mudanza: "Mudanza", vuelos: "Vuelos", tramites: "Trámites", seguro: "Seguro médico", temblores: "Temblores", tsunami: "Tsunami", lluvias: "Lluvias", "luz-internet": "Luz e internet", agua: "Agua", salud: "Salud", mar: "El mar", colegio: "Colegio", vida: "Vida diaria", seguridad: "Seguridad", clima: "Clima" };
+  function pintarFaltaba() {
+    const caja = $("#faltaba"); if (!caja) return;
+    const ds = orden().map((x) => x.d).filter((d) => d.preguntas?.length);
+    caja.hidden = !ds.length; if (!ds.length) return;
+    const d = ds.find((x) => x.id === aj.falDestino) || ds[0];
+    const f = aj.falFiltro || "";
+    const lista = [...d.preguntas].sort((a, b) => (a.destacada ?? 999) - (b.destacada ?? 999) || "mal ojo bien".indexOf(a.tono) - "mal ojo bien".indexOf(b.tono));
+    const TOPE = 12;
+    const cuenta = (k) => lista.filter((p) => p.tono === k).length;
+    $("[data-fal-ceja]").textContent = `${d.nombre}, a fondo`;
+    $("[data-fal-filtros]").innerHTML = (ds.length > 1 ? ds.map((x) => `<button class="chip ${x.id === d.id ? "activo" : ""}" data-fal-destino="${x.id}">${esc(x.nombre)}</button>`).join("") + '<span style="width:12px"></span>' : "")
+      + [["", "Todo"], ["mal", TONOS.mal], ["ojo", TONOS.ojo], ["bien", TONOS.bien]].map(([k, n]) => `<button class="chip ${f === k ? "activo" : ""}" data-fal-filtro="${k}">${n}${k ? ` · ${cuenta(k)}` : ""}</button>`).join("");
+    $("[data-fal-resumen]").innerHTML = `${lista.length} preguntas que tocaba hacer antes de mudarse (arriba, las que más pesan): <b class="mal">${cuenta("mal")} pueden tumbar el plan</b>, <b class="ojo">${cuenta("ojo")} cuestan o complican</b> y <b class="bien">${cuenta("bien")} juegan a favor</b>.`;
+    const filtradas = lista.filter((p) => !f || p.tono === f);
+    const visibles = f || aj.falTodas ? filtradas : filtradas.slice(0, TOPE);
+    $("[data-fal-lista]").innerHTML = visibles.map((p) => {
+      const c = p.costo_usd || {};
+      const costo = [c.una_vez ? `${dinero(c.una_vez)} una vez` : "", c.al_mes ? `${dinero(c.al_mes)} al mes` : ""].filter(Boolean).join(" · ");
+      return `<article class="fal ${esc(p.tono)}">
+        <div class="tema"><span>${esc(TEMAS[p.tema] || p.tema)}</span><span class="tono ${esc(p.tono)}">${TONOS[p.tono] || ""}</span></div>
+        <h3>«${esc(p.pregunta)}»</h3>
+        <p>${esc(p.respuesta)}</p>
+        ${p.dato_clave ? `<div class="clave">${esc(p.dato_clave)}</div>` : ""}
+        ${costo ? `<div class="costo">${costo}${c.nota ? ` · <span style="font-weight:500;color:var(--tinta2)">${esc(c.nota)}</span>` : ""}</div>` : ""}
+        ${p.que_hacer ? `<div class="hacer"><b>Qué hacer:</b> ${esc(p.que_hacer)}</div>` : ""}
+        ${(p.fuentes || []).length ? `<div class="fuentes">${p.fuentes.filter((x) => x.url).map((x) => `<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.n || "fuente")}</a>`).join(" · ")}${p.verificado === false ? " · sin comprobar" : ""}</div>` : ""}
+      </article>`;
+    }).join("") + (!f && filtradas.length > TOPE ? `<div class="fal-mas"><button class="boton borde" data-fal-todas>${aj.falTodas ? "Ver solo las 12 que más pesan" : `Ver las ${filtradas.length} preguntas`}</button></div>` : "");
+    const col = d.colegios_fondo || [];
+    $("[data-fal-colegios]").innerHTML = col.length ? `<h3>Colegios, con precio y distancia</h3><div class="tabla-scroll"><table class="tabla esc"><thead><tr><th>Colegio</th><th>Edades</th><th>Al año</th><th>Inscripción</th><th>Desde San Blas</th></tr></thead><tbody>${col.map((s) => `<tr><td>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.n)}</a>` : esc(s.n)}<small>${esc([s.zona, s.acreditacion].filter(Boolean).join(" · "))}</small>${s.nota ? `<small>${esc(s.nota)}</small>` : ""}</td><td>${esc(s.edades || "—")}</td><td><b>${s.colegiatura_anual_usd ? dinero(s.colegiatura_anual_usd) : "no publica"}</b></td><td>${s.inscripcion_usd ? dinero(s.inscripcion_usd) : "—"}</td><td>${s.minutos_desde_san_blas ? s.minutos_desde_san_blas + " min" : "—"}</td></tr>`).join("")}</tbody></table></div>` : "";
+    if (d.pendiente_preguntas?.length) $("[data-fal-colegios]").innerHTML += `<h3 style="margin-top:26px">No pude comprobar</h3><ul class="pendiente">${d.pendiente_preguntas.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+  }
+
   // ---------- todas las casas ----------
   function pintarCasas() {
     const fd = aj.filtros.destino, fp = +aj.filtros.precio || 0, fl = aj.filtros.larga, fz = aj.filtros.luz, fc = aj.filtros.cabe;
@@ -385,7 +422,7 @@
   function pintarEscenario() {
     $$("[data-escenario]").forEach((b) => b.classList.toggle("activo", b.dataset.escenario === aj.escenario));
     $$("[data-escenario-txt]").forEach((x) => (x.textContent = E().largo));
-    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarCasas();
+    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarFaltaba(); pintarCasas();
   }
   function cambioServicios() { guardar(); pintarPortada(); pintarElegidas(); pintarRanking(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarCasas(); }
   function cambiarEscenario(id) {
@@ -401,6 +438,9 @@
     document.addEventListener("click", (ev) => {
       const t = ev.target;
       const esb = t.closest("[data-escenario]"); if (esb) { cambiarEscenario(esb.dataset.escenario); return; }
+      const fd = t.closest("[data-fal-destino]"); if (fd) { aj.falDestino = fd.dataset.falDestino; guardar(); pintarFaltaba(); return; }
+      if (t.closest("[data-fal-todas]")) { aj.falTodas = !aj.falTodas; guardar(); pintarFaltaba(); if (!aj.falTodas) document.getElementById("faltaba").scrollIntoView(); return; }
+      const ff = t.closest("[data-fal-filtro]"); if (ff) { aj.falFiltro = ff.dataset.falFiltro; guardar(); pintarFaltaba(); return; }
       const sd = t.closest("[data-srv-destino]"); if (sd) { aj.srvDestino = sd.dataset.srvDestino; guardar(); pintarServicios(); return; }
       if (t.closest("[data-srv-reset]")) { if (aj.servicios) delete aj.servicios[aj.srvDestino + ":" + aj.escenario]; cambioServicios(); return; }
       const irs = t.closest("[data-ir-servicios]"); if (irs) { ev.preventDefault(); aj.srvDestino = irs.dataset.irServicios; guardar(); pintarServicios(); document.getElementById("servicios").scrollIntoView(); return; }
@@ -449,7 +489,7 @@
     aj = {
       escenario: D.escenarios.some((x) => x.id === porLiga) ? porLiga : D.escenarios.some((x) => x.id === g.escenario) ? g.escenario : "familia",
       perfil: g.perfil === undefined ? base.id : g.perfil, pesos: { ...base.pesos, ...(g.pesos || {}) }, escala: Number.isInteger(g.escala) ? g.escala : 1,
-      capa: g.capa || "mapa", cotDestino: D.cotizacion.destinos[g.cotDestino] ? g.cotDestino : "roatan", mxn: !!(g.mxn ?? g.cot?.mxn), rentas: g.rentas || {}, servicios: g.servicios || {}, srvDestino: g.srvDestino || "elsalvador",
+      capa: g.capa || "mapa", cotDestino: D.cotizacion.destinos[g.cotDestino] ? g.cotDestino : "roatan", mxn: !!(g.mxn ?? g.cot?.mxn), rentas: g.rentas || {}, servicios: g.servicios || {}, srvDestino: g.srvDestino || "elsalvador", falDestino: g.falDestino || "", falFiltro: g.falFiltro || "",
       filtros: { destino: "", precio: "", larga: false, luz: false, cabe: false, ...(g.filtros || {}) },
     };
     aplicarEscala();

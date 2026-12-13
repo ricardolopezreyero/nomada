@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=5">
 </head>
 <body>
 <!-- RLR -->
@@ -38,6 +38,7 @@
     <a href="#ranking">Ranking</a>
     <a href="#mapa">Mapa</a>
     <a href="#destinos">Destinos</a>
+    <a href="#faltaba">Lo que faltaba</a>
     <a href="#cotizacion">Cotización</a>
     <a href="#servicios">Servicios</a>
     <a href="#todas">Lista</a>
@@ -112,7 +113,17 @@
     <div class="destinos" data-destinos></div>
   </section>
 
-  <section id="cotizacion" class="seccion">
+  <section id="faltaba" class="seccion">
+    <div class="encabezado fila">
+      <div><p class="ceja" data-fal-ceja>El primer lugar, a fondo</p><h2>Lo que no habías preguntado</h2></div>
+      <div class="perfiles" role="group" aria-label="Filtrar" data-fal-filtros></div>
+    </div>
+    <p class="fal-resumen" data-fal-resumen></p>
+    <div class="fal-lista" data-fal-lista></div>
+    <div class="fal-colegios" data-fal-colegios></div>
+  </section>
+
+  <section id="cotizacion" class="seccion fondo">
     <div class="encabezado">
       <p class="ceja" data-cot-sub>Al mes</p>
       <h2>Cotización</h2>
@@ -137,7 +148,7 @@
     </div>
   </section>
 
-  <section id="servicios" class="seccion fondo">
+  <section id="servicios" class="seccion">
     <div class="encabezado fila">
       <div><p class="ceja">Para que la casa se lleve sola</p><h2>Servicios de la casa</h2></div>
       <div class="perfiles" role="group" aria-label="Destino" data-srv-destinos></div>
@@ -148,7 +159,7 @@
     </div>
   </section>
 
-  <section id="todas" class="seccion">
+  <section id="todas" class="seccion fondo">
     <div class="encabezado fila">
       <div><p class="ceja">Liga directa al anuncio</p><h2>Todas las casas</h2></div>
       <div class="filtros">
@@ -163,7 +174,7 @@
     <div class="rejilla" data-rejilla></div>
   </section>
 
-  <section id="firmar" class="seccion fondo">
+  <section id="firmar" class="seccion">
     <div class="encabezado">
       <p class="ceja">Lista para el dueño</p>
       <h2>Antes de firmar</h2>
@@ -185,7 +196,7 @@
 </div>
 
 <script src="lib/leaflet.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=5"></script>
 <script src="https://login.capitaltorreon.com/login.js" data-prefs="nomada_ajustes" defer></script>
 <!-- Ricardo López Reyero · RLR · EYE -->
 </body>

@@ -701,6 +701,10 @@
     "n": "Ayuda en casa"
    },
    {
+    "id": "seguro",
+    "n": "Seguro médico internacional"
+   },
+   {
     "id": "viajes",
     "n": "2 viajes a Torreón al año"
    }
@@ -815,8 +819,8 @@
      2,
      "est"
     ],
-    "tramite": 260,
-    "tramite_txt": "F8 por 2 años: USD 260 por persona",
+    "tramite": 265,
+    "tramite_txt": "Residencia de rentista (F8): USD 140 el primer año y 125 la prórroga, por persona. Piden una renta del exterior de unos USD 1,635 al mes.",
     "casas": {
      "solo": "Rancho Playa El Tunco",
      "pareja": "Rancho Playa El Tunco",
@@ -1009,10 +1013,16 @@
    "bateria": [
     800,
     "est",
-    "Batería portátil de 1 kWh: aguanta tu jornada con Starlink Mini y laptop"
+    "Batería portátil de 1 kWh: unas 6 a 8 h de Starlink y laptop. Si la zona tiene cortes programados de 9 h, como la costa de La Libertad, pide casa con planta o una batería más grande"
    ]
   },
-  "fuera": "No incluye seguro médico internacional con evacuación aérea: cotízalo aparte, porque en las islas no es opcional."
+  "fuera": "El seguro médico es una estimación (unos USD 100 por persona al mes, sin EE. UU.): no hay tarifas publicadas, hay que cotizarlo con las edades. Conviene que incluya evacuación aérea.",
+  "seguro": {
+   "solo": 100,
+   "pareja": 200,
+   "familia": 300,
+   "nota": "sin EE. UU.; estimación por cotizar con Cigna Global o Bupa"
+  }
  },
  "antes_de_firmar": [
   "Que te manden por escrito una prueba de velocidad hecha en la casa y la marca de su respaldo de luz (planta, solar o batería) y cuántas horas aguanta.",
@@ -1022,7 +1032,11 @@
   "Oficina con puerta y aire acondicionado, lejos del ruido de la calle.",
   "Barandales y alberca con reja si va a vivir ahí una niña.",
   "Visitar el colegio y pedir colegiatura, cupo y horario por escrito.",
-  "Probar 2 o 3 meses antes de firmar por años."
+  "Probar 2 o 3 meses antes de firmar por años.",
+  "Si la casa está frente al mar, dónde queda la ruta para subir a la loma en caso de tsunami.",
+  "Si la casa sigue con luz cuando DELSUR corta 9 horas: qué aparatos aguanta la planta o las baterías.",
+  "Cisterna y bomba: cuántos días de agua aguanta si ANDA corta.",
+  "Mallas en ventanas y mosquiteros por el dengue."
  ],
  "escenarios": [
   {
