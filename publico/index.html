@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="lib/leaflet.css">
-<link rel="stylesheet" href="estilo.css?v=6">
+<link rel="stylesheet" href="estilo.css?v=7">
 </head>
 <body>
 <!-- RLR -->
@@ -38,6 +38,7 @@
     <a href="#ranking">Ranking</a>
     <a href="#mapa">Mapa</a>
     <a href="#buceo">Buceo</a>
+    <a href="#llegar">Vuelos</a>
     <a href="#destinos">Destinos</a>
     <a href="#faltaba">Lo que faltaba</a>
     <a href="#cotizacion">Cotización</a>
@@ -163,7 +164,14 @@
     </div>
   </section>
 
-  <section id="servicios" class="seccion fondo">
+  <section id="llegar" class="seccion fondo">
+    <div class="encabezado fila">
+      <div><p class="ceja">Vuelos y puntos</p><h2>Cómo llegar</h2></div>
+    </div>
+    <div class="llegar" data-llegar></div>
+  </section>
+
+  <section id="servicios" class="seccion">
     <div class="encabezado fila">
       <div><p class="ceja">Para que la casa se lleve sola</p><h2>Servicios de la casa</h2></div>
       <div class="perfiles" role="group" aria-label="Destino" data-srv-destinos></div>
@@ -174,7 +182,7 @@
     </div>
   </section>
 
-  <section id="todas" class="seccion">
+  <section id="todas" class="seccion fondo">
     <div class="encabezado fila">
       <div><p class="ceja">Liga directa al anuncio</p><h2>Todas las casas</h2></div>
       <div class="filtros">
@@ -189,7 +197,7 @@
     <div class="rejilla" data-rejilla></div>
   </section>
 
-  <section id="firmar" class="seccion fondo">
+  <section id="firmar" class="seccion">
     <div class="encabezado">
       <p class="ceja">Lista para el dueño</p>
       <h2>Antes de firmar</h2>
@@ -211,7 +219,7 @@
 </div>
 
 <script src="lib/leaflet.js"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 <script src="https://login.capitaltorreon.com/login.js" data-prefs="nomada_ajustes" defer></script>
 <!-- Ricardo López Reyero · RLR · EYE -->
 </body>

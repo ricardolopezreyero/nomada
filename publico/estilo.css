@@ -286,6 +286,30 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;margin:0
 .tabla.esc td .ver-mapa{border:0;background:none;color:var(--laguna);font-weight:600;cursor:pointer;padding:0;font-size:13px}
 .elegida .buceo-linea{font-size:14.5px;color:var(--tinta2);background:#eaf6fb;border-radius:12px;padding:8px 12px;margin:2px 0 12px}
 .elegida .buceo-linea b{color:var(--mar)}
+/* cómo llegar */
+.llegar{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
+.ll-resumen{font-size:18px;margin:0;color:var(--tinta2)}
+.ll-rutas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.ll-ruta{background:#fff;border:1px solid var(--linea);border-radius:18px;padding:16px 18px}
+.ll-ruta h3{margin:0 0 10px;font-size:20px}
+.ll-ruta ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.ll-ruta li{display:grid;grid-template-columns:62px 1fr;gap:10px;font-size:15px}
+.ll-ruta li small{display:block;color:var(--tinta2);font-size:13.5px}
+.ll-dia{font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--laguna);padding-top:3px}
+.ll-hora{color:var(--mar);font-weight:700;white-space:nowrap}
+.ll-precio{color:var(--mar)!important;font-weight:600}
+.ll-noche{background:#f3f0ea;border-radius:10px;padding:6px 8px;color:var(--tinta2)}
+.ll-caminos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px}
+.ll-camino ol,.ll-camino ul{margin:4px 0;padding-left:20px;font-size:14.5px;color:var(--tinta2);display:flex;flex-direction:column;gap:4px}
+.ll-prog{font-weight:600;color:var(--mar)!important}
+.ll-meses{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0}
+.ll-meses div{background:#eaf6fb;border-radius:12px;padding:8px 10px;font-size:13.5px}
+.ll-meses b{display:block;font-size:13px}
+.ll-camino details{font-size:14px;color:var(--tinta2)}
+.ll-camino summary{cursor:pointer;font-weight:600}
+.ll-camino a{font-weight:600}
+@media (max-width:1380px){ .menu a[href="#destinos"],.menu a[href="#todas"]{display:none} }
+@media (max-width:1280px){ .menu a[href="#faltaba"],.menu a[href="#servicios"]{display:none} }
 /* lo que faltaba */
 .fal-resumen{max-width:1200px;margin:-14px auto 22px;color:var(--tinta2);font-size:16px}
 .fal-resumen b.bien{color:var(--laguna)} .fal-resumen b.ojo{color:#b7791f} .fal-resumen b.mal{color:var(--coral)}

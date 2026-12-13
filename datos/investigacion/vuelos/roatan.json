@@ -1,0 +1,28 @@
+{
+  "titulo": "Torreón → Dallas → Roatán",
+  "resumen": "Una sola aerolínea, American, de Torreón a Roatán. No se conecta el mismo día: se duerme una noche en Dallas de ida y otra de regreso.",
+  "ida": [
+    {"dia": "Día 1", "de": "Torreón", "a": "Dallas", "hora": "12:32 → 14:35", "detalle": "American Eagle, Embraer 175, todos los días. Trae cabina delantera (Business).", "precio": "Turista USD 504–545 · Business USD 769 sencillo"},
+    {"dia": "Noche", "txt": "Dormir en Dallas. El hotel del aeropuerto evita salir: el Grand Hyatt DFW está dentro de la terminal D."},
+    {"dia": "Día 2", "de": "Dallas", "a": "Roatán", "hora": "11:40 → 14:55", "detalle": "American AA 377, Boeing 737 con primera clase. Miércoles y sábado de enero a marzo de 2027; en abril y septiembre solo sábado.", "precio": "Turista USD 378–459 sencillo"}
+  ],
+  "regreso": [
+    {"dia": "Día 1", "de": "Roatán", "a": "Dallas", "hora": "15:59 → 19:45", "detalle": "American, directo.", "precio": "Turista USD 534 sencillo"},
+    {"dia": "Noche", "txt": "Dormir en Dallas."},
+    {"dia": "Día 2", "de": "Dallas", "a": "Torreón", "hora": "9:36 → 11:52", "detalle": "American Eagle, todos los días.", "precio": "Turista USD 501 sencillo"}
+  ],
+  "precios": [
+    {"cuando": "Enero 2027", "turista": 1298, "business": 2917},
+    {"cuando": "Septiembre 2027 (temporada baja)", "turista": 1150, "business": 2543}
+  ],
+  "precios_nota": "Redondo por persona, Torreón–Roatán vía Dallas en un solo boleto, Google Flights consultado el 12-dic-2026. La niña paga casi tarifa de adulto.",
+  "sin_dormir": "Para llegar el mismo día hay que salir de Monterrey: MTY 8:08 → Dallas → Roatán 14:55 con American, o MTY 6:30 → Houston → Roatán 12:24 con United.",
+  "otras": "Si no hay vuelo desde Dallas ese día: Miami–Roatán (American, diario, 12:05 → 13:29), Houston–Roatán (United, 9:35 → 12:24) o Atlanta–Roatán (Delta, 11:05 → 13:30). Ni Copa ni Avianca vuelan a Roatán.",
+  "visa": "Los tres necesitan visa de turista de EE. UU. (B1/B2), la niña también: al dormir en Dallas se pasa migración y México no entra sin visa.",
+  "caminos": [
+    {"id": "aa", "et": "El camino vía Dallas", "tarjeta": "INVEX AAdvantage World Elite", "programa": "AAdvantage de American", "pasos": ["Sacar la INVEX AAdvantage World Elite: lanzada en sep-2026, es la tarjeta de American que se emite hoy en México.", "Toda compra suma millas AAdvantage: 1 por dólar, 4 por dólar en American y hoteles participantes. Bono de bienvenida: 25,000 millas.", "Canjear en aa.com el vuelo Torreón → Dallas → Roatán, de preferencia en primera."], "datos": ["Anualidad: sin costo el primer año; MXN 7,000 desde el segundo (Rankia, 2-dic-2026)", "Salas VIP LoungeKey", "Las millas de American cuestan según la fecha: desde 10,000 en turista y desde 20,000 en primera, por persona y sencillo. Es el piso; en temporada alta suele costar más."], "meses": {"turista": [7, 14], "primera": [19, 38]}, "calculo": "MXN 100,000 al mes ≈ USD 5,020 ≈ 5,020 millas al mes. Redondo de 3 en primera al piso: 120,000 millas − 25,000 de bono = 95,000 → 19 meses. En turista: 60,000 − 25,000 = 35,000 → 7 meses.", "url": "https://www.invextarjetas.com.mx/"},
+    {"id": "united", "et": "El que más millas da", "tarjeta": "Banorte United Universe", "programa": "MileagePlus de United", "pasos": ["Sacar la Banorte United Universe (Visa Infinite).", "Toda compra suma 3 millas por dólar (4 en United), más 4,500 millas por trimestre y 35,000 de bienvenida al gastar USD 2,500 en tres meses.", "Volar con United por Houston. United no vuela a Torreón: se sale de Monterrey y se llega a Roatán el mismo día, sin dormir en Dallas."], "datos": ["Anualidad: MXN 5,800 + IVA (folleto oficial de Banorte)", "Hasta 2 maletas documentadas gratis para el titular y sus acompañantes en la misma reserva", "Abordaje y documentación preferentes (Premier Access)", "United cobra unas 30,000–40,000 millas por persona sencillo en Business y unas 15,000 en turista. Es una referencia de terceros: hay que cotizarlo en united.com."], "meses": {"turista": [4, 7], "primera": [11, 20]}, "calculo": "MXN 100,000 al mes ≈ USD 5,020 × 3 = 15,060 millas, más 1,500 al mes del bono trimestral ≈ 16,560. Redondo de 3 en Business a 35,000 por persona y tramo: 210,000 − 35,000 de bono = 175,000 → 11 meses. En turista: 90,000 − 35,000 = 55,000 → 4 meses.", "url": "https://www.banorte.com/dam/jcr:75d0e183-4c95-418a-9781-26420f8f8627/Folleto%20United_Universe%20oct26.pdf"}
+  ],
+  "descartado": "Avios de British Airways o Iberia también sirven para volar American, pero cobran por tramo: 70,500 Avios por persona sencillo en primera, unos 423,000 el redondo de tres. Amex México da 1 punto por dólar, y BBVA pasa a Iberia a 2.6 puntos por Avio. Tarda años.",
+  "nota": "Es información para comparar, no asesoría financiera. Los precios en millas cambian a diario; aa.com no dejó consultarlos automáticamente."
+}

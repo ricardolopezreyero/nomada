@@ -433,6 +433,27 @@
     return partes.length ? `<div class="buceo-linea">🤿 ${partes.join(" · ")} <a href="#buceo" data-ir-buceo="${destId}">ver buceo</a></div>` : "";
   }
 
+  // ---------- cómo llegar: vuelos y puntos ----------
+  function pintarLlegar() {
+    const caja = $("#llegar"); if (!caja) return;
+    const d = D.destinos.find((x) => x.llegar); caja.hidden = !d; if (!d) return;
+    const L2 = d.llegar, e = E(), p = e.personas;
+    const tramo = (x) => x.txt ? `<li class="ll-noche"><span class="ll-dia">${esc(x.dia)}</span><span>🌙 ${esc(x.txt)}</span></li>` : `<li><span class="ll-dia">${esc(x.dia)}</span><span><b>${esc(x.de)} → ${esc(x.a)}</b> <span class="ll-hora">${esc(x.hora)}</span><small>${esc(x.detalle)}</small><small class="ll-precio">${esc(x.precio)}</small></span></li>`;
+    const mesesTxt = (m) => `${m[0]} meses gastando MXN 100,000 al mes · ${m[1]} con MXN 50,000`;
+    $("[data-llegar]").innerHTML = `
+      <p class="ll-resumen"><b>${esc(d.nombre)}:</b> ${esc(L2.resumen)}</p>
+      <div class="ll-rutas">
+        <div class="ll-ruta"><h3>Ida</h3><ol>${L2.ida.map(tramo).join("")}</ol></div>
+        <div class="ll-ruta"><h3>Regreso</h3><ol>${L2.regreso.map(tramo).join("")}</ol></div>
+      </div>
+      <div class="tabla-scroll"><table class="tabla esc"><thead><tr><th>Redondo Torreón–Roatán</th><th>Turista</th><th>Business</th></tr></thead><tbody>${L2.precios.map((x) => `<tr><td>${esc(x.cuando)}<small>${p === 1 ? "1 persona" : p + " personas"}</small></td><td><b>${dinero(x.turista * p)}</b>${p > 1 ? `<small>${dinero(x.turista)} c/u</small>` : ""}</td><td><b>${dinero(x.business * p)}</b>${p > 1 ? `<small>${dinero(x.business)} c/u</small>` : ""}</td></tr>`).join("")}</tbody></table></div>
+      <p class="nota-mapa" style="margin:0">${esc(L2.precios_nota)}</p>
+      <div class="bu-nota"><b>Visa:</b> ${esc(L2.visa)}<br><b>Sin dormir en Dallas:</b> ${esc(L2.sin_dormir)}<br><b>Plan B:</b> ${esc(L2.otras)}</div>
+      <h3 class="sub">Con puntos: qué tarjeta sacar</h3>
+      <div class="ll-caminos">${L2.caminos.map((c) => `<div class="bu-sel ll-camino"><span class="et">${esc(c.et)}</span><h3>${esc(c.tarjeta)}</h3><p class="ll-prog">${esc(c.programa)}</p><ol>${c.pasos.map((x) => `<li>${esc(x)}</li>`).join("")}</ol><ul>${c.datos.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><div class="ll-meses"><div><b>Turista para 3, redondo</b><span>${mesesTxt(c.meses.turista)}</span></div><div><b>Primera/Business para 3, redondo</b><span>${mesesTxt(c.meses.primera)}</span></div></div><details><summary>Cómo lo calculé</summary><p>${esc(c.calculo)}</p></details><a href="${esc(c.url)}" target="_blank" rel="noopener">Ver la tarjeta</a></div>`).join("")}</div>
+      <div class="bu-nota"><b>Lo que descarté:</b> ${esc(L2.descartado)}<br><small>${esc(L2.nota)}</small></div>`;
+  }
+
   // ---------- lo que no habías preguntado ----------
   const TONOS = { mal: "Puede tumbar el plan", ojo: "Cuesta o complica", bien: "A favor" };
   const TEMAS = { impuestos: "Impuestos", residencia: "Residencia", dinero: "Dinero", mascota: "Mascota", coche: "Coche", mudanza: "Mudanza", vuelos: "Vuelos", tramites: "Trámites", seguro: "Seguro médico", temblores: "Temblores", tsunami: "Tsunami", lluvias: "Lluvias", "luz-internet": "Luz e internet", agua: "Agua", salud: "Salud", mar: "El mar", colegio: "Colegio", vida: "Vida diaria", seguridad: "Seguridad", clima: "Clima" };
@@ -502,7 +523,7 @@
   function pintarEscenario() {
     $$("[data-escenario]").forEach((b) => b.classList.toggle("activo", b.dataset.escenario === aj.escenario));
     $$("[data-escenario-txt]").forEach((x) => (x.textContent = E().largo));
-    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarFaltaba(); pintarBuceo(); pintarBuceoMapa(); pintarCasas();
+    pintarPortada(); pintarElegidas(); pintarPesos(); pintarRanking(); pintarCasasMapa(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarFaltaba(); pintarBuceo(); pintarBuceoMapa(); pintarLlegar(); pintarCasas();
   }
   function cambioServicios() { guardar(); pintarPortada(); pintarElegidas(); pintarRanking(); pintarDestinos(); pintarCotiza(); pintarServicios(); pintarCasas(); }
   function cambiarEscenario(id) {
