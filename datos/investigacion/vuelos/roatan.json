@@ -382,6 +382,71 @@
         "Folleto Banorte United Universe (oct-2026)",
         "https://www.banorte.com/dam/jcr:75d0e183-4c95-418a-9781-26420f8f8627/Folleto%20United_Universe%20oct26.pdf"
       ]
-    ]
+    ],
+    "con140": {
+      "titulo": "Con MXN 140,000 al mes en la Horizon, para una persona",
+      "resumen": "MXN 140,000 al mes ≈ USD 7,035 × 2 = 14,070 puntos al mes. Al año: 168,840 + 30,000 del bono anual (pasas de MXN 750,000) = 198,840 puntos. El primer año suma 30,000 de bienvenida: 228,840. Además: un boleto 2x1 y 2 ascensos a Premier al año.",
+      "columnas": [
+        "Viaje redondo",
+        "Ruta",
+        "Efectivo (turista · Premier)",
+        "Puntos (turista · Premier)",
+        "Viajes al año (turista · Premier)",
+        "Meses para uno en Premier"
+      ],
+      "filas": [
+        [
+          "Torreón ↔ Ciudad de México",
+          "4–5 vuelos diarios, directo",
+          "MXN 2,477 · 4,101",
+          "11,300 · 18,600",
+          "17.6 · 10.7",
+          "1.1"
+        ],
+        [
+          "Torreón ↔ Querétaro",
+          "vía Ciudad de México, 4 h 30 min a 7 h",
+          "MXN 3,919 · 5,867",
+          "17,800 · 26,700",
+          "11.2 · 7.4",
+          "1.6"
+        ],
+        [
+          "Torreón ↔ Cancún",
+          "vía Ciudad de México, unas 5 h 30 min",
+          "MXN 3,231 · 6,085",
+          "14,700 · 27,700",
+          "13.5 · 7.2",
+          "1.7"
+        ],
+        [
+          "Torreón ↔ Bogotá, Colombia",
+          "vía Ciudad de México, unas 7 h 45 min",
+          "MXN 9,339 · 16,014",
+          "42,400 · 72,800",
+          "4.7 · 2.7",
+          "4.4"
+        ],
+        [
+          "Torreón ↔ Roatán (hasta San Pedro Sula)",
+          "vía Ciudad de México; el vuelo corto a Roatán, USD 93 por tramo, aparte",
+          "MXN 12,268 · 15,575",
+          "55,800 · 70,800",
+          "3.6 · 2.8",
+          "4.3"
+        ]
+      ],
+      "mezcla": "Un año de ejemplo con 198,840 puntos: 6 viajes Torreón–Ciudad de México en Premier (unos 111,600) + Cancún en Premier (27,700) + Bogotá en turista (42,400) = 181,700, y sobran unos 17,000. El 2x1 y los ascensos van aparte.",
+      "nota": "Puntos estimados con el precio en efectivo de Google Flights (enero–febrero 2027) a MXN 0.22 por punto. Si Aeroméxico cobra al valor bajo (MXN 0.16), cada viaje cuesta unos 37 % más puntos; al alto (0.26), unos 15 % menos. Viajes al año: cuántos de ese mismo viaje alcanzan con los puntos de un año."
+    },
+    "debito": {
+      "titulo": "¿Y la débito?",
+      "texto": [
+        "Las tarjetas Santander Aeroméxico, crédito y débito, dejaron de dar puntos el 1 de julio de 2026, cuando terminó el convenio (varias fuentes lo reportan; confírmalo en tu estado de cuenta). Los puntos que ya tenías siguen en tu cuenta Aeroméxico Rewards.",
+        "La débito que da puntos hoy es la Cuenta Inbursa Aeroméxico (Mastercard Platinum): 1.2 puntos por dólar (2.4 en Aeroméxico) con tope de 3,000 puntos al mes, 7,500 de bienvenida y 7,500 al año, maleta documentada y de mano sin costo, SkyPriority, Salón Premier y Priority Pass. Comisión de administración: MXN 349 con IVA. Apertura desde MXN 1,000.",
+        "Si todo el gasto va a la Horizon, la débito casi no suma: solo da puntos de lo que pagues con ella. Su ventaja real sería tener la cuenta en el mismo banco para pagar la Horizon, y la maleta documentada gratis."
+      ],
+      "url": "https://www.inbursa.com/sites/gfi/cuenta-aeromexico"
+    }
   }
 }
