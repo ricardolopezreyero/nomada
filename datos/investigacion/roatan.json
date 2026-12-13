@@ -460,8 +460,8 @@
   {
    "nombre": "Casa Seaclusion (casa completa, 2 niveles)",
    "zona": "Sandy Bay, lado de playa",
-   "lat": null,
-   "lng": null,
+   "lat": 16.328604,
+   "lng": -86.569481,
    "tipo": "casa",
    "recamaras": 4,
    "banos": 3,
@@ -476,7 +476,7 @@
    "respaldo_electrico": "planta",
    "internet": "Starlink incluido",
    "mascotas": "a tratar",
-   "distancia_colegio": "Sandy Bay: pocos minutos a BIIS (ubicación exacta no publicada)",
+   "distancia_colegio": "Sandy Bay: pocos minutos a BIIS (ubicación del mapa que publica la propia página)",
    "url": "https://beachrentalsroatan.com/",
    "fotos": [
     "https://beachrentalsroatan.com/wp-content/uploads/2026/02/Hero2.jpg",

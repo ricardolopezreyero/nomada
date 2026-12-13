@@ -1,0 +1,75 @@
+/* RLR · Nómada · mapa de Roatán — Ricardo López Reyero */
+body.ro{height:100dvh;overflow:hidden;display:flex;flex-direction:column;background:var(--mar)}
+.ro-barra{display:flex;align-items:center;gap:14px;padding:10px 16px;background:#fff;border-bottom:1px solid var(--linea);z-index:1000}
+.ro-barra .marca{display:flex!important;font-size:17px;white-space:nowrap}
+.ro-barra h1{font-size:calc(19px*var(--escala));flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--mar)}
+.ro-herr{display:flex;gap:6px;align-items:center}
+.ro-capas{display:flex;gap:6px;margin-right:6px}
+.ro-cuerpo{flex:1;min-height:0;display:grid;grid-template-columns:min(420px,38vw) 1fr}
+.ro-mapa,#mapa-ro{height:100%;min-height:0}
+#mapa-ro{background:#0b3a47}
+.ro-panel{background:var(--arena);border-right:1px solid var(--linea);min-height:0;display:flex;flex-direction:column;position:relative;z-index:900}
+.ro-scroll{overflow:auto;padding:16px;display:flex;flex-direction:column;gap:16px}
+.ro-scroll>*{flex-shrink:0}
+.ro-asa{display:none}
+/* casa */
+.ro-casa{background:#fff;border-radius:18px;overflow:hidden;box-shadow:var(--sombra);border:2px solid var(--sol)}
+.ro-fotos{position:relative;aspect-ratio:16/10;background:#dfe9eb}
+.ro-fotos img{width:100%;height:100%;object-fit:cover;display:block}
+.ro-fotos button{position:absolute;top:50%;transform:translateY(-50%);border:0;background:rgba(0,0,0,.45);color:#fff;width:34px;height:34px;border-radius:50%;font-size:18px;cursor:pointer}
+.ro-fotos .prev{left:8px}.ro-fotos .next{right:8px}
+.ro-fotos .cuenta{position:absolute;bottom:8px;right:10px;background:rgba(0,0,0,.55);color:#fff;font-size:12px;padding:2px 8px;border-radius:999px}
+.ro-casa .cuerpo{padding:12px 16px 14px;display:flex;flex-direction:column;gap:6px}
+.ro-casa .et{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sol)}
+.ro-casa h2{font-size:calc(21px*var(--escala));color:var(--mar)}
+.ro-casa p{margin:0;font-size:calc(14.5px*var(--escala));color:var(--tinta2)}
+.ro-casa .cerca{background:#eaf6fb;border-radius:12px;padding:8px 10px;font-size:calc(14px*var(--escala))}
+.ro-casa .acc{display:flex;gap:10px;flex-wrap:wrap;margin-top:4px}
+.ro-casa .acc a,.ro-casa .acc button{font-weight:600;font-size:14px}
+/* selección */
+.ro-sel{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ro-sel button{all:unset;cursor:pointer;background:#fff;border:1px solid var(--linea);border-radius:14px;padding:9px 11px;display:flex;flex-direction:column;gap:2px}
+.ro-sel button:hover{border-color:var(--laguna)}
+.ro-sel small{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--laguna)}
+.ro-sel b{font-size:calc(14px*var(--escala));color:var(--mar);line-height:1.25}
+.ro-sel span{font-size:12.5px;color:var(--tenue)}
+/* filtros y lista */
+.ro-filtros{display:flex;flex-wrap:wrap;gap:6px}
+.ro-filtros .chip{font-size:13px;padding:5px 11px}
+.ro-lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.ro-lista li{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:10px 12px;display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;cursor:pointer;align-items:start}
+.ro-lista li:hover,.ro-lista li.activo{border-color:var(--laguna);box-shadow:0 0 0 2px rgba(14,124,123,.15)}
+.ro-lista .ico-mapa{grid-row:span 2;margin-top:2px}
+.ro-lista b{font-size:calc(15px*var(--escala));color:var(--tinta)}
+.ro-lista .km{font-weight:700;color:var(--mar);font-size:calc(14px*var(--escala));white-space:nowrap}
+.ro-lista small{grid-column:2 / 4;color:var(--tinta2);font-size:calc(13px*var(--escala))}
+.ro-lista .top{color:var(--sol);font-weight:700}
+.ro-nota{font-size:12.5px;color:var(--tenue);margin:0}
+/* pines */
+.pin-foto{width:64px;height:64px;border-radius:50%;border:4px solid var(--sol);box-shadow:0 4px 16px rgba(0,0,0,.45);background:#fff center/cover no-repeat;position:relative}
+.pin-foto::after{content:"La casa";position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);background:var(--sol);color:var(--mar);font-weight:700;font-size:12px;padding:2px 9px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.pin-otra{width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--laguna2);box-shadow:0 1px 5px rgba(0,0,0,.4)}
+.ro-etq{background:rgba(6,48,58,.82);color:#fff;border:0;border-radius:8px;font-size:11.5px;font-weight:600;padding:2px 7px;box-shadow:none}
+.ro-etq::before{display:none}
+.ro-anillo{background:rgba(255,255,255,.9);color:var(--mar);border:0;font-size:11px;font-weight:700;padding:1px 6px;border-radius:999px;box-shadow:none}
+.ro-anillo::before{display:none}
+.ro-linea{background:var(--sol);color:var(--mar);border:0;font-weight:700;font-size:12.5px;padding:2px 8px;border-radius:999px}
+.ro-linea::before{display:none}
+.leaflet-popup-content .pop img.ro-pop-foto{width:250px;height:150px}
+.leaflet-tooltip.ro-etq{white-space:nowrap}
+.mapa-oculta-etq .ro-etq{display:none}
+@media (max-width:860px){
+  .ro-barra{padding:8px 12px;gap:8px}
+  .ro-barra h1{font-size:16px}
+  .ro-capas{display:none}
+  .ro-cuerpo{grid-template-columns:1fr;grid-template-rows:1fr}
+  .ro-mapa{grid-row:1;grid-column:1}
+  .ro-panel{grid-row:1;grid-column:1;align-self:end;height:46dvh;border-right:0;border-top:1px solid var(--linea);border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25);transition:height .25s}
+  .ro-panel.cerrado{height:118px}
+  .ro-asa{display:block;border:0;background:none;padding:8px 0 2px;cursor:pointer}
+  .ro-asa span{display:block;width:44px;height:5px;border-radius:9px;background:#c9c4b8;margin:0 auto}
+  .ro-scroll{padding:6px 12px 16px}
+  .ro-fotos{aspect-ratio:16/8}
+}
+@media (max-width:420px){ .ro-barra .marca{display:flex!important;font-size:0} .ro-barra .marca span{font-size:22px} }
+.ro-barra .marca span{display:inline!important}

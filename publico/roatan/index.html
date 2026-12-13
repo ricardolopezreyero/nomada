@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- RLR · Nómada · Roatán: la casa y el buceo — Ricardo López Reyero -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roatán · la casa y el buceo · Nómada</title>
+<meta name="description" content="Mapa interactivo de Roatán: la casa propuesta en Sandy Bay y todos los sitios de buceo, pecios, snorkel y escuelas, con su distancia a la casa.">
+<meta name="author" content="Ricardo López Reyero">
+<meta name="rev" content="181218">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nomada.capitaltorreon.com/roatan/">
+<meta property="og:title" content="Roatán · la casa y el buceo">
+<meta property="og:description" content="La casa en Sandy Bay y 30 sitios de buceo alrededor: Bear's Den a 0.9 km, el pecio El Águila a 1 km.">
+<meta property="og:image" content="https://nomada.capitaltorreon.com/fotos/roatan-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06303a">
+<link rel="icon" href="../icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../lib/leaflet.css">
+<link rel="stylesheet" href="../estilo.css?v=10">
+<link rel="stylesheet" href="mapa.css?v=2">
+</head>
+<body class="ro">
+<!-- RLR -->
+<header class="ro-barra">
+  <a class="marca" href="../#buceo" aria-label="Volver a Nómada"><span aria-hidden="true">←</span> Nómada</a>
+  <h1>Roatán · la casa y el buceo</h1>
+  <div class="ro-herr">
+    <div class="ro-capas" role="group" aria-label="Fondo del mapa">
+      <button class="chip" data-capa="satelite">Satélite</button>
+      <button class="chip" data-capa="mapa">Mapa</button>
+    </div>
+    <button class="chip tam" data-tam="-1" aria-label="Letra más chica">A−</button>
+    <button class="chip tam" data-tam="1" aria-label="Letra más grande">A+</button>
+  </div>
+</header>
+<main class="ro-cuerpo">
+  <aside class="ro-panel" data-panel>
+    <button class="ro-asa" data-asa aria-label="Abrir o cerrar la lista"><span></span></button>
+    <div class="ro-scroll">
+      <section class="ro-casa" data-casa></section>
+      <section class="ro-sel" data-sel></section>
+      <div class="ro-filtros" role="group" aria-label="Qué mostrar" data-filtros></div>
+      <ol class="ro-lista" data-lista></ol>
+      <p class="ro-nota" data-nota></p>
+    </div>
+  </aside>
+  <div class="ro-mapa"><div id="mapa-ro" aria-label="Mapa de Roatán con la casa y los sitios de buceo"></div></div>
+</main>
+<script src="../lib/leaflet.js"></script>
+<script src="mapa.js?v=2"></script>
+</body>
+</html>
