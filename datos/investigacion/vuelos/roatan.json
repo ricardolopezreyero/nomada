@@ -440,13 +440,91 @@
       "nota": "Puntos estimados con el precio en efectivo de Google Flights (enero–febrero 2027) a MXN 0.22 por punto. Si Aeroméxico cobra al valor bajo (MXN 0.16), cada viaje cuesta unos 37 % más puntos; al alto (0.26), unos 15 % menos. Viajes al año: cuántos de ese mismo viaje alcanzan con los puntos de un año."
     },
     "debito": {
-      "titulo": "¿Y la débito?",
+      "titulo": "¿Y la débito? La Cuenta Efe",
       "texto": [
-        "Las tarjetas Santander Aeroméxico, crédito y débito, dejaron de dar puntos el 1 de julio de 2026, cuando terminó el convenio (varias fuentes lo reportan; confírmalo en tu estado de cuenta). Los puntos que ya tenías siguen en tu cuenta Aeroméxico Rewards.",
-        "La débito que da puntos hoy es la Cuenta Inbursa Aeroméxico (Mastercard Platinum): 1.2 puntos por dólar (2.4 en Aeroméxico) con tope de 3,000 puntos al mes, 7,500 de bienvenida y 7,500 al año, maleta documentada y de mano sin costo, SkyPriority, Salón Premier y Priority Pass. Comisión de administración: MXN 349 con IVA. Apertura desde MXN 1,000.",
-        "Si todo el gasto va a la Horizon, la débito casi no suma: solo da puntos de lo que pagues con ella. Su ventaja real sería tener la cuenta en el mismo banco para pagar la Horizon, y la maleta documentada gratis."
+        "La que conviene es la Cuenta Efe: no cobra nada si mantienes un saldo promedio de MXN 20,000 y domicilias el pago de la Horizon (sin domiciliar, MXN 40,000). También queda en cero si contratas un Inburplazo Efe. Desde MXN 40,000 de saldo te paga el 40 % de CETES; desde 200,000, el 60 %, y desde 600,000, el 80 %.",
+        "Así quedan una cuenta y dos tarjetas: la Horizon para todo el gasto y los puntos, y la débito Visa de la Efe para efectivo, con retiros sin comisión en cajeros Inbursa, Scotiabank, BanBajío, Banregio y Mifel. La Horizon se paga sola cada mes desde la Efe y nunca genera intereses.",
+        "La débito Aeroméxico no conviene con este plan: cobra MXN 349 al mes fijos y sus puntos salen de lo que pagues con ella, que será casi nada; sus salas y maletas ya te las da la Horizon. La Santander Aeroméxico dejó de dar puntos el 1 de julio de 2026.",
+        "Si llegas a tener más de unos MXN 100,000 quietos, la CT Max paga el 100 % de CETES aunque cobre MXN 319 al mes, y ahí rinde más. Para no pagar comisión, lo que sobre puede ir a un Inburplazo Efe dentro de la misma cuenta. Pregunta en sucursal la tasa del Inburplazo, la comisión de cajeros fuera de México y si la débito de la Efe cobra por compras en dólares.",
+        "Es información para comparar, no asesoría financiera. Montos y tasas de inbursa.com, 13 de diciembre de 2026; rendimientos brutos, antes de impuestos."
       ],
-      "url": "https://www.inbursa.com/sites/gfi/cuenta-aeromexico"
+      "tabla": {
+        "columnas": [
+          "Cuenta",
+          "Apertura",
+          "Comisión al mes",
+          "Cómo queda en cero",
+          "Rendimiento",
+          "Lo demás"
+        ],
+        "filas": [
+          [
+            "Efe · la recomendada",
+            "MXN 15,000",
+            "MXN 139",
+            "Saldo promedio de 40,000, o de 20,000 con la Horizon domiciliada, o con un Inburplazo Efe",
+            "40 % de CETES desde 40,000 · 60 % desde 200,000 · 80 % desde 600,000",
+            "Visa; cajeros sin comisión en 5 bancos; SPEI por internet MXN 5.22"
+          ],
+          [
+            "CT Max",
+            "MXN 100,000 recomendado",
+            "MXN 319",
+            "No se exenta",
+            "100 % de CETES desde el primer peso (6.20 % bruto)",
+            "Chequera; rinde más que la Efe arriba de unos MXN 100,000"
+          ],
+          [
+            "Aeroméxico",
+            "MXN 1,000",
+            "MXN 349",
+            "No se exenta",
+            "80 % de CETES (4.96 % bruto)",
+            "1.2 puntos por dólar (2.4 en Aeroméxico), tope de 3,000 al mes; 7,500 al abrir y 7,500 al año; maleta, Salón Premier, Priority Pass; SPEI sin costo"
+          ],
+          [
+            "Black American Express",
+            "MXN 100,000 recomendado",
+            "MXN 349",
+            "No se exenta",
+            "85 % de CETES (5.27 % bruto)",
+            "Puntos Inbursa por dólar; 20,000 al abrir; concierge"
+          ],
+          [
+            "Nómina Inbursa",
+            "Sin monto",
+            "Sin comisión",
+            "—",
+            "80 % de CETES desde el primer peso",
+            "Puntos Inbursa en compras; solo si la empresa paga la nómina con Inbursa"
+          ],
+          [
+            "Simplex",
+            "MXN 5,000",
+            "MXN 50",
+            "Con el saldo promedio que pide (no lo publica)",
+            "No paga",
+            "Solo para domiciliar"
+          ],
+          [
+            "Con Sanborns",
+            "MXN 1,000",
+            "MXN 79",
+            "20,000 de saldo con un producto domiciliado",
+            "Como la Efe",
+            "10 % de descuento en Sanborns"
+          ],
+          [
+            "Básica",
+            "Sin monto",
+            "Sin comisión",
+            "—",
+            "No paga",
+            "Tope de depósitos al mes: no sirve para el negocio"
+          ]
+        ]
+      },
+      "url": "https://www.inbursa.com/sites/gfi/cuenta-efe"
     }
   }
 }

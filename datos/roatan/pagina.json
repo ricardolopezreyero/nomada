@@ -806,12 +806,16 @@
    ]
   },
   {
-   "t": "La tarjeta de los vuelos.",
-   "d": "Sacar la Inbursa Aeroméxico Horizon y meterle el gasto digital del negocio.",
+   "t": "Inbursa: una cuenta y dos tarjetas.",
+   "d": "La Horizon para todo el gasto y los puntos, y la Cuenta Efe con su débito, sin comisión con MXN 20,000 de saldo y la Horizon domiciliada.",
    "ligas": [
     [
-     "Las cuentas de los puntos",
+     "Comparativa de las cuentas",
      "/archivo/#llegar"
+    ],
+    [
+     "Cuenta Efe",
+     "https://www.inbursa.com/sites/gfi/cuenta-efe"
     ]
    ]
   },
