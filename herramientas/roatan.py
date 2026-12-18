@@ -174,7 +174,6 @@ pagina = f'''<!DOCTYPE html>
 <meta name="description" content="{e(H["og"])}">
 <meta name="author" content="Ricardo López Reyero">
 <meta name="rev" content="181218">
-<meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nomada.capitaltorreon.com/">
 <meta property="og:title" content="Roatán · la casa, el buceo y los contactos">

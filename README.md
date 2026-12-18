@@ -122,5 +122,5 @@ Para cambiar un precio o una calificación, edita `datos/decision.json` y luego 
 python3 -I herramientas/armar.py && env -u CLOUDFLARE_API_TOKEN -u CLOUDFLARE_ACCOUNT_ID npx wrangler deploy
 ```
 
-Lo que acomoda la persona se guarda en `nomada_ajustes` y el login de [login.capitaltorreon.com](https://login.capitaltorreon.com) lo sincroniza. La página no se indexa (`noindex` y `robots.txt`).
+Lo que acomoda la persona se guarda en `nomada_ajustes` y el login de [login.capitaltorreon.com](https://login.capitaltorreon.com) lo sincroniza. Se indexa en Google desde el 18-dic-2026 (`sitemap.xml` con inicio, Roatán y archivo); sin nombres ni datos médicos de la familia.
 </details>
