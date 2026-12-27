@@ -96,6 +96,16 @@ def tarjeta_casa(i, h):
 
 casas_html = "".join(tarjeta_casa(i, h) for i, h in enumerate(P["casas"]))
 
+# ---------- más opciones (tarjetas chicas) ----------
+MAS = P.get("mas")
+mas_html = ""
+if MAS:
+    def tarjeta_mas(m):
+        foto = f'<img src="/fotos/roatan-mas-{e(m["f"])}.jpg" alt="Foto de {e(m["n"])}" loading="lazy" decoding="async">' if m.get("f") else ""
+        return (f'<article class="mas">{foto}<div><h4>{e(m["n"])}</h4><span class="por">{e(m["z"])}</span><b class="pm">{e(m["p"])}</b>'
+                f'<p>{e(m["d"])}</p><p class="ojo">Ojo: {e(m["ojo"])}</p>{botones(C[m["c"]])}<div class="btns"><a class="b" href="{e(m["u"])}" target="_blank" rel="noopener">Ver anuncio</a></div></div></article>')
+    mas_html = f'<div class="ancho" id="mas"><p class="ceja">{e(MAS["ceja"])}</p><h3 class="mas-t">{e(MAS["titulo"])}</h3><div class="mas-rej">{"".join(tarjeta_mas(m) for m in MAS["casas"])}</div></div>'
+
 # ---------- precios pedidos (los llena la tarea de seguimiento) ----------
 PR = P.get("precios")
 precios_html = ""
@@ -216,6 +226,7 @@ pagina = f'''<!DOCTYPE html>
   <div class="enc"><div><p class="ceja">La favorita y tres más</p><h2>Las casas</h2></div></div>
   <div class="ancho casas">{casas_html}</div>
   <p class="ancho nota">{e(P["casas_nota"])}</p>
+  {mas_html}
   {precios_html}
 </section>
 

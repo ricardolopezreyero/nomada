@@ -1,6 +1,6 @@
 {
- "v": 1,
- "fecha": "13 de diciembre de 2026",
+ "v": 2,
+ "fecha": "26 de diciembre de 2026",
  "portada": {
   "ceja": "La decisión",
   "titulo": "Roatán, Sandy Bay",
@@ -224,6 +224,57 @@
    "web": "https://coconuttreediversroatan.com/",
    "maps": "https://www.google.com/maps/search/?api=1&query=16.3057097,-86.5928715",
    "ig": "https://www.instagram.com/coconuttreedivers/"
+  },
+  "rvr": {
+   "nombre": "Roatan Vacation Rentals",
+   "tels": [
+    {
+     "num": "+1 970-300-4078",
+     "et": "EE. UU."
+    }
+   ],
+   "correos": [
+    "reservations@roatanvacationrentals.com"
+   ]
+  },
+  "mango": {
+   "nombre": "Roatan Beach Rentals",
+   "tels": [
+    {
+     "num": "+504 3246-3436",
+     "et": "Roatán"
+    },
+    {
+     "num": "+1 310-579-2498",
+     "et": "EE. UU."
+    }
+   ],
+   "correos": [
+    "lucileyaney@gmail.com"
+   ]
+  },
+  "islaya": {
+   "nombre": "Islaya Vacation Rentals",
+   "tels": [
+    {
+     "num": "+504 8793-3450",
+     "et": "",
+     "wa": true
+    }
+   ],
+   "correos": [
+    "frankmejia@islayavr.com"
+   ]
+  },
+  "eds": {
+   "nombre": "Dueño directo",
+   "tels": [
+    {
+     "num": "+504 9557-6528",
+     "et": "",
+     "wa": true
+    }
+   ]
   }
  },
  "buceo": [
@@ -873,7 +924,7 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
     "publicado": "USD 150 la noche el piso alto y USD 120 el bajo"
    },
    {
@@ -881,7 +932,7 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
     "publicado": "USD 1,800 al mes"
    },
    {
@@ -889,7 +940,7 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
     "publicado": "USD 1,200 al mes"
    },
    {
@@ -897,8 +948,74 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 14 de diciembre, 11:00",
+    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
     "publicado": "USD 1,000 al mes"
+   }
+  ]
+ },
+ "mas": {
+  "ceja": "Para no depender de una sola",
+  "titulo": "Seis opciones más",
+  "casas": [
+   {
+    "n": "Casa Tranquila",
+    "z": "Sandy Bay · 2 recámaras, 2 baños · colegio a 600 m",
+    "p": "Desde USD 1,000 al mes, más impuestos y servicios",
+    "d": "Libre desde el 25 de febrero de 2027",
+    "ojo": "No dice si tiene planta de luz",
+    "f": "tranquila",
+    "u": "https://www.roatanlifevacationrentals.com/casa-tranquila-sandybay-longtermrental-roatan/",
+    "c": "rvr"
+   },
+   {
+    "n": "Yellowfish 210, Lawson Rock",
+    "z": "Sandy Bay · 2 recámaras, 2.5 baños · colegio a 1.8 km",
+    "p": "Desde USD 1,950 al mes, más impuestos y servicios",
+    "d": "Con planta de luz, 3 albercas, playa y muelle. Libre desde el 21 de marzo de 2027",
+    "ojo": "Con luz e impuestos se acerca a USD 2,500",
+    "f": "yellowfish",
+    "u": "https://www.roatanlifevacationrentals.com/lawson-rock-yellowfish-210-lawson-beachclub-sandy-bay/",
+    "c": "rvr"
+   },
+   {
+    "n": "Chiefs Haven",
+    "z": "West End · 3 recámaras, 2 baños · colegio a 4.7 km",
+    "p": "Precio por pedir",
+    "d": "La única con 3 recámaras: una es tu oficina. Playa a 3 minutos. Libre desde el 31 de enero de 2027",
+    "ojo": "No dice si tiene planta de luz",
+    "f": "chiefs",
+    "u": "https://www.roatanlifevacationrentals.com/1141843/",
+    "c": "rvr"
+   },
+   {
+    "n": "Mango House, The Sanctuary",
+    "z": "Sandy Bay, junto a Anthony's Key · 2 recámaras, 2 baños",
+    "p": "Precio por pedir",
+    "d": "A unos 45 m de la playa, con muelle, terreno cercado y guardia de noche",
+    "ojo": "Su portada dice que no está disponible: preguntar cuándo se libera",
+    "f": "mango",
+    "u": "https://www.roatanbeachrentals.com/the-mango-house",
+    "c": "mango"
+   },
+   {
+    "n": "Cielo Vista, Turtle Crossing",
+    "z": "West Bay · 2 recámaras, 1 baño · colegio a 7.3 km",
+    "p": "Precio por pedir",
+    "d": "Vista al mar y alberca compartida",
+    "ojo": "La más lejos del colegio",
+    "f": "cielo",
+    "u": "https://islayavr.com/en/long-term-listings",
+    "c": "islaya"
+   },
+   {
+    "n": "Departamento en Sandy Bay",
+    "z": "Sandy Bay, comunidad cerrada · 2 recámaras, 1 baño",
+    "p": "USD 700 al mes",
+    "d": "La más barata. Anunciada como disponible ya",
+    "ojo": "Sin foto ni correo: solo por WhatsApp o teléfono",
+    "f": null,
+    "u": "https://www.theroatandirectory.com/apartments-and-rentals",
+    "c": "eds"
    }
   ]
  }

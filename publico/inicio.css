@@ -132,3 +132,15 @@ details.preg ol{margin:6px 0 0;padding-left:20px;color:var(--tinta2)}
 .precios td{padding:9px 8px;border-bottom:1px solid #f0ede6;vertical-align:top}
 .precios td small{color:var(--tenue)}
 .espera{color:#c9c4b8}
+
+/* más opciones */
+#mas{margin-top:30px}
+.mas-t{font-size:calc(24px*var(--escala));color:var(--mar);margin:2px 0 14px}
+.mas-rej{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.mas{background:#fff;border:1px solid var(--linea);border-radius:18px;overflow:hidden;min-width:0}
+.mas img{width:100%;height:170px;object-fit:cover;display:block}
+.mas>div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;overflow-wrap:anywhere}
+.mas h4{margin:0;font-size:calc(17px*var(--escala));color:var(--mar)}
+.mas .por,.mas p{margin:0;font-size:calc(14px*var(--escala));color:var(--tinta2)}
+.mas .pm{font-size:calc(15px*var(--escala))}
+.mas .ojo{color:#8a4b12}
