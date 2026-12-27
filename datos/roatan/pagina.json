@@ -1,5 +1,5 @@
 {
- "v": 3,
+ "v": 4,
  "fecha": "27 de diciembre de 2026",
  "portada": {
   "ceja": "La decisión",
@@ -271,6 +271,36 @@
    "tels": [
     {
      "num": "+504 9557-6528",
+     "et": "",
+     "wa": true
+    }
+   ]
+  },
+  "sb850": {
+   "nombre": "Dueño directo",
+   "tels": [
+    {
+     "num": "+1 504-401-4520",
+     "et": "EE. UU.",
+     "wa": true
+    }
+   ]
+  },
+  "wanchors": {
+   "nombre": "West Anchors",
+   "tels": [
+    {
+     "num": "+504 3311-3657",
+     "et": "",
+     "wa": true
+    }
+   ]
+  },
+  "cuatro": {
+   "nombre": "Contacto del anuncio",
+   "tels": [
+    {
+     "num": "+504 9949-9114",
      "et": "",
      "wa": true
     }
@@ -944,14 +974,14 @@
  },
  "precios": {
   "titulo": "Precios pedidos",
-  "nota": "Les preguntamos por correo el precio por semana, por mes y por un año pagado mes a mes. Esta tabla se llena sola con sus respuestas.",
+  "nota": "Les preguntamos por correo y por WhatsApp cuánto cuesta por semana, por mes y por un año pagado mes a mes. Aquí van sus respuestas.",
   "filas": [
    {
     "casa": "Casa Seaclusion",
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
+    "estado": "WhatsApp entregado el 27 de diciembre. Correo: lunes 28, 12:00",
     "publicado": "USD 150 la noche el piso alto y USD 120 el bajo"
    },
    {
@@ -959,7 +989,7 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
+    "estado": "WhatsApp entregado el 27 de diciembre. Correo: lunes 28, 12:00",
     "publicado": "USD 1,800 al mes"
    },
    {
@@ -967,7 +997,7 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
+    "estado": "WhatsApp entregado el 27 de diciembre. Correo: lunes 28, 12:00",
     "publicado": "USD 1,200 al mes"
    },
    {
@@ -975,7 +1005,7 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
+    "estado": "WhatsApp entregado el 27 de diciembre. Correo: lunes 28, 12:00",
     "publicado": "USD 1,000 al mes"
    },
    {
@@ -1015,14 +1045,46 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "Correo programado: lunes 28 de diciembre, 12:00",
+    "estado": "WhatsApp entregado el 27 de diciembre. Correo: lunes 28, 12:00",
     "publicado": "sin precio"
+   },
+   {
+    "casa": "Departamento en Gravel Bay",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "Contestó el 27 de diciembre: USD 600. Falta confirmar si es por mes y si incluye luz",
+    "publicado": "sin anuncio, lo ofreció por WhatsApp"
+   },
+   {
+    "casa": "Departamento frente a Tranquil Seas",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "WhatsApp entregado el 27 de diciembre",
+    "publicado": "USD 850 al mes, más luz"
+   },
+   {
+    "casa": "Casa en West End",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "WhatsApp entregado el 27 de diciembre. Dijeron que contestan pronto",
+    "publicado": "USD 900 al mes, más luz"
+   },
+   {
+    "casa": "Casa de 4 niveles",
+    "semana": null,
+    "mes": null,
+    "anio": null,
+    "estado": "WhatsApp entregado el 27 de diciembre",
+    "publicado": "USD 1,450 al mes"
    }
   ]
  },
  "mas": {
   "ceja": "Para no depender de una sola",
-  "titulo": "Seis opciones más",
+  "titulo": "Nueve opciones más",
   "casas": [
    {
     "n": "Casa Tranquila",
@@ -1085,14 +1147,65 @@
     "lng": -86.5946355
    },
    {
-    "n": "Departamento en Sandy Bay",
-    "z": "Sandy Bay, comunidad cerrada · 2 recámaras, 1 baño",
-    "p": "USD 700 al mes",
-    "d": "La más barata. Anunciada como disponible ya",
-    "ojo": "Sin foto ni correo: solo por WhatsApp o teléfono",
+    "n": "Departamento en Gravel Bay",
+    "z": "Colonia Las Brisas, junto a Coxen Hole · 2 recámaras, 1 baño, tercer piso",
+    "p": "USD 600",
+    "d": "Contestó el 27 de diciembre con estas fotos. Amueblado, con vista al mar, dos camas, internet, agua las 24 horas y estacionamiento",
+    "ojo": "Falta confirmar que el precio sea por mes, la luz y la planta. El de Sandy Bay de USD 700 ya se rentó",
+    "f": "brisas-1",
+    "fotos": [
+     "brisas-1",
+     "brisas-2",
+     "brisas-3",
+     "brisas-4"
+    ],
+    "u": null,
+    "c": "eds",
+    "lat": 16.3109219,
+    "lng": -86.5553271
+   },
+   {
+    "n": "Departamento frente a Tranquil Seas",
+    "z": "Sandy Bay · 2 recámaras, 2 baños, planta baja",
+    "p": "USD 850 al mes, más luz",
+    "d": "Amueblado, con lavadora y secadora, patio cercado, estacionamiento y agua caliente. La playa a 15 minutos a pie",
+    "ojo": "No dice si tiene planta de luz ni internet. Pide USD 600 de depósito",
+    "f": "sandybay850-1",
+    "fotos": [
+     "sandybay850-1",
+     "sandybay850-2",
+     "sandybay850-3"
+    ],
+    "u": "https://www.facebook.com/photo/?fbid=10163462516031218&set=pcb.10163462518176218",
+    "c": "sb850"
+   },
+   {
+    "n": "Casa en West End",
+    "z": "West End, a minutos de Half Moon Bay · 2 recámaras, 2 baños, segundo piso",
+    "p": "USD 900 al mes, más luz",
+    "d": "Incluye agua y Starlink. Aire en las dos recámaras, porche y estacionamiento. Mínimo 6 meses",
+    "ojo": "Tiene sistema solar con batería, pero por ahora está desconectado por una obra",
+    "f": "westend900-1",
+    "fotos": [
+     "westend900-1",
+     "westend900-2",
+     "westend900-3",
+     "westend900-4"
+    ],
+    "u": "https://www.facebook.com/groups/1370749164012447/posts/1781431196277573/",
+    "c": "wanchors",
+    "lat": 16.3059555,
+    "lng": -86.5926808
+   },
+   {
+    "n": "Casa de 4 niveles",
+    "z": "Zona por confirmar · varias recámaras y baños",
+    "p": "USD 1,450 al mes",
+    "d": "La más grande: sala con balcón, cuarto de servicio, despensa y una suite con jacuzzi en el último piso",
+    "ojo": "El anuncio no dice la zona, no trae fotos ni dice si viene amueblada",
     "f": null,
     "u": "https://www.theroatandirectory.com/apartments-and-rentals",
-    "c": "eds"
+    "c": "cuatro"
    }
   ]
  },

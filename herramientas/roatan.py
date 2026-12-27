@@ -102,8 +102,13 @@ mas_html = ""
 if MAS:
     def tarjeta_mas(i, m):
         foto = f'<img src="/fotos/roatan-mas-{e(m["f"])}.jpg" alt="Foto de {e(m["n"])}" loading="lazy" decoding="async">' if m.get("f") else ""
+        if len(m.get("fotos", [])) > 1:  # varias fotos: se deslizan de lado
+            foto = (f'<div class="tira" tabindex="0" role="group" aria-label="{len(m["fotos"])} fotos de {e(m["n"])}">'
+                    + "".join(f'<img src="/fotos/roatan-mas-{e(x)}.jpg" alt="{e(m["n"])}, foto {k} de {len(m["fotos"])}" loading="lazy" decoding="async">' for k, x in enumerate(m["fotos"], 1))
+                    + f'</div><small class="tira-n">{len(m["fotos"])} fotos · desliza</small>')
+        anuncio = f'<div class="btns"><a class="b" href="{e(m["u"])}" target="_blank" rel="noopener">Ver anuncio</a></div>' if m.get("u") else ""
         return (f'<article class="mas" id="casa-{i}">{foto}<div><h4><span class="nm">{i}</span>{e(m["n"])}</h4><span class="por">{e(m["z"])}</span><b class="pm">{e(m["p"])}</b>'
-                f'<p>{e(m["d"])}</p><p class="ojo">Ojo: {e(m["ojo"])}</p>{botones(C[m["c"]])}<div class="btns"><a class="b" href="{e(m["u"])}" target="_blank" rel="noopener">Ver anuncio</a></div></div></article>')
+                f'<p>{e(m["d"])}</p><p class="ojo">Ojo: {e(m["ojo"])}</p>{botones(C[m["c"]])}{anuncio}</div></article>')
     mas_html = f'<div class="ancho" id="mas"><p class="ceja">{e(MAS["ceja"])}</p><h3 class="mas-t">{e(MAS["titulo"])}</h3><div class="mas-rej">{"".join(tarjeta_mas(i, m) for i, m in enumerate(MAS["casas"], len(P["casas"]) + 1))}</div></div>'
 
 # ---------- precios pedidos (los llena la tarea de seguimiento) ----------
