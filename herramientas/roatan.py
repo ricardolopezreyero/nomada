@@ -182,7 +182,10 @@ for l in LUGARES:
     pts.append({"t": "lugar", "n": l["n"], "lat": l["lat"], "lng": l["lng"], "p": l.get("p", ""), "ico": l["ico"], "u": l.get("u", "")})
 
 L = P["llegar"]
-llegar_html = "".join(f'<li><span>{e(k)}</span><b>{e(v)}</b></li>' for k, v in L["filas"])
+def tarjeta_vuelo(o):
+    filas = "".join(f'<li><span>{e(k)}</span><b>{e(v)}</b></li>' for k, v in o["filas"])
+    return f'<article class="tarjeta"><span class="et">{e(o["et"])}</span><h3>{e(o["titulo"])}</h3><p>{e(o["txt"])}</p><ul class="lista-p">{filas}</ul></article>'
+llegar_html = "".join(tarjeta_vuelo(o) for o in [L] + L.get("mas", []))
 
 # ---------- súper ----------
 S = P["supers"]
@@ -292,8 +295,9 @@ pagina = f'''<!DOCTYPE html>
 </section>
 
 <section class="sec fondo" id="llegar">
-  <div class="enc"><div><p class="ceja">Torreón → Roatán</p><h2>Cómo llegar</h2></div><a class="b" href="/archivo/#llegar">Horarios, precios y puntos →</a></div>
-  <div class="ancho dos"><article class="tarjeta"><span class="et">{e(L["et"])}</span><h3>{e(L["titulo"])}</h3><p>{e(L["txt"])}</p><ul class="lista-p">{llegar_html}</ul></article></div>
+  <div class="enc"><div><p class="ceja">Desde Torreón o Monterrey</p><h2>Cómo llegar</h2></div><a class="b" href="/archivo/#llegar">Horarios, precios y puntos →</a></div>
+  <div class="ancho dos">{llegar_html}</div>
+  <p class="ancho nota">{e(L.get("nota", ""))}</p>
   <div class="ancho carro" id="carro"><div class="mapa-caja"><div id="mapa-carro" aria-label="Ruta en carro de Torreón a Roatán"></div></div>
   <article class="tarjeta"><span class="et">{e(K["et"])}</span><h3>{e(K["titulo"])}</h3><p>{e(K["txt"])}</p><ol class="dias">{dias_html}</ol><ul class="pros">{carro_notas}</ul><div class="btns">{carro_ligas}</div></article></div>
   <script type="application/json" id="ruta">{json.dumps({"linea": K["linea"], "paradas": K["paradas"]}, ensure_ascii=False)}</script>

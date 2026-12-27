@@ -1,5 +1,5 @@
 {
- "v": 4,
+ "v": 5,
  "fecha": "27 de diciembre de 2026",
  "portada": {
   "ceja": "La decisión",
@@ -946,31 +946,131 @@
   "El teléfono de un pediatra privado en el lado oeste y el de un veterinario."
  ],
  "llegar": {
-  "et": "La recomendada",
-  "titulo": "Por Ciudad de México y San Pedro Sula",
-  "txt": "Aeroméxico hasta San Pedro Sula y CM Airlines a Roatán. De ida se duerme una noche en Ciudad de México; el regreso puede ser el mismo día. No se pasa por Estados Unidos.",
+  "et": "Desde Torreón · la más barata",
+  "titulo": "Por Ciudad de México",
+  "txt": "Una noche en Ciudad de México, sin pasar por Estados Unidos. Son dos boletos: Aeroméxico hasta San Pedro Sula y CM Airlines a Roatán.",
   "filas": [
    [
-    "Ida",
-    "unas 21 h, con la noche en CDMX"
+    "En el aeropuerto de Torreón",
+    "4:00 pm"
    ],
    [
-    "Regreso",
-    "unas 10 h, el mismo día"
+    "Sale de Torreón",
+    "6:59 pm"
    ],
    [
-    "Por persona, redondo",
-    "MXN 12,268 turista · 15,575 Premier"
+    "Llega a Roatán",
+    "4:05 pm del día siguiente"
    ],
    [
-    "Tramo San Pedro Sula–Roatán",
-    "USD 93 cada vuelta"
+    "Día cotizado",
+    "lunes 8 de febrero"
    ],
    [
-    "La tarjeta",
-    "Inbursa Aeroméxico Horizon"
+    "Por persona, solo ida",
+    "USD 531"
+   ],
+   [
+    "Los tres, solo ida",
+    "USD 1,593"
    ]
-  ]
+  ],
+  "mas": [
+   {
+    "et": "Desde Monterrey · la más barata",
+    "titulo": "Viva a Dallas y American a Roatán",
+    "txt": "Una noche en Dallas. Son dos boletos separados y la maleta de Viva se paga aparte. Los tres necesitan visa de Estados Unidos.",
+    "filas": [
+     [
+      "En el aeropuerto de Monterrey",
+      "8:35 am"
+     ],
+     [
+      "Sale de Monterrey",
+      "11:35 am"
+     ],
+     [
+      "Dallas → Roatán",
+      "miércoles y sábado, 11:40 am → 2:55 pm"
+     ],
+     [
+      "Días cotizados",
+      "martes 9 y miércoles 10 de febrero"
+     ],
+     [
+      "Por persona, solo ida",
+      "USD 567"
+     ],
+     [
+      "Los tres, solo ida",
+      "USD 1,701"
+     ]
+    ]
+   },
+   {
+    "et": "Desde Torreón · por Dallas",
+    "titulo": "American todo el camino",
+    "txt": "Una noche en Dallas. Comprado por separado sale en USD 882 por persona; en un solo boleto, USD 1,006. Los tres necesitan visa de Estados Unidos.",
+    "filas": [
+     [
+      "En el aeropuerto de Torreón",
+      "9:30 am"
+     ],
+     [
+      "Sale de Torreón",
+      "12:32 pm"
+     ],
+     [
+      "Dallas → Roatán",
+      "miércoles y sábado, 11:40 am → 2:55 pm"
+     ],
+     [
+      "Días cotizados",
+      "martes 9 y miércoles 10 de febrero"
+     ],
+     [
+      "Por persona, solo ida",
+      "USD 882"
+     ],
+     [
+      "Los tres, solo ida",
+      "USD 2,646"
+     ]
+    ]
+   },
+   {
+    "et": "Desde Monterrey · el mismo día",
+    "titulo": "American, sin dormir en el camino",
+    "txt": "Un solo boleto con cambio de avión en Dallas. Los tres necesitan visa de Estados Unidos.",
+    "filas": [
+     [
+      "En el aeropuerto de Monterrey",
+      "5:08 am"
+     ],
+     [
+      "Sale de Monterrey",
+      "8:08 am"
+     ],
+     [
+      "Llega a Roatán",
+      "2:55 pm"
+     ],
+     [
+      "Días cotizados",
+      "miércoles 3 y 10, sábado 6 de febrero"
+     ],
+     [
+      "Por persona, solo ida",
+      "desde USD 986"
+     ],
+     [
+      "Los tres, solo ida",
+      "desde USD 2,958"
+     ]
+    ]
+   }
+  ],
+  "nota": "Precios de Google Flights del 27 de diciembre de 2026 para febrero de 2027, calculando a la niña como adulto. Cambian a diario. La hora de aeropuerto es tres horas antes de la salida. El vuelo Dallas–Roatán costó USD 378 el miércoles 10 y USD 654 el sábado 6: conviene el miércoles."
  },
  "precios": {
   "titulo": "Precios pedidos",
