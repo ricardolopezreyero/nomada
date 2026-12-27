@@ -1161,7 +1161,7 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "WhatsApp entregado el 27 de diciembre",
+    "estado": "Contestó el 27 de diciembre: ya está rentado",
     "publicado": "USD 850 al mes, más luz"
    },
    {
@@ -1184,7 +1184,7 @@
  },
  "mas": {
   "ceja": "Para no depender de una sola",
-  "titulo": "Nueve opciones más",
+  "titulo": "Ocho opciones más",
   "casas": [
    {
     "n": "Casa Tranquila",
@@ -1263,21 +1263,6 @@
     "c": "eds",
     "lat": 16.3109219,
     "lng": -86.5553271
-   },
-   {
-    "n": "Departamento frente a Tranquil Seas",
-    "z": "Sandy Bay · 2 recámaras, 2 baños, planta baja",
-    "p": "USD 850 al mes, más luz",
-    "d": "Amueblado, con lavadora y secadora, patio cercado, estacionamiento y agua caliente. La playa a 15 minutos a pie",
-    "ojo": "No dice si tiene planta de luz ni internet. Pide USD 600 de depósito",
-    "f": "sandybay850-1",
-    "fotos": [
-     "sandybay850-1",
-     "sandybay850-2",
-     "sandybay850-3"
-    ],
-    "u": "https://www.facebook.com/photo/?fbid=10163462516031218&set=pcb.10163462518176218",
-    "c": "sb850"
    },
    {
     "n": "Casa en West End",
