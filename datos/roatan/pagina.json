@@ -1151,9 +1151,9 @@
    {
     "casa": "Departamento en Gravel Bay",
     "semana": null,
-    "mes": null,
+    "mes": "USD 630 + luz",
     "anio": null,
-    "estado": "Contestó el 27 de diciembre: USD 600. Falta confirmar si es por mes y si incluye luz",
+    "estado": "Confirmado el 27 de diciembre. Libre el 1 o 2 de enero. Falta el precio por un año y el depósito",
     "publicado": "sin anuncio, lo ofreció por WhatsApp"
    },
    {
@@ -1168,8 +1168,8 @@
     "casa": "Casa en West End",
     "semana": null,
     "mes": "USD 900 + luz",
-    "anio": null,
-    "estado": "Contestó el 27 de diciembre: disponible. Falta el precio por un año y cuánto sale la luz",
+    "anio": "USD 900 + luz",
+    "estado": "Confirmado el 27 de diciembre. Depósito de USD 600. Falta desde qué fecha está libre",
     "publicado": "USD 900 al mes, más luz"
    },
    {
@@ -1177,14 +1177,14 @@
     "semana": null,
     "mes": null,
     "anio": null,
-    "estado": "WhatsApp entregado el 27 de diciembre",
+    "estado": "Contestó el 27 de diciembre: ya no está disponible",
     "publicado": "USD 1,450 al mes"
    }
   ]
  },
  "mas": {
   "ceja": "Para no depender de una sola",
-  "titulo": "Ocho opciones más",
+  "titulo": "Siete opciones más",
   "casas": [
    {
     "n": "Casa Tranquila",
@@ -1249,9 +1249,9 @@
    {
     "n": "Departamento en Gravel Bay",
     "z": "Colonia Las Brisas, junto a Coxen Hole · 2 recámaras, 1 baño, tercer piso",
-    "p": "USD 600",
-    "d": "Contestó el 27 de diciembre con estas fotos. Amueblado, con vista al mar, dos camas, internet, agua las 24 horas y estacionamiento",
-    "ojo": "Falta confirmar que el precio sea por mes, la luz y la planta. El de Sandy Bay de USD 700 ya se rentó",
+    "p": "USD 630 al mes, más luz",
+    "d": "Confirmado el 27 de diciembre: USD 600 de renta más USD 30 de agua e internet. Libre el 1 o 2 de enero. Amueblado, con vista al mar, dos camas y estacionamiento. La luz va aparte, con medidor propio",
+    "ojo": "Falta la ubicación exacta, el depósito y si hay respaldo cuando se va la luz",
     "f": "brisas-1",
     "fotos": [
      "brisas-1",
@@ -1266,10 +1266,10 @@
    },
    {
     "n": "Casa en West End",
-    "z": "West End, a minutos de Half Moon Bay · 2 recámaras, 2 baños, segundo piso",
+    "z": "West End, junto a la farmacia Gentle's · 2 recámaras, 2 baños, segundo piso",
     "p": "USD 900 al mes, más luz",
-    "d": "Confirmado el 27 de diciembre: sigue disponible. Las baterías dan respaldo cuando se va la luz. Incluye agua y Starlink, con aire en las dos recámaras. Mínimo 6 meses",
-    "ojo": "Los paneles solares vuelven hasta 2027. Falta saber cuánto sale la luz al mes",
+    "d": "Confirmado el 27 de diciembre: disponible, con depósito de USD 600. Las baterías dan respaldo cuando se va la luz. El anuncio incluye agua y Starlink, con aire en las dos recámaras. Mínimo 6 meses",
+    "ojo": "La luz cuesta de USD 0.39 a 0.41 por kWh: 500 kWh al mes serían unos USD 200. Los paneles solares vuelven hasta 2027",
     "f": "westend900-1",
     "fotos": [
      "westend900-1",
@@ -1279,18 +1279,8 @@
     ],
     "u": "https://www.facebook.com/groups/1370749164012447/posts/1781431196277573/",
     "c": "wanchors",
-    "lat": 16.3059555,
-    "lng": -86.5926808
-   },
-   {
-    "n": "Casa de 4 niveles",
-    "z": "Zona por confirmar · varias recámaras y baños",
-    "p": "USD 1,450 al mes",
-    "d": "La más grande: sala con balcón, cuarto de servicio, despensa y una suite con jacuzzi en el último piso",
-    "ojo": "El anuncio no dice la zona, no trae fotos ni dice si viene amueblada",
-    "f": null,
-    "u": "https://www.theroatandirectory.com/apartments-and-rentals",
-    "c": "cuatro"
+    "lat": 16.3072,
+    "lng": -86.58855
    }
   ]
  },
