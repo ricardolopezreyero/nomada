@@ -1,6 +1,6 @@
 {
- "v": 2,
- "fecha": "26 de diciembre de 2026",
+ "v": 3,
+ "fecha": "27 de diciembre de 2026",
  "portada": {
   "ceja": "La decisión",
   "titulo": "Roatán, Sandy Bay",
@@ -362,15 +362,6 @@
    "u": "#dir-salud"
   },
   {
-   "id": "eldons",
-   "n": "Eldon's · Coxen Hole",
-   "ico": "🛒",
-   "lat": 16.3211096,
-   "lng": -86.536702,
-   "p": "Supermercado",
-   "u": "#dir-super"
-  },
-  {
    "id": "rtb",
    "n": "Aeropuerto de Roatán",
    "ico": "✈︎",
@@ -713,24 +704,60 @@
    "titulo": "Súper",
    "items": [
     {
-     "n": "Eldon's",
-     "por": "El más completo de la isla; el más cercano está en Coxen Hole, unos 15 min.",
+     "n": "Eldon's · French Harbour",
+     "por": "El más completo.",
      "contacto": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=16.3211096,-86.536702"
+      "tels": [
+       {
+        "num": "+504 2455-7715",
+        "et": ""
+       }
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=Eldon's+French+Harbour+Roatan"
      }
     },
     {
-     "n": "Plaza Mar",
-     "por": "El otro súper grande, de los más baratos según guías locales.",
+     "n": "Disandy · Dixon Cove",
+     "por": "El de mayoreo.",
      "contacto": {
-      "maps": "https://www.google.com/maps/search/?api=1&query=Supermercado Plaza Mar Roatan"
+      "tels": [
+       {
+        "num": "+504 9740-7276",
+        "et": ""
+       }
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=Disandy+Dixon+Cove+Roatan"
+     }
+    },
+    {
+     "n": "Eldon's · Coxen Hole",
+     "por": "El grande más cercano.",
+     "contacto": {
+      "tels": [],
+      "maps": "https://www.google.com/maps/search/?api=1&query=Eldon's+Coxen+Hole+Roatan"
+     }
+    },
+    {
+     "n": "Supermercado Plaza Mar",
+     "por": "De los más baratos.",
+     "contacto": {
+      "tels": [],
+      "maps": "https://www.google.com/maps/search/?api=1&query=Supermercado+Plaza+Mar+Roatan"
+     }
+    },
+    {
+     "n": "Comercial Ramírez · Sandy Bay",
+     "por": "El de diario.",
+     "contacto": {
+      "tels": [],
+      "maps": "https://www.google.com/maps/search/?api=1&query=Comercial+Ramírez+Sandy+Bay+Roatan"
      }
     }
    ],
    "datos": [
     {
-     "t": "Ninguno publica entrega a domicilio.",
-     "fuente": null
+     "t": "Disandy, Farm Foods y la app Sompopo entregan a domicilio.",
+     "fuente": "https://www.shevstrolls.com/roatan-grocery-stores/"
     }
    ]
   },
@@ -1005,7 +1032,9 @@
     "ojo": "No dice si tiene planta de luz",
     "f": "tranquila",
     "u": "https://www.roatanlifevacationrentals.com/casa-tranquila-sandybay-longtermrental-roatan/",
-    "c": "rvr"
+    "c": "rvr",
+    "lat": 16.326424,
+    "lng": -86.566991
    },
    {
     "n": "Yellowfish 210, Lawson Rock",
@@ -1015,7 +1044,9 @@
     "ojo": "Con luz e impuestos se acerca a USD 2,500",
     "f": "yellowfish",
     "u": "https://www.roatanlifevacationrentals.com/lawson-rock-yellowfish-210-lawson-beachclub-sandy-bay/",
-    "c": "rvr"
+    "c": "rvr",
+    "lat": 16.341145,
+    "lng": -86.551625
    },
    {
     "n": "Chiefs Haven",
@@ -1025,7 +1056,9 @@
     "ojo": "No dice si tiene planta de luz",
     "f": "chiefs",
     "u": "https://www.roatanlifevacationrentals.com/1141843/",
-    "c": "rvr"
+    "c": "rvr",
+    "lat": 16.298726,
+    "lng": -86.593356
    },
    {
     "n": "Mango House, The Sanctuary",
@@ -1035,7 +1068,9 @@
     "ojo": "Su portada dice que no está disponible: preguntar cuándo se libera",
     "f": "mango",
     "u": "https://www.roatanbeachrentals.com/the-mango-house",
-    "c": "mango"
+    "c": "mango",
+    "lat": 16.3236198,
+    "lng": -86.5738678
    },
    {
     "n": "Cielo Vista, Turtle Crossing",
@@ -1045,7 +1080,9 @@
     "ojo": "La más lejos del colegio",
     "f": "cielo",
     "u": "https://islayavr.com/en/long-term-listings",
-    "c": "islaya"
+    "c": "islaya",
+    "lat": 16.2724024,
+    "lng": -86.5946355
    },
    {
     "n": "Departamento en Sandy Bay",
@@ -1057,6 +1094,469 @@
     "u": "https://www.theroatandirectory.com/apartments-and-rentals",
     "c": "eds"
    }
+  ]
+ },
+ "supers": {
+  "ceja": "Lo más parecido a Costco",
+  "titulo": "Los súper",
+  "nota": "En la isla no hay Costco ni PriceSmart. El PriceSmart más cercano que encontré está en San Pedro Sula, en tierra firme. Fotos: Google Maps.",
+  "lista": [
+   {
+    "id": "eldons-french",
+    "n": "Eldon's · French Harbour",
+    "et": "El más completo",
+    "por": "El de mejor surtido: importado, quesos, carnes frías y, al lado, Eldon's Green con productos saludables y sin gluten.",
+    "dir": "Calle principal 3, French Harbour, a la entrada del pueblo",
+    "tel": "+504 2455-7715",
+    "lat": 16.3548345,
+    "lng": -86.4577866
+   },
+   {
+    "id": "disandy",
+    "n": "Disandy · Dixon Cove",
+    "et": "El de mayoreo",
+    "por": "Lo más cercano a comprar por volumen: distribuidora de verdura, fruta, carne y quesos, con entrega a domicilio. Lunes a sábado, 7:00 a 19:00.",
+    "dir": "Frente al yate Galaxy, Dixon Cove",
+    "tel": "+504 9740-7276",
+    "web": "https://disandy.hn/",
+    "lat": 16.3317462,
+    "lng": -86.5023284
+   },
+   {
+    "id": "eldons-coxen",
+    "n": "Eldon's · Coxen Hole",
+    "et": "El grande más cercano",
+    "por": "La misma cadena, a mitad de camino.",
+    "dir": "Coxen Hole, sobre la carretera principal",
+    "lat": 16.3203537,
+    "lng": -86.5359358
+   },
+   {
+    "id": "plaza-mar",
+    "n": "Supermercado Plaza Mar",
+    "et": "De los más baratos",
+    "por": "Súper grande, a unos pasos del Eldon's de Coxen Hole.",
+    "dir": "Plaza Mar, Coxen Hole",
+    "lat": 16.3223192,
+    "lng": -86.5370291
+   },
+   {
+    "id": "ramirez",
+    "n": "Comercial Ramírez · Sandy Bay",
+    "et": "El de diario",
+    "por": "El súper completo más cerca de la casa: comida, limpieza y cosas del hogar.",
+    "dir": "Carretera principal, Sandy Bay",
+    "lat": 16.3285033,
+    "lng": -86.5672123
+   }
+  ]
+ },
+ "playas": [
+  {
+   "n": "West Bay Beach",
+   "lat": 16.27517,
+   "lng": -86.59996,
+   "p": "La playa más famosa de la isla"
+  },
+  {
+   "n": "Half Moon Bay",
+   "lat": 16.30536,
+   "lng": -86.59374,
+   "p": "La playa de West End"
+  },
+  {
+   "n": "Playa de Sandy Bay",
+   "lat": 16.3275,
+   "lng": -86.5735,
+   "p": "La de la casa favorita · ubicación aproximada"
+  }
+ ],
+ "carro": {
+  "et": "En carro",
+  "titulo": "De Torreón a Roatán: 7 días manejando",
+  "txt": "Son unos 3,040 km y 44 horas al volante, sin contar paradas ni fronteras. Llegas a la isla el octavo día por la mañana, con el carro en el mismo ferry que tú.",
+  "linea": [
+   [
+    25.543,
+    -103.407
+   ],
+   [
+    25.523,
+    -103.64
+   ],
+   [
+    25.268,
+    -103.622
+   ],
+   [
+    25.141,
+    -103.758
+   ],
+   [
+    24.867,
+    -103.714
+   ],
+   [
+    24.687,
+    -103.545
+   ],
+   [
+    24.242,
+    -103.387
+   ],
+   [
+    23.845,
+    -103.017
+   ],
+   [
+    23.298,
+    -102.959
+   ],
+   [
+    22.854,
+    -102.647
+   ],
+   [
+    22.736,
+    -102.449
+   ],
+   [
+    22.359,
+    -102.295
+   ],
+   [
+    21.501,
+    -102.255
+   ],
+   [
+    20.587,
+    -101.141
+   ],
+   [
+    20.532,
+    -100.667
+   ],
+   [
+    20.589,
+    -100.39
+   ],
+   [
+    20.506,
+    -100.145
+   ],
+   [
+    19.996,
+    -99.491
+   ],
+   [
+    20.099,
+    -99.282
+   ],
+   [
+    19.962,
+    -99.085
+   ],
+   [
+    19.899,
+    -98.776
+   ],
+   [
+    19.513,
+    -98.469
+   ],
+   [
+    19.377,
+    -98.156
+   ],
+   [
+    19.305,
+    -97.801
+   ],
+   [
+    19.496,
+    -97.543
+   ],
+   [
+    19.642,
+    -96.985
+   ],
+   [
+    19.347,
+    -96.54
+   ],
+   [
+    19.352,
+    -96.328
+   ],
+   [
+    19.174,
+    -96.134
+   ],
+   [
+    18.776,
+    -96.458
+   ],
+   [
+    17.972,
+    -95.187
+   ],
+   [
+    17.926,
+    -94.755
+   ],
+   [
+    18.076,
+    -94.269
+   ],
+   [
+    17.989,
+    -92.928
+   ],
+   [
+    18.001,
+    -92.853
+   ],
+   [
+    17.792,
+    -92.696
+   ],
+   [
+    17.675,
+    -92.479
+   ],
+   [
+    17.773,
+    -91.829
+   ],
+   [
+    17.648,
+    -91.608
+   ],
+   [
+    17.457,
+    -91.597
+   ],
+   [
+    17.475,
+    -91.427
+   ],
+   [
+    17.44,
+    -91.108
+   ],
+   [
+    17.274,
+    -90.952
+   ],
+   [
+    17.415,
+    -91.058
+   ],
+   [
+    17.453,
+    -91.235
+   ],
+   [
+    16.961,
+    -90.687
+   ],
+   [
+    16.944,
+    -90.3
+   ],
+   [
+    16.787,
+    -90.12
+   ],
+   [
+    16.925,
+    -89.891
+   ],
+   [
+    16.782,
+    -90.118
+   ],
+   [
+    16.633,
+    -90.184
+   ],
+   [
+    16.399,
+    -90.109
+   ],
+   [
+    16.33,
+    -90.178
+   ],
+   [
+    16.012,
+    -90.182
+   ],
+   [
+    15.873,
+    -90.099
+   ],
+   [
+    15.758,
+    -89.703
+   ],
+   [
+    15.905,
+    -89.239
+   ],
+   [
+    15.501,
+    -88.824
+   ],
+   [
+    15.592,
+    -88.575
+   ],
+   [
+    15.727,
+    -88.594
+   ],
+   [
+    15.593,
+    -88.37
+   ],
+   [
+    15.828,
+    -87.916
+   ],
+   [
+    15.608,
+    -87.76
+   ],
+   [
+    15.603,
+    -87.659
+   ],
+   [
+    15.799,
+    -87.407
+   ],
+   [
+    15.597,
+    -87.234
+   ],
+   [
+    15.788,
+    -86.747
+   ]
+  ],
+  "paradas": [
+   [
+    "Torreón",
+    25.5428,
+    -103.4068
+   ],
+   [
+    "Querétaro",
+    20.5888,
+    -100.3899
+   ],
+   [
+    "Veracruz",
+    19.1738,
+    -96.1342
+   ],
+   [
+    "Villahermosa",
+    17.9893,
+    -92.9281
+   ],
+   [
+    "Tenosique",
+    17.4753,
+    -91.4266
+   ],
+   [
+    "Flores",
+    16.925,
+    -89.891
+   ],
+   [
+    "Puerto Barrios",
+    15.727,
+    -88.594
+   ],
+   [
+    "La Ceiba",
+    15.7935,
+    -86.7623
+   ],
+   [
+    "Roatán",
+    16.3281,
+    -86.5005
+   ]
+  ],
+  "dias": [
+   [
+    "1",
+    "Torreón → Querétaro",
+    "790 km · 10 h"
+   ],
+   [
+    "2",
+    "Querétaro → Veracruz",
+    "570 km · 7 h"
+   ],
+   [
+    "3",
+    "Veracruz → Villahermosa",
+    "470 km · 5.5 h"
+   ],
+   [
+    "4",
+    "Villahermosa → Tenosique",
+    "210 km · 3 h"
+   ],
+   [
+    "5",
+    "Tenosique → Flores, Guatemala, por El Ceibo",
+    "320 km · 7 h + frontera"
+   ],
+   [
+    "6",
+    "Flores → Puerto Barrios",
+    "390 km · 7 h"
+   ],
+   [
+    "7",
+    "Puerto Barrios → La Ceiba, Honduras, por Corinto",
+    "290 km · 4.5 h + frontera"
+   ],
+   [
+    "8",
+    "Ferry La Ceiba → Roatán",
+    "9:30 a 11:00"
+   ]
+  ],
+  "notas": [
+   "El carro va en Dream Ferries: 8,000 lempiras, unos USD 320 (precio de mayo de 2026). Caben camionetas tipo RAV4; algo más grande va en barco de carga aparte.",
+   "Una familia de cinco lo hizo desde Laredo en mayo de 2026: 8 días y unos USD 2,400 en total, con hoteles, gasolina, casetas, fronteras y ferry.",
+   "Manejar solo de día: de noche no se ven baches, topes ni animales.",
+   "Sin confirmar: cuánto tiempo puede quedarse en Honduras un carro con placas mexicanas. Para vivir 2 o 3 años hay que preguntarlo en la aduana antes de llevarlo."
+  ],
+  "ligas": [
+   [
+    "Llamar a Dream Ferries, La Ceiba",
+    "tel:+50494508133"
+   ],
+   [
+    "Horarios del ferry",
+    "https://hondurasferry.com/horarios-y-precios/"
+   ],
+   [
+    "Reglas para llevar el carro",
+    "https://hondurasferry.com/terminos-y-condiciones-para-el-transporte-de-vehiculos/"
+   ],
+   [
+    "La ruta contada por la familia",
+    "https://maytherebearoad.blog/blog/driving-from-texas-to-roatan"
+   ]
   ]
  }
 }

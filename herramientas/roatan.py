@@ -100,11 +100,11 @@ casas_html = "".join(tarjeta_casa(i, h) for i, h in enumerate(P["casas"]))
 MAS = P.get("mas")
 mas_html = ""
 if MAS:
-    def tarjeta_mas(m):
+    def tarjeta_mas(i, m):
         foto = f'<img src="/fotos/roatan-mas-{e(m["f"])}.jpg" alt="Foto de {e(m["n"])}" loading="lazy" decoding="async">' if m.get("f") else ""
-        return (f'<article class="mas">{foto}<div><h4>{e(m["n"])}</h4><span class="por">{e(m["z"])}</span><b class="pm">{e(m["p"])}</b>'
+        return (f'<article class="mas" id="casa-{i}">{foto}<div><h4><span class="nm">{i}</span>{e(m["n"])}</h4><span class="por">{e(m["z"])}</span><b class="pm">{e(m["p"])}</b>'
                 f'<p>{e(m["d"])}</p><p class="ojo">Ojo: {e(m["ojo"])}</p>{botones(C[m["c"]])}<div class="btns"><a class="b" href="{e(m["u"])}" target="_blank" rel="noopener">Ver anuncio</a></div></div></article>')
-    mas_html = f'<div class="ancho" id="mas"><p class="ceja">{e(MAS["ceja"])}</p><h3 class="mas-t">{e(MAS["titulo"])}</h3><div class="mas-rej">{"".join(tarjeta_mas(m) for m in MAS["casas"])}</div></div>'
+    mas_html = f'<div class="ancho" id="mas"><p class="ceja">{e(MAS["ceja"])}</p><h3 class="mas-t">{e(MAS["titulo"])}</h3><div class="mas-rej">{"".join(tarjeta_mas(i, m) for i, m in enumerate(MAS["casas"], len(P["casas"]) + 1))}</div></div>'
 
 # ---------- precios pedidos (los llena la tarea de seguimiento) ----------
 PR = P.get("precios")
@@ -161,6 +161,16 @@ pts = []
 for i, h in enumerate(P["casas"]):
     c = CASAS[h["url"]]
     pts.append({"t": "casa", "i": i + 1, "n": h["corto"], "lat": c["lat"], "lng": c["lng"], "p": h["precio"], "f": (c.get("fotos") or [""])[0], "u": f"#casa-{i + 1}", "aprox": c.get("aprox")})
+for i, m in enumerate(P["mas"]["casas"], len(P["casas"]) + 1):
+    if m.get("lat"):
+        pts.append({"t": "casa", "i": i, "n": m["n"], "lat": m["lat"], "lng": m["lng"], "p": m["p"], "f": f'/fotos/roatan-mas-{m["f"]}.jpg' if m.get("f") else "", "u": f"#casa-{i}", "aprox": True})
+for x in P["playas"]:
+    pts.append({"t": "playa", "n": x["n"], "lat": x["lat"], "lng": x["lng"], "p": x["p"], "ico": "🏖️"})
+for x in P["supers"]["lista"]:
+    pts.append({"t": "super", "n": x["n"], "lat": x["lat"], "lng": x["lng"], "p": x["et"] + " · " + x["dir"], "f": f'/fotos/roatan-super-{x["id"]}.jpg', "ico": "🛒", "u": "#super"})
+for x in R["buceo"]["sitios"]:
+    if x.get("lat"):
+        pts.append({"t": "sitio", "n": x["n"], "lat": x["lat"], "lng": x["lng"], "p": "Sitio de buceo" + (f' · {x["nivel"]}' if x.get("nivel") else ""), "aprox": x.get("coords_aprox"), "u": "/roatan/"})
 for b in P["buceo"]:
     pts.append({"t": "bu", "n": b["n"], "lat": b["lat"], "lng": b["lng"], "p": b["et"], "u": "#buceo"})
 for l in LUGARES:
@@ -168,6 +178,22 @@ for l in LUGARES:
 
 L = P["llegar"]
 llegar_html = "".join(f'<li><span>{e(k)}</span><b>{e(v)}</b></li>' for k, v in L["filas"])
+
+# ---------- súper ----------
+S = P["supers"]
+def tarjeta_super(x):
+    maps = f'https://www.google.com/maps/search/?api=1&query={x["n"].replace(" · ", " ").replace(" ", "+")}+Roatan'
+    ct = {"tels": [{"num": x["tel"], "et": ""}] if x.get("tel") else [], "web": x.get("web"), "maps": maps}
+    return (f'<article class="mas"><img src="/fotos/roatan-super-{x["id"]}.jpg" alt="Foto de {e(x["n"])}" loading="lazy" decoding="async"><div>'
+            f'<span class="et">{e(x["et"])} · a {kmtxt(km(CASA_LL, (x["lat"], x["lng"])))}</span><h4>{e(x["n"])}</h4><p>{e(x["por"])}</p><p><b>Dirección:</b> {e(x["dir"])}</p>{botones(ct)}</div></article>')
+super_html = "".join(tarjeta_super(x) for x in S["lista"])
+
+# ---------- en carro ----------
+K = P["carro"]
+dias_html = "".join(f"<li><i>{e(a)}</i><span>{e(b)}</span><b>{e(c)}</b></li>" for a, b, c in K["dias"])
+FUERA = ' target="_blank" rel="noopener"'
+carro_ligas = "".join(f'<a class="b" href="{e(u)}"{"" if u.startswith("tel:") else FUERA}>{e(t)}</a>' for t, u in K["ligas"])
+carro_notas = "".join(f"<li>{e(x)}</li>" for x in K["notas"])
 
 H = P["portada"]
 cifras = "".join(f"<li><b>{e(v)}</b>{e(k)}</li>" for k, v in H["cifras"])
@@ -206,7 +232,7 @@ pagina = f'''<!DOCTYPE html>
 <!-- RLR -->
 <header class="barra">
   <a class="marca" href="/" aria-label="Nómada · Roatán"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5 14.2 12 12 20.5 9.8 12z" fill="currentColor"/></svg>Roatán</a>
-  <nav class="menu" aria-label="Secciones"><a href="#casas">Casas</a><a href="#mapa-sec">Mapa</a><a href="#buceo">Buceo</a><a href="#contactos">Contactos</a><a href="#pasos">Pasos</a><a href="#llegar">Llegar</a><a href="/archivo/">Archivo</a></nav>
+  <nav class="menu" aria-label="Secciones"><a href="#casas">Casas</a><a href="#mapa-sec">Mapa</a><a href="#super">Súper</a><a href="#buceo">Buceo</a><a href="#contactos">Contactos</a><a href="#pasos">Pasos</a><a href="#llegar">Llegar</a><a href="/archivo/">Archivo</a></nav>
   <div class="herr"><button class="tam" data-tam="-1" aria-label="Letra más chica">A−</button><button class="tam" data-tam="1" aria-label="Letra más grande">A+</button><div class="cuenta" data-login-ct></div></div>
 </header>
 <main>
@@ -217,7 +243,7 @@ pagina = f'''<!DOCTYPE html>
     <h1>{e(H["titulo"])}</h1>
     <p class="baja">{e(H["baja"])}</p>
     <ul class="cifras">{cifras}</ul>
-    <div class="btns"><a class="b wa grande" href="https://wa.me/{digitos(wa_fav["num"])}" target="_blank" rel="noopener">Escribirle a la casa por WhatsApp</a><a class="b claro grande" href="#casas">Ver las 4 casas</a></div>
+    <div class="btns"><a class="b wa grande" href="https://wa.me/{digitos(wa_fav["num"])}" target="_blank" rel="noopener">Escribirle a la casa por WhatsApp</a><a class="b claro grande" href="#mapa-sec">Ver el mapa</a></div>
   </div>
   <p class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Roatan_looking_north_towards_West_End.jpg" target="_blank" rel="noopener">Pi3.124</a>, CC BY-SA 4.0</p>
 </section>
@@ -233,8 +259,15 @@ pagina = f'''<!DOCTYPE html>
 <section class="sec fondo" id="mapa-sec">
   <div class="enc"><div><p class="ceja">Dónde queda todo</p><h2>El mapa</h2></div><a class="b" href="/roatan/">Ver los 30 sitios de buceo →</a></div>
   <div class="ancho"><div class="mapa-caja"><div id="mapa" aria-label="Mapa de Roatán con las casas, el buceo y los lugares de diario"></div></div>
-  <div class="mapa-ley"><span><span class="pin fav" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">★</span> la favorita</span><span><span class="pin" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">2</span> las otras casas</span><span><span class="pin bu" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">🤿</span> buceo</span><span><span class="pin lugar" style="display:inline-grid;width:22px;height:22px;font-size:11px;border-width:2px">•</span> colegio, hospital, súper, aeropuerto</span></div></div>
+  <div class="filtros" role="group" aria-label="Qué ver en el mapa"><button aria-pressed="true" data-capa="casa">★ Casas</button><button aria-pressed="true" data-capa="lugar">🏥 Hospital y colegio</button><button aria-pressed="true" data-capa="playa">🏖️ Playas</button><button aria-pressed="true" data-capa="super">🛒 Súper</button><button aria-pressed="true" data-capa="bu">🤿 Buceo</button></div>
+  <p class="nota">Toca un punto para ver qué es. La estrella es Casa Seaclusion y los números son las otras casas; los puntos azules, sitios de buceo. El departamento de USD 700 no publica su ubicación.</p></div>
   <script type="application/json" id="puntos">{json.dumps(pts, ensure_ascii=False)}</script>
+</section>
+
+<section class="sec" id="super">
+  <div class="enc"><div><p class="ceja">{e(S["ceja"])}</p><h2>{e(S["titulo"])}</h2></div></div>
+  <div class="ancho mas-rej">{super_html}</div>
+  <p class="ancho nota">{e(S["nota"])}</p>
 </section>
 
 <section class="sec" id="buceo">
@@ -256,6 +289,9 @@ pagina = f'''<!DOCTYPE html>
 <section class="sec fondo" id="llegar">
   <div class="enc"><div><p class="ceja">Torreón → Roatán</p><h2>Cómo llegar</h2></div><a class="b" href="/archivo/#llegar">Horarios, precios y puntos →</a></div>
   <div class="ancho dos"><article class="tarjeta"><span class="et">{e(L["et"])}</span><h3>{e(L["titulo"])}</h3><p>{e(L["txt"])}</p><ul class="lista-p">{llegar_html}</ul></article></div>
+  <div class="ancho carro" id="carro"><div class="mapa-caja"><div id="mapa-carro" aria-label="Ruta en carro de Torreón a Roatán"></div></div>
+  <article class="tarjeta"><span class="et">{e(K["et"])}</span><h3>{e(K["titulo"])}</h3><p>{e(K["txt"])}</p><ol class="dias">{dias_html}</ol><ul class="pros">{carro_notas}</ul><div class="btns">{carro_ligas}</div></article></div>
+  <script type="application/json" id="ruta">{json.dumps({"linea": K["linea"], "paradas": K["paradas"]}, ensure_ascii=False)}</script>
 </section>
 </main>
 <footer class="pie"><div class="ancho"><span>Nómada · Roatán. Revisado el {e(P["fecha"])}.</span><nav><a href="/archivo/">Archivo: los siete destinos</a><a href="/archivo/#cotizacion">Cotización</a><a href="/archivo/#servicios">Servicios</a><a href="/archivo/#faltaba">Las 52 preguntas</a><a href="/roatan/">Mapa de buceo</a></nav></div></footer>
